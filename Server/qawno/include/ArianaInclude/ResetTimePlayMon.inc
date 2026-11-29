@@ -37,7 +37,7 @@ forward UpdatedUsersMonth(newkey);
 public UpdatedUsersMonth(newkey){
     new query[100];
     mysql_format(sql, query, sizeof(query), "UPDATE server_settings SET value = %d WHERE name = 'MonthSettings'", newkey);
-    mysql_tquery(sql, query, "MonthSettingUpdated", "%d", newkey);
+    mysql_tquery(sql, query, "MonthSettingUpdated", "d", newkey);
     return 1;
 }
 forward MonthSettingUpdated(newkey);

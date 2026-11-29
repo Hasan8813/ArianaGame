@@ -24,7 +24,7 @@ stock MySQLConnectAndLogAndCreateTable(){
             pGold INT DEFAULT 0,\
             pWanted INT DEFAULT 0,\
 			pJobId INT DEFAULT 0,\
-			pMonthTimePlay INT DEFAULT,\
+			pMonthTimePlay INT DEFAULT 0,\
 			pTimePlay INT DEFAULT 0,\
 			pTimePlaymin INT DEFAULT 0,\
             pAdmin INT DEFAULT 0,\
