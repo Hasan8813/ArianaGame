@@ -113,7 +113,6 @@ public OnPlayerConnect(playerid){
 	InfoTextDraw(playerid);//Beruz resaniye update meghdar textdraw ha mesle meghdar gold ke be bazikon namayesh mide
 	return 1;
 }
-
 public OnPlayerDisconnect(playerid, reason){
 	if(IsPlayerNPC(playerid)) return 1;
 	if(IsValidDynamicObject(GetInt(playerid, ObjectMushakAre))){
@@ -505,5 +504,16 @@ CMD:int1(playerid){
 }
 CMD:int2(playerid){
 	UpdateBizLabel(2);
+	return 1;
+}
+CMD:goto(playerid, params[]){
+	new gid;
+	if(sscanf(params, "d", gid)) return SendClientMessage(playerid, -1, "id playerooo bede /goto <PlayerID>");
+	if(!IsPlayerConnected(gid)) return SendClientMessage(playerid, -1, "Innnn bazikon offlineeeeeeeeee");
+	new Float:x, Float:y, Float:z;
+	GetPlayerPos(gid, x, y, z);
+	SetPlayerPos(playerid, x+1.5, y+1.5, z);
+	GetNameP(playerid);
+	SendClientMessage(gid, -1, "%s goto kard roooottttttt", Name);
 	return 1;
 }
