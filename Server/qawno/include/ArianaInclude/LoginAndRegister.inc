@@ -31,7 +31,7 @@ public CheckAccount(playerid, Token){
     CheckPlayerTokenCmp(playerid, Token);
     new query[400];
     GetNameP(playerid);
-    mysql_format(sql, query, sizeof(query), "SELECT pid, pKey, pEmail, pMoney, pLevel, pXP, pGold, pWanted, pJobId, pTimePlay, pTimePlaymin, pAdmin, AutoLogin, pIP, pGPCI, pDrivLic, pFlyLic, pSailingLic, pWeaponLic, pLastLogin, pSex, pLang, pPer, pRefCode, pSaveSeq FROM users WHERE pName = '%e' LIMIT 1 -- PID:%d:%d", Name, playerid, Token);
+    mysql_format(sql, query, sizeof(query), "SELECT pid, pKey, pEmail, pMoney, pLevel, pXP, pGold, pWanted, pJobId, pMonthTimePlay, pTimePlay, pTimePlaymin, pAdmin, AutoLogin, pIP, pGPCI, pDrivLic, pFlyLic, pSailingLic, pWeaponLic, pLastLogin, pSex, pLang, pPer, pRefCode, pSaveSeq FROM users WHERE pName = '%e' LIMIT 1 -- PID:%d:%d", Name, playerid, Token);
     mysql_pquery(sql, query, "OnAccountCheck", "id", playerid, GetPlayerToken(playerid));
     PlayAudioStreamForPlayer(playerid, MUSIC_WELCOME);
     return 1;
@@ -79,6 +79,10 @@ public OnAccountCheck(playerid, Token){
         cache_get_value_name_int(0, "pJobId", JOB);
         SetPlayerPjob(playerid, JOB);
 
+        new MONTHTIMEPLAYY;
+        cache_get_value_name_int(0, "pMonthTimePlay", MONTHTIMEPLAYY);
+        SetPlayerPmonthtimeplay(playerid, MONTHTIMEPLAYY);
+        
         new TIMEPLAY;
         cache_get_value_name_int(0, "pTimePlay", TIMEPLAY);
         SetPlayerPtimeplay(playerid, TIMEPLAY);

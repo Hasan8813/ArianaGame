@@ -72,6 +72,7 @@ public OnGameModeInit(){
 	SetGameModeText("RPG");//Set kardane no'e game mode mesle rpg, rp va...
 	MySQLConnectAndLogAndCreateTable();//Vaghti server roshan beshe check mikone age bare avvale server roshan shode bashe data base haro misaze
 	bcrypt_set_thread_limit(1);//Set kardane thread baraye hash kardan password
+	LoadMonthStats();
 	LoadAllTextDraws();//Sakhte textdraw ha ke tu include marbut be textdraw hast
 	UpdateTimeAndWeather(); SetTimer("UpdateTimeAndWeather", 8000, true);//Timer update doreyi ab va havaye server
 	StartTimerUpdateData();

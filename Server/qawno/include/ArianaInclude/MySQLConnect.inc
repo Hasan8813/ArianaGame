@@ -24,6 +24,7 @@ stock MySQLConnectAndLogAndCreateTable(){
             pGold INT DEFAULT 0,\
             pWanted INT DEFAULT 0,\
 			pJobId INT DEFAULT 0,\
+			pMonthTimePlay INT DEFAULT,\
 			pTimePlay INT DEFAULT 0,\
 			pTimePlaymin INT DEFAULT 0,\
             pAdmin INT DEFAULT 0,\
@@ -106,7 +107,7 @@ stock MySQLConnectAndLogAndCreateTable(){
     		gpci VARCHAR(200) NOT NULL,\
     		CreatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\
     		ExpireAt TIMESTAMP NOT NULL\
-		);")
+		);");
         mysql_tquery(sql, "CREATE TABLE IF NOT EXISTS AccountLoginLog (\
             id INT AUTO_INCREMENT PRIMARY KEY,\
             AccountName VARCHAR(24) NOT NULL,\
@@ -118,7 +119,11 @@ stock MySQLConnectAndLogAndCreateTable(){
             INDEX(AccountName),\
             INDEX(IP),\
             INDEX(GPCI)\
-        );")
+        );");
+		mysql_tquery(sql, "CREATE TABLE IF NOT EXISTS server_settings (\
+		name VARCHAR(50) PRIMARY KEY,\
+		value INT NOT NULL\
+		);");
         mysql_tquery(sql, "DROP TRIGGER IF EXISTS CreateRefCode");
         mysql_tquery(sql, "CREATE TRIGGER CreateRefCode BEFORE INSERT ON users \
             FOR EACH ROW \

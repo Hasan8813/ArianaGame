@@ -91,6 +91,9 @@ new Querys = 0;
 #define SetPlayerPjob(%0,%1) SetInt(%0, Pjob, %1)
 #define GetPlayerPjob(%0) GetInt(%0, Pjob)
 
+#define SetPlayerPmonthtimeplay(%0,%1) SetInt(%0, pMonthTimePlay, %1)
+#define GetPlayerPmonthtimeplay(%0) GetInt(%0, pMonthTimePlay)
+
 #define SetPlayerPtimeplay(%0,%1) SetInt(%0, Ptimeplay, %1)
 #define GetPlayerPtimeplay(%0) GetInt(%0, Ptimeplay)
 
