@@ -291,6 +291,7 @@ public RefreshDataBase(){
  	new query[60];
     mysql_format(sql, query, sizeof(query), "UPDATE users SET pPer = 0 WHERE pPer <= NOW()");
     mysql_pquery(sql, query, "RefreshPermiumsTime");
+	CheckMonthForResetTimePlay();
 	Querys++;
 	return 1;
 }forward RefreshPermiumsTime(); public RefreshPermiumsTime() return Querys--;

@@ -44,7 +44,8 @@
 #include 								<ArianaInclude/ItemsPrice.inc>//Systeme gheymat gozari mesle gheymate gold
 #include 								<ArianaInclude/XpAndLevel.inc>//Systeme level va xp
 #include 								<ArianaInclude/SystemeExam.inc>//Systeme exam
-#include 								<ArianaInclude/SpecialBiz.inc>
+#include 								<ArianaInclude/SpecialBiz.inc>//Systeme biz ha
+#include 								<ArianaInclude/ResetTimePlayMon.inc>//Reset kardane time mahane bazikonan
 // 									**************************************** 							//
 
 // 								Security 								//
