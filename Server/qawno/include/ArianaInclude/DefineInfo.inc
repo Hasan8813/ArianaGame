@@ -76,6 +76,9 @@ new Querys = 0;
 #define SetPlayerPmoney(%0,%1) SetInt(%0, Pmoney, %1)
 #define GetPlayerPmoney(%0) GetInt(%0, Pmoney)
 
+#define SetPlayerPbank(%0,%1) SetInt(%0, Pbankmoney, %1)
+#define GetPlayerPbank(%0) GetInt(%0, Pbankmoney)
+
 #define SetPlayerPlevel(%0,%1) SetInt(%0, Plevel, %1)
 #define GetPlayerPlevel(%0) GetInt(%0, Plevel)
 

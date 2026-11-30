@@ -149,7 +149,7 @@ public BizBuyed(playerid, PLID, const Name[], Biz, pid, Token, MoneyForOldOwner)
     Querys--;
     if(MoneyForOldOwner > 0){
         new query[100];
-        mysql_format(sql, query, sizeof(query), "UPDATE users SET pMoney = pMoney + %d WHERE pid = %d", MoneyForOldOwner, BizOwnerPID[Biz]);
+        mysql_format(sql, query, sizeof(query), "UPDATE users SET pBank = pBank + %d WHERE pid = %d", MoneyForOldOwner, BizOwnerPID[Biz]);
         mysql_pquery(sql, query, "MoneyForOldOwnerBiz");
         Querys++;
     }

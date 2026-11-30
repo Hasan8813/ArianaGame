@@ -19,6 +19,7 @@ stock MySQLConnectAndLogAndCreateTable(){
             pKey VARCHAR(61) NOT NULL,\
             pEmail VARCHAR(256) NOT NULL,\
             pMoney INT DEFAULT 0,\
+			pBank INT DEFAULT 0,\
             pLevel INT DEFAULT 1,\
             pXP INT DEFAULT 0,\
             pGold INT DEFAULT 0,\
