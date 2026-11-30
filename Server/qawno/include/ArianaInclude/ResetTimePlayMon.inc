@@ -22,15 +22,36 @@ public MonthStatsLoaded(){
     MonthOldLoaded = true;
     return 1;
 }
-//Tu MySQLConnect.inc tu callbacke refresh database khunde mishe in har 1 daghighe
+//Tu MySQLConnect.inc tu call backe refresh database khunde mishe in har 1 daghighe
 forward CheckMonthForResetTimePlay();
 public CheckMonthForResetTimePlay(){
     if(!MonthOldLoaded || MonthOldBusy) return 0;
     new MK = GetMonthKey();
     if(MK <= MonthOldUpdate) return 0;
     MonthOldBusy = true;
-    mysql_tquery(sql, "UPDATE users SET pMonthTimePlay = 0 WHERE pMonthTimePlay > 0", "UpdatedUsersMonth", "d", MK);
+    mysql_tquery(sql, "UPDATE biz INNER JOIN users ON biz.owner_pid = users.pid SET biz.owner_pid = -1, biz.owner_name = 'None' WHERE biz.owner_pid > 0 AND users.pMonthTimePlay < 15", "ResetMonthlyNext1", "d", MK);
     Querys++;
+    return 1;
+}
+forward ResetMonthlyNext1(newkey);
+public ResetMonthlyNext1(newkey){
+    mysql_tquery(sql, "SELECT bid, owner_pid, owner_name FROM biz WHERE owner_pid = -1", "ResetMonthlyNext2", "d", newkey);
+    return 1;
+}
+forward ResetMonthlyNext2(newkey);
+public ResetMonthlyNext2(newkey){
+    new row = cache_num_rows();
+    for(new i; i < row; i++){
+        new bid, ownerpid, ownername[25];
+        cache_get_value_name_int(i, "bid", bid);
+        cache_get_value_name_int(i, "owner_pid", ownerpid),
+        cache_get_value_name(i, "owner_name", ownername);
+        new indexbiz = FindBizIndexID(bid);
+        BizOwnerPID[indexbiz] = ownerpid;
+        BizOwnerName[indexbiz] = ownername;
+        UpdateBizLabel(indexbiz);
+    }
+    mysql_tquery(sql, "UPDATE users SET pMonthTimePlay = 0 WHERE pMonthTimePlay > 0", "UpdatedUsersMonth", "d", newkey);
     return 1;
 }
 forward UpdatedUsersMonth(newkey);

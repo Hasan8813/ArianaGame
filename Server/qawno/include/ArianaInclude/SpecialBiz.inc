@@ -6,7 +6,6 @@
 #define                                 MAX_BIZ                            500
 new BizID[MAX_BIZ], BizType[MAX_BIZ], BizName[MAX_BIZ][41], Text3D:BizLabel[MAX_BIZ], PlaceForThisBiz[MAX_BIZ], BizStandardPrice[MAX_BIZ], BizForSellPrice[MAX_BIZ], BizOwnerPID[MAX_BIZ], BizOwnerName[MAX_BIZ][25], BizFund[MAX_BIZ], BizReqLevel[MAX_BIZ], bool:BizBuyClosed[MAX_BIZ];
 
-
 //Type Enter Exit interiors
 #define                 INT_TYPE_GUNSHOP                1
 
@@ -61,6 +60,11 @@ public LoadedAllBiz(){
         }UpdateBizLabel(i, true);
     }return 1;
 }
+stock FindBizIndexID(Biz){
+    for(new i; i < MAX_BIZ; i++){
+        if(BizID[i] == Biz) return i;
+    }return -1;
+}
 stock SetBizName(Biz, const NameB[]){
     format(BizName[Biz], sizeof(BizName[Biz]), "%s", NameB);
     UpdateBizLabel(Biz);
@@ -96,6 +100,7 @@ CMD:buybiz(playerid){
     new Level = GetPlayerPlevel(playerid);
     new PID = GetPlayerPID(playerid);
     if(PID == BizOwnerPID[BI]) return SendPM(playerid, PMError, "Shoma maleke in business hastid", "You are the owner of this business", Tok);
+    if(GetPlayerPmonthtimeplay(playerid) < 15) return SendPM(playerid, PMError, "Baraye kharide business, bayad hadeaghal 15 saat dar mah bazi karde bashid", "To purchase a business, you must have played for at least 15 hours per month", Tok);
     if(BizBuyClosed[BI]) return SendPM(playerid, PMError, "In business ghabele kharid nist, lotfan chand daghighe digar talash konid", "This business cannot be purchased, please try again in a few minutes", Tok);
     if(BizOwnerPID[BI] >= 0 && BizForSellPrice[BI] > 0){
         if(Level < BizReqLevel[BI]){
