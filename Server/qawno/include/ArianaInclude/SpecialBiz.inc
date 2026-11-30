@@ -17,7 +17,7 @@ stock LoadAllBiz(){
 stock UpdateBizLabel(BID, bool:create = false){
     new StrLabel[400];
     if(BizOwnerPID[BID] == -1) format(StrLabel, sizeof(StrLabel), "Business ID %d\n{36F5A5}Business Price: {1A7936}$%d\n{36F5A5}Required Level: {F3F3F3}%d\n{36F5A5}Use the {F3F3F3}/buybiz {36F5A5}command to purchase this business\n{F3F3F3}Use /Enter to enter", BizID[BID], BizStandardPrice[BID], BizReqLevel[BID]);
-    else if(BizOwnerPID[BID] >= 0 && BizForSellPrice[BID] > 0) format(StrLabel, sizeof(StrLabel), "Business ID %d\n{F3F3F3}%s\n{36F5A5}The owner of this business: {F3F3F3}%s\n{36F5A5}Business Price: {1A7936}$%d\n{36F5A5}Required Level: {F3F3F3}%d\n{36F5A5}Use the {F3F3F3}/buybiz {36F5A5}command to purchase this business\n{F3F3F3}Use /Enter to enter", BizID[BID], BizName[BID], BizOwnerName[BID], BizForSellPrice[BID], BizReqLevel[BID]);
+    else if(BizOwnerPID[BID] > 0 && BizForSellPrice[BID] > 0) format(StrLabel, sizeof(StrLabel), "Business ID %d\n{F3F3F3}%s\n{36F5A5}The owner of this business: {F3F3F3}%s\n{36F5A5}Business Price: {1A7936}$%d\n{36F5A5}Required Level: {F3F3F3}%d\n{36F5A5}Use the {F3F3F3}/buybiz {36F5A5}command to purchase this business\n{F3F3F3}Use /Enter to enter", BizID[BID], BizName[BID], BizOwnerName[BID], BizForSellPrice[BID], BizReqLevel[BID]);
     else format(StrLabel, sizeof(StrLabel), "Business ID %d\n{F3F3F3}%s\n{36F5A5}The owner of this business: {F3F3F3}%s\n{F3F3F3}Use /Enter to enter", BizID[BID], BizName[BID], BizOwnerName[BID]);
     if(create) BizLabel[BID] =  CreateDynamic3DTextLabel(StrLabel, 0x36F5A5FF, PlaceX[PlaceForThisBiz[BID]], PlaceY[PlaceForThisBiz[BID]], PlaceZ[PlaceForThisBiz[BID]], 8.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, 0, 0, -1, 150.0);
     else UpdateDynamic3DTextLabelText(BizLabel[BID], 0x36F5A5FF, StrLabel);
@@ -82,6 +82,7 @@ CMD:bizstatus(playerid){
     if(bid == -1 || BizForThisPlace[bid] == -1 ) return SendPmBizNotExist(playerid, Tok);
     new BI = BizForThisPlace[bid];
     if(BI == -1) return SendPmBizNotExist(playerid, Tok);
+    if(BizOwnerPID[BI] > 0 && BizForSellPrice[BI] == 0 && BizOwnerPID[BI] != GetPlayerPID(playerid)) return SendPM(playerid, PMError, "In business forooshi nist", "This business is not for sale", Tok);
     new MSG1[100], FundsStr[16], ValueStr[16];
     FormatNumber(BizFund[BI], FundsStr);
     format(MSG1, sizeof(MSG1), "Business Name: %s", BizName[BI]);
@@ -102,7 +103,7 @@ CMD:buybiz(playerid){
     if(PID == BizOwnerPID[BI]) return SendPM(playerid, PMError, "Shoma maleke in business hastid", "You are the owner of this business", Tok);
     if(GetPlayerPmonthtimeplay(playerid) < 15) return SendPM(playerid, PMError, "Baraye kharide business, bayad hadeaghal 15 saat dar mah bazi karde bashid", "To purchase a business, you must have played for at least 15 hours per month", Tok);
     if(BizBuyClosed[BI]) return SendPM(playerid, PMError, "In business ghabele kharid nist, lotfan chand daghighe digar talash konid", "This business cannot be purchased, please try again in a few minutes", Tok);
-    if(BizOwnerPID[BI] >= 0 && BizForSellPrice[BI] > 0){
+    if(BizOwnerPID[BI] > 0 && BizForSellPrice[BI] > 0){
         if(Level < BizReqLevel[BI]){
             new MSG1[80], MSG2[80];
             format(MSG1, sizeof(MSG1), "Kharide in business niyazmande levele %d ast", BizReqLevel[BI]);
@@ -140,7 +141,7 @@ CMD:buybiz(playerid){
         mysql_pquery(sql, query, "BizBuyed", "idsdddd", playerid, PID, Name, BI, bid, Tok, 0);
         BizBuyClosed[BI] = true;
         Querys++;
-    }else SendPM(playerid, PMError, "In Business forushi nist", "This business is not for sale", Tok);
+    }else SendPM(playerid, PMError, "In business forooshi nist", "This business is not for sale", Tok);
     return 1;
 }
 forward BizBuyed(playerid, PLID, const Name[], Biz, pid, Token, MoneyForOldOwner);
@@ -166,13 +167,3 @@ public BizBuyed(playerid, PLID, const Name[], Biz, pid, Token, MoneyForOldOwner)
     SetCameraBehindPlayer(playerid);
     return 1;
 }forward MoneyForOldOwnerBiz(); public MoneyForOldOwnerBiz() return Querys--;
-CMD:bizinfo(playerid){
-    new bid = FindPlaceForEnter(playerid);
-    if(bid == -1) return SendClientMessage(playerid, -1, "Nazdik hichi nistiiii");
-    if(BizForThisPlace[bid] == -1) return SendClientMessage(playerid, -1, "Nazdik hichi bizi nisti");
-    new BI = BizForThisPlace[bid];
-    if(BI == -1) return SendClientMessage(playerid, -1, "Nazdik hichi bizi nisti");
-    SendClientMessage(playerid, -1, "Id in biz: %d", BizForThisPlace[bid]);
-    SetBizStandardPrice(BI, 88888888);
-    return 1;
-}
