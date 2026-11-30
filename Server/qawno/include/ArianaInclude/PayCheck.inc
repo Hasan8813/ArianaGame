@@ -19,9 +19,13 @@ stock UpdatePayCheck(playerid, bool:CheckXP, Token){
         SendPM(playerid, PMWhite, "{19D8E6}************  Hoghughe saati  ************", "{19D8E6}************  Hourly pay check  ************", Token);
         new PM1[60], PM2[60];
         format(PM1, sizeof(PM1), "{19D8E6}- Saate bazi kardan: {FFFFFF}%d + %d{19D8E6} saat.", GetPlayerPtimeplay(playerid), Whilee);
-        format(PM2, sizeof(PM2), "{19D8E6}- Time play: {FFFFFF}%d + %d{19D8E6} hour.", GetPlayerPtimeplay(playerid), Whilee);
+        format(PM2, sizeof(PM2), "{19D8E6}- Total Playtime: {FFFFFF}%d + %d{19D8E6} hour.", GetPlayerPtimeplay(playerid), Whilee);
+        SendPM(playerid, PMWhite, PM1, PM2, Token);
+        format(PM1, sizeof(PM1), "{19D8E6}- Saate bazi kardane mahane: {FFFFFF}%d + %d{19D8E6} saat.", GetPlayerPmonthtimeplay(playerid), Whilee);
+        format(PM2, sizeof(PM2), "{19D8E6}- Monthly Playtime: {FFFFFF}%d + %d{19D8E6} hour.", GetPlayerPmonthtimeplay(playerid), Whilee);
         SendPM(playerid, PMWhite, PM1, PM2, Token);
         SetPlayerPtimeplay(playerid, GetPlayerPtimeplay(playerid) + Whilee);
+        SetPlayerPmonthtimeplay(playerid, GetPlayerPmonthtimeplay(playerid) + Whilee);
 		GiveXp(playerid, Whilee, Token);
         new DRL = GetPlayerPdrivlic(playerid); if(DRL > 0) SetPlayerPdrivlic(playerid, DRL - Whilee); else if(DRL < 0) SetPlayerPdrivlic(playerid, DRL + 1);
         new FLL = GetPlayerPflylic(playerid); if(FLL > 0) SetPlayerPflylic(playerid, FLL - Whilee); else if(FLL < 0) SetPlayerPflylic(playerid, FLL + 1);

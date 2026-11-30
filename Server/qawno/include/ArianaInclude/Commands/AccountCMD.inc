@@ -45,7 +45,7 @@ CMD:account(playerid){
 			GetPlayerPemail(playerid, Gmaill);
 			GetPlayerRefCode(playerid, RefCode);
 			new required = RequiredXP(GetPlayerPlevel(playerid));
-			format(String, sizeof(String), "{FFFFFF}Account Information\nName: %s\nGmail: %s\nMoney: %d\nLevel: %d\nXP: %d/%d\nGold: %d\nSex: %s\nLanguage: %s\nPremium: %s\n {FFFFFF}Time play: %d hours\nReferral: %s", Name, Gmaill, GetPlayerPmoney(playerid), GetPlayerPlevel(playerid), GetPlayerPXP(playerid), required, GetPlayerPgold(playerid), (GetPlayerPsex(playerid) == 2) ? ("Zan") : ("Mard"), (GetPlayerPlanguage(playerid) == 1) ? ("Persian") : ("English"), PERM, GetPlayerPtimeplay(playerid), RefCode);
+			format(String, sizeof(String), "{FFFFFF}Account Information\nName: %s\nGmail: %s\nMoney: %d\nLevel: %d\nXP: %d/%d\nGold: %d\nSex: %s\nLanguage: %s\nPremium: %s\n{FFFFFF}Monthly Playtime: %d hours\nTotal Playtime: %d hours\nReferral: %s", Name, Gmaill, GetPlayerPmoney(playerid), GetPlayerPlevel(playerid), GetPlayerPXP(playerid), required, GetPlayerPgold(playerid), (GetPlayerPsex(playerid) == 2) ? ("Zan") : ("Mard"), (GetPlayerPlanguage(playerid) == 1) ? ("Persian") : ("English"), PERM, GetPlayerPmonthtimeplay(playerid), GetPlayerPtimeplay(playerid), RefCode);
 			ShowPlayerDialog(playerid, DIALOGID_STATS, DIALOG_STYLE_MSGBOX, "Information", String, "Ok", "");
 			SetShowingDialog(playerid, DIALOGID_STATS);
 		}case 1:{
