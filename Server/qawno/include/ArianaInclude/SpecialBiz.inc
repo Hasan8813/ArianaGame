@@ -117,7 +117,7 @@ CMD:buybiz(playerid){
         MoneyLog(-BizForSellPrice[BI], playerid, -1, -1, Res, "/Buybiz");
         new query[200];
         GetNameP(playerid);
-        mysql_format(sql, query, sizeof(query), "UPDATE biz SET owner_pid = %d, owner_name = '%e', bizfsprice = 0 WHERE bid = %d", GetPlayerPID(playerid), Name, BizID[BI]);
+        mysql_format(sql, query, sizeof(query), "UPDATE biz SET owner_pid = %d, owner_name = '%e', bizfsprice = 0 WHERE bid = %d -- PID:%d:%d", GetPlayerPID(playerid), Name, BizID[BI], playerid, Tok);
         mysql_pquery(sql, query, "BizBuyed", "idsdddd", playerid, PID, Name, BI, bid, Tok, BizForSellPrice[BI]);
         BizBuyClosed[BI] = true;
         Querys++;
@@ -136,7 +136,7 @@ CMD:buybiz(playerid){
         MoneyLog(-BizStandardPrice[BI], playerid, -1, -1, Res, "/Buybiz");
         new query[200];
         GetNameP(playerid);
-        mysql_format(sql, query, sizeof(query), "UPDATE biz SET owner_pid = %d, owner_name = '%e', bizfsprice = 0 WHERE bid = %d", GetPlayerPID(playerid), Name, BizID[BI]);
+        mysql_format(sql, query, sizeof(query), "UPDATE biz SET owner_pid = %d, owner_name = '%e', bizfsprice = 0 WHERE bid = %d -- PID:%d:%d", GetPlayerPID(playerid), Name, BizID[BI], playerid, Tok);
         mysql_pquery(sql, query, "BizBuyed", "idsdddd", playerid, PID, Name, BI, bid, Tok, 0);
         BizBuyClosed[BI] = true;
         Querys++;

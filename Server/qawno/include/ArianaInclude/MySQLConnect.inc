@@ -194,10 +194,6 @@ public OnQueryError(errorid, const error[], const callback[], const query[], MyS
 		format(LogsError, sizeof(LogsError), "MoneyLog: %s", query);
 		SQLLogError(LogsError);
 		Querys--;
-	}else if(strcmp(callback, "BizBuyed", true) == 0){
-		format(LogsError, sizeof(LogsError), "BizBuyed: %s", query);
-		SQLLogError(LogsError);
-		Querys--;
 	}else if(strcmp(callback, "GoldLogCallback", true) == 0){
 		format(LogsError, sizeof(LogsError), "GoldLog: %s", query);
 		SQLLogError(LogsError);
@@ -289,6 +285,13 @@ public OnQueryError(errorid, const error[], const callback[], const query[], MyS
 		CheckPlayerOnlineAndLogin(ID);
 		CheckPlayerTokenCmp(ID, TOKEN);
 		KickForKhata(ID);
+	}else if(strcmp(callback, "BizBuyed", true) == 0){
+		format(LogsError, sizeof(LogsError), "BuyBiz: %s", query);
+		SQLLogError(LogsError);
+		Querys--;
+		CheckPlayerOnlineToCMD(ID);
+		CheckPlayerTokenCmp(ID, TOKEN);
+		KickForHardWare(ID);
 	}return 1;
 }forward QueryUpdateLastLoginBazikon(); public QueryUpdateLastLoginBazikon() return Querys--;
 forward RefreshDataBase();
