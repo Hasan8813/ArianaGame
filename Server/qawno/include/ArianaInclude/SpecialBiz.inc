@@ -26,7 +26,6 @@ public UpdateAllBizToDataBase(){
         mysql_format(sql, query, sizeof(query), "UPDATE biz SET bname = '%e', owner_name = '%e', bizfsprice = %d, bizfund = %d, bizprods = %d WHERE bid = %d", BizName[bi], BizOwnerName[bi], BizForSellPrice[bi], BizFund[bi], BizProds[bi], BizID[bi]);
         mysql_pquery(sql, query, "BizUpdated", "d", bi);
         Querys++;
-        printf("BizID %d updated", BizID[bi]);
     }
     return 1;
 }forward BizUpdated(Biz); public BizUpdated(Biz) return Querys--, Iter_Remove(Bizs, Biz);
@@ -89,6 +88,17 @@ stock CheckPlayerNumberOfBiz(playerid){
     for(new i; i < MAX_BIZ; i++){
         if(BizOwnerPID[i] == pid) numbers++;
     }return numbers;
+}
+stock GetPlayerBizIndexID(playerid, Number){
+    new Num, BiD;
+    new pid = GetPlayerPID(playerid);
+    for(new i; i < MAX_BIZ; i++){
+        if(BizOwnerPID[i] == pid){
+            Num++;
+            BiD = i;
+        }
+        if(Num == Number) break;
+    }return BiD;
 }
 stock SetBizName(Biz, const NameB[]){
     format(BizName[Biz], sizeof(BizName[]), "%s", NameB);
@@ -184,7 +194,7 @@ CMD:buybiz(playerid){
 }
 CMD:sellbiz(playerid, params[]){
     new Tok = GetPlayerToken(playerid);
-    if(CheckPlayerNumberOfBiz(playerid) == 0) return SendPM(playerid, PMError, "Shoma hich businessi nadarid", "You have no business for sale", Tok);
+    if(CheckPlayerNumberOfBiz(playerid) == 0) return SendPM(playerid, PMError, "Shoma hich businessi nadarid", "You have no business", Tok);
     new bid = FindPlaceForEnter(playerid);
     if(bid == -1 || BizForThisPlace[bid] == -1) return SendPmBizNotExist(playerid, Tok);
     new BI = BizForThisPlace[bid];
@@ -198,7 +208,7 @@ CMD:sellbiz(playerid, params[]){
 }
 CMD:namebiz(playerid, params[]){
     new Tok = GetPlayerToken(playerid);
-    if(CheckPlayerNumberOfBiz(playerid) == 0) return SendPM(playerid, PMError, "Shoma hich businessi nadarid", "You have no business for sale", Tok);
+    if(CheckPlayerNumberOfBiz(playerid) == 0) return SendPM(playerid, PMError, "Shoma hich businessi nadarid", "You have no business", Tok);
     new bid = FindPlaceForEnter(playerid);
     if(bid == -1 || BizForThisPlace[bid] == -1) return SendPmBizNotExist(playerid, Tok);
     new BI = BizForThisPlace[bid];
@@ -209,6 +219,19 @@ CMD:namebiz(playerid, params[]){
     new NewName[41];
     if(sscanf(params, "s[41]", NewName)) return SendSyntaxCommand(playerid, "namebiz <Name>", Tok);
     SetBizName(BI, NewName);
+    return 1;
+}
+CMD:mybiz(playerid){
+    new BizNum = CheckPlayerNumberOfBiz(playerid);
+    new Tok = GetPlayerToken(playerid);
+    if(BizNum == 0) return SendPM(playerid, PMError, "Shoma hich businessi nadarid", "You have no business", Tok);
+    new DLGB[500];
+    for(new i; i < BizNum; i++){
+        new BI = GetPlayerBizIndexID(playerid, i+1);
+        if(i == 0) format(DLGB, sizeof(DLGB), "Business ID %d\n", BizID[BI]);
+        else format(DLGB, sizeof(DLGB), "%sBusiness ID %d\n", DLGB, BizID[BI]);
+    }
+    ShowPlayerDialog(playerid, 1818, DIALOG_STYLE_LIST, "My Biz", DLGB, "Ok", "");
     return 1;
 }
 forward BizBuyed(playerid, PLID, const Name[], Biz, pid, Token, MoneyForOldOwner);
