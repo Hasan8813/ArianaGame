@@ -116,7 +116,7 @@ stock SendSyntaxCommand(playerid, const Syntax[], Token){
     CheckPlayerOnlineToCMD(playerid);
     CheckPlayerTokenCmp(playerid, Token);
     new PMM[200];
-    format(PMM, sizeof(PMM), "Syntax: %s", Syntax);
+    format(PMM, sizeof(PMM), "Syntax: /%s", Syntax);
     SendLongMessage(playerid, 0xA5C9D3FF, PMM, Token);
     PlayerPlaySound(playerid, 1085, 0.0, 0.0, 0.0);
     return 1;

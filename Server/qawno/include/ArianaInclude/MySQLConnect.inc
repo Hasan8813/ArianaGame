@@ -63,7 +63,9 @@ stock MySQLConnectAndLogAndCreateTable(){
 			owner_pid INT DEFAULT -1,\
 			owner_name VARCHAR(25) NOT NULL DEFAULT 'None',\
 			bizfsprice INT DEFAULT 0,\
-			bizfund INT DEFAULT 0\
+			bizfund INT DEFAULT 0,\
+			bizprods INT DEFAULT 0,\
+			bizprodsmax INT DEFAULT 0\
         )");
         mysql_tquery(sql, "CREATE TABLE IF NOT EXISTS MoneyLog (\
     		id INT AUTO_INCREMENT PRIMARY KEY,\

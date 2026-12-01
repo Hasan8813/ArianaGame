@@ -3,14 +3,14 @@
 #endif
 #define _SPECIAL_BIZ_BY_MAMAD_PERSIAN_INC
 
-new BizID[MAX_BIZ], BizType[MAX_BIZ], BizName[MAX_BIZ][41], Text3D:BizLabel[MAX_BIZ], PlaceForThisBiz[MAX_BIZ], BizStandardPrice[MAX_BIZ], BizForSellPrice[MAX_BIZ], BizOwnerPID[MAX_BIZ], BizOwnerName[MAX_BIZ][25], BizFund[MAX_BIZ], BizReqLevel[MAX_BIZ];
+new BizID[MAX_BIZ], BizType[MAX_BIZ], BizName[MAX_BIZ][41], Text3D:BizLabel[MAX_BIZ], PlaceForThisBiz[MAX_BIZ], BizStandardPrice[MAX_BIZ], BizForSellPrice[MAX_BIZ], BizOwnerPID[MAX_BIZ], BizOwnerName[MAX_BIZ][25], BizFund[MAX_BIZ], BizReqLevel[MAX_BIZ], BizProds[MAX_BIZ], BizProdsMax[MAX_BIZ];
 
 //Type Enter Exit interiors
 #define                 INT_TYPE_GUNSHOP                1
 
 
 stock LoadAllBiz(){
-    mysql_tquery(sql, "SELECT bid, x, y, z, a, tx, ty, tz, ta, intid, mapicon, type, bname, stanprice, reqlevel, owner_pid, owner_name, bizfsprice, bizfund FROM biz ORDER by bid", "LoadedAllBiz");
+    mysql_tquery(sql, "SELECT bid, x, y, z, a, tx, ty, tz, ta, intid, mapicon, type, bname, stanprice, reqlevel, owner_pid, owner_name, bizfsprice, bizfund, bizprods, bizprodsmax FROM biz ORDER by bid", "LoadedAllBiz");
     return 1;
 }
 stock UpdateBizLabel(BID, bool:create = false){
@@ -50,6 +50,8 @@ public LoadedAllBiz(){
         cache_get_value_name(i, "owner_name", BizOwnerName[i]);
         cache_get_value_name_int(i, "bizfsprice", BizForSellPrice[i]);
         cache_get_value_name_int(i, "bizfund", BizFund[i]);
+        cache_get_value_name_int(i, "bizprods", BizProds[i]);
+        cache_get_value_name_int(i, "bizprodsmax", BizProdsMax[i]);
         if(mapicon > 0) CreateDynamicMapIcon(x, y, z, mapicon, 0, 0, 0, -1, 2000.0);
         CreateDynamicPickup(1239, 1, x, y, z, 0, 0, -1, 150.0);
         PlaceForThisBiz[i] = AddPlace(x, y, z, a, tx, ty, tz, ta, intid, BizType[i], i);
@@ -63,6 +65,13 @@ stock FindBizIndexID(Biz){
     for(new i; i < MAX_BIZ; i++){
         if(BizID[i] == Biz) return i;
     }return -1;
+}
+stock CheckPlayerNumberOfBiz(playerid){
+    new pid = GetPlayerPID(playerid);
+    new numbers;
+    for(new i; i < MAX_BIZ; i++){
+        if(BizOwnerPID[i] == pid) numbers++;
+    }return numbers;
 }
 stock SetBizName(Biz, const NameB[]){
     format(BizName[Biz], sizeof(BizName[Biz]), "%s", NameB);
@@ -87,7 +96,7 @@ CMD:bizstatus(playerid){
     format(MSG1, sizeof(MSG1), "Business Name: %s", BizName[BI]);
     SendLongMessage(playerid, -1, MSG1, Tok);
     FormatNumber(BizStandardPrice[BI], ValueStr);
-    format(MSG1, sizeof(MSG1), "Fund: {1A7936}$%s {FFFFFF}| Value: {1A7936}$%s", FundsStr, ValueStr);
+    format(MSG1, sizeof(MSG1), "Fund: {1A7936}$%s {FFFFFF}| Value: {1A7936}$%s {FFFFFF}| Prods: %d/%d", FundsStr, ValueStr, BizProds[BI], BizProdsMax[BI]);
     SendLongMessage(playerid, -1, MSG1, Tok);
     return 1;
 }
@@ -146,6 +155,21 @@ CMD:buybiz(playerid){
         BizBuyClosed[BI] = true;
         Querys++;
     }else SendPM(playerid, PMError, "In business forooshi nist", "This business is not for sale", Tok);
+    return 1;
+}
+CMD:sellbiz(playerid, params[]){
+    new Tok = GetPlayerToken(playerid);
+    if(CheckPlayerNumberOfBiz(playerid) == 0) return SendPM(playerid, PMError, "Shoma hich businessi nadarid", "You have no business for sale", Tok);
+    new bid = FindPlaceForEnter(playerid);
+    if(bid == -1 || BizForThisPlace[bid] == -1) return SendPmBizNotExist(playerid, Tok);
+    new BI = BizForThisPlace[bid];
+    if(BI == -1) return SendPmBizNotExist(playerid, Tok);
+    new PID = GetPlayerPID(playerid);
+    if(PID != BizOwnerPID[BI]) return SendPM(playerid, PMError, "Shoma maleke in business nistid", "You are not the owner of this business", Tok);
+    new NewPrice;
+    if(sscanf(params, "d", NewPrice)) return SendSyntaxCommand(playerid, "SellBiz <Price>", Tok), SendPM(playerid, PMWhite, "Baraye bastane foroosh gheymat ra 0 tanzim konid.", "Set the price to 0 to close the sale.", Tok);
+    BizForSellPrice[BI] = NewPrice;
+    UpdateBizLabel(BI);
     return 1;
 }
 forward BizBuyed(playerid, PLID, const Name[], Biz, pid, Token, MoneyForOldOwner);
