@@ -209,6 +209,7 @@ new VersionUpdate[MAX_PLAYERS], LastVersionUpdate[MAX_PLAYERS], LastUpdatePayChe
 //Zakhireye check point faal va id check point bazikon
 new bool:PlayerActiveCheckPoint[MAX_PLAYERS], PlayerCheckPoint[MAX_PLAYERS];
 
+new bool:MonthOldBusy;//Baraye include ResetTimePlayMon hast in
 
 //Reset kardane meghdarr vatiable moghe connect va disconnect
 stock ResetPlayerVariable(playerid){

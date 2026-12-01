@@ -120,6 +120,9 @@ CMD:buybiz(playerid){
         GetNameP(playerid);
         mysql_format(sql, query, sizeof(query), "UPDATE biz SET owner_pid = %d, owner_name = '%e', bizfsprice = 0 WHERE bid = %d -- PID:%d:%d", GetPlayerPID(playerid), Name, BizID[BI], playerid, Tok);
         mysql_pquery(sql, query, "BizBuyed", "idsdddd", playerid, PID, Name, BI, bid, Tok, BizForSellPrice[BI]);
+        SetInt(playerid, BizBuyIndexid, BI);
+        SetInt(playerid, BizBuyPrice, BizForSellPrice[BI]);
+
         BizBuyClosed[BI] = true;
         Querys++;
     }else if(BizOwnerPID[BI] == -1){
@@ -139,6 +142,8 @@ CMD:buybiz(playerid){
         GetNameP(playerid);
         mysql_format(sql, query, sizeof(query), "UPDATE biz SET owner_pid = %d, owner_name = '%e', bizfsprice = 0 WHERE bid = %d -- PID:%d:%d", GetPlayerPID(playerid), Name, BizID[BI], playerid, Tok);
         mysql_pquery(sql, query, "BizBuyed", "idsdddd", playerid, PID, Name, BI, bid, Tok, 0);
+        SetInt(playerid, BizBuyIndexid, BI);
+        SetInt(playerid, BizBuyPrice, BizStandardPrice[BI]);
         BizBuyClosed[BI] = true;
         Querys++;
     }else SendPM(playerid, PMError, "In business forooshi nist", "This business is not for sale", Tok);
@@ -146,13 +151,20 @@ CMD:buybiz(playerid){
 }
 forward BizBuyed(playerid, PLID, const Name[], Biz, pid, Token, MoneyForOldOwner);
 public BizBuyed(playerid, PLID, const Name[], Biz, pid, Token, MoneyForOldOwner){
-    BizBuyClosed[Biz] = false;
     Querys--;
+    DeleteV(playerid, BizBuyIndexid);
+    DeleteV(playerid, BizBuyPrice);
     if(MoneyForOldOwner > 0){
-        new query[100];
-        mysql_format(sql, query, sizeof(query), "UPDATE users SET pBank = pBank + %d WHERE pid = %d", MoneyForOldOwner, BizOwnerPID[Biz]);
-        mysql_pquery(sql, query, "MoneyForOldOwnerBiz");
-        Querys++;
+        new plid = GetPlayeridWithPID(BizOwnerPID[Biz]);
+        if(plid != -1){
+            SetPlayerPbank(plid, GetPlayerPbank(plid) + MoneyForOldOwner);
+            FlagUpdate(plid);
+        }else{
+            new query[100];
+            mysql_format(sql, query, sizeof(query), "UPDATE users SET pBank = pBank + %d WHERE pid = %d", MoneyForOldOwner, BizOwnerPID[Biz]);
+            mysql_pquery(sql, query, "MoneyForOldOwnerBiz");
+            Querys++;
+        }
     }
     BizOwnerPID[Biz] = PLID;
     format(BizOwnerName[Biz], 25, "%s", Name);

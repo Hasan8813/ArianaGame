@@ -187,3 +187,12 @@ stock FormatNumber(number, dest[], len = sizeof(dest)){
     format(dest, len, "%s", out);
     return pos;
 }
+stock GetPlayeridWithPID(pid){
+    new idd = -1;
+    foreach(new pl : Player){
+        if(GetPlayerPID(pl) == pid){
+            idd = pl;
+            break;
+        }
+    }return idd;
+}

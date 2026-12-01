@@ -214,6 +214,31 @@ public OnQueryError(errorid, const error[], const callback[], const query[], MyS
 		format(LogsError, sizeof(LogsError), "AccountLoginIp: %s", query);
 		SQLLogError(LogsError);
 		Querys--;
+	}else if(strcmp(callback,"ResetMonthlyNext1" , true) == 0){
+		format(LogsError, sizeof(LogsError), "ResetMonthlyNext1: %s", query);
+		SQLLogError(LogsError);
+		Querys--;
+		MonthOldBusy = false;
+	}else if(strcmp(callback,"ResetMonthlyNext2" , true) == 0){
+		format(LogsError, sizeof(LogsError), "ResetMonthlyNext2: %s", query);
+		SQLLogError(LogsError);
+		Querys--;
+		MonthOldBusy = false;
+	}else if(strcmp(callback,"ResetMonthlyNext3" , true) == 0){
+		format(LogsError, sizeof(LogsError), "ResetMonthlyNext3: %s", query);
+		SQLLogError(LogsError);
+		Querys--;
+		MonthOldBusy = false;
+	}else if(strcmp(callback,"UpdatedUsersMonth" , true) == 0){
+		format(LogsError, sizeof(LogsError), "UpdatedUsersMonth: %s", query);
+		SQLLogError(LogsError);
+		Querys--;
+		MonthOldBusy = false;
+	}else if(strcmp(callback,"MonthSettingUpdated" , true) == 0){
+		format(LogsError, sizeof(LogsError), "MonthSettingUpdated: %s", query);
+		SQLLogError(LogsError);
+		Querys--;
+		MonthOldBusy = false;
 	}new ID, TOKEN;
 	if(!ParseQueryPIDToken(query, ID, TOKEN)){
 		return 1;
@@ -292,7 +317,9 @@ public OnQueryError(errorid, const error[], const callback[], const query[], MyS
 		Querys--;
 		CheckPlayerOnlineToCMD(ID);
 		CheckPlayerTokenCmp(ID, TOKEN);
-		KickForHardWare(ID);
+		GiveMoney(ID, 1, GetInt(ID, BizBuyPrice), TOKEN);
+        MoneyLog(GetInt(ID, BizBuyPrice), ID, -1, -1, "Buybiz money back ID", "Query Error");
+		SendPM(ID, PMError, "Kharide business namovafagh bud", "Business purchase failed", TOKEN);
 	}return 1;
 }forward QueryUpdateLastLoginBazikon(); public QueryUpdateLastLoginBazikon() return Querys--;
 forward RefreshDataBase();
