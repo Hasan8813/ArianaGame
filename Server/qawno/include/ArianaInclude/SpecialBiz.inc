@@ -196,7 +196,7 @@ CMD:sellbiz(playerid, params[]){
     SetBizForSellPrice(BI, NewPrice);
     return 1;
 }
-CMD:bizname(playerid, params[]){
+CMD:namebiz(playerid, params[]){
     new Tok = GetPlayerToken(playerid);
     if(CheckPlayerNumberOfBiz(playerid) == 0) return SendPM(playerid, PMError, "Shoma hich businessi nadarid", "You have no business for sale", Tok);
     new bid = FindPlaceForEnter(playerid);
@@ -205,9 +205,9 @@ CMD:bizname(playerid, params[]){
     if(BI == -1) return SendPmBizNotExist(playerid, Tok);
     new PID = GetPlayerPID(playerid);
     if(PID != BizOwnerPID[BI]) return SendPM(playerid, PMError, "Shoma maleke in business nistid", "You are not the owner of this business", Tok);
+    if(strlen(params) > 40) return SendPM(playerid, PMError, "Esme business mitavanad hadeaksar 40 harf bashad", "The business name can be a maximum of 40 characters long", Tok);
     new NewName[41];
-    if(sscanf(params, "s[40]", NewName)) return SendSyntaxCommand(playerid, "namebiz <Name>", Tok);
-    if(strlen(NewName) > 40 || strlen(NewName) < 3) return SendPM(playerid, PMError, "Esme business bayad hadeaghal 3 harf va hadeaksar 40 harf bashad", "The business name must be at least 3 characters and at most 40 characters long", Tok);
+    if(sscanf(params, "s[41]", NewName)) return SendSyntaxCommand(playerid, "namebiz <Name>", Tok);
     SetBizName(BI, NewName);
     return 1;
 }
