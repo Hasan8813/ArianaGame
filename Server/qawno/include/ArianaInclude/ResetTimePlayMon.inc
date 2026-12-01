@@ -13,7 +13,7 @@ stock LoadMonthStats(){
     new query[100];
     mysql_format(sql, query, sizeof(query), "INSERT IGNORE INTO server_settings (name, value) VALUES ('MonthSettings', %d)", GetMonthKey());
     mysql_tquery(sql, query);
-    mysql_tquery(sql, "INSERT IGNORE INTO server_settings (name, value) VALUES ('MonthBizDune', 0)");
+    mysql_tquery(sql, "INSERT IGNORE INTO server_settings (name, value) VALUES ('MonthBizDone', 0)");
     mysql_tquery(sql, "SELECT value FROM server_settings WHERE name = 'MonthSettings'", "MonthStatsLoaded");
     return 1;
 }forward MonthStatsLoaded();
@@ -70,7 +70,7 @@ public ResetMonthlyNext2(newkey){
         UpdateBizLabel(indexbiz);
     }
     new query[100];
-    mysql_format(sql, query, sizeof(query), "UPDATE server_settings SET value = %d WHERE name = 'MonthSettings'", newkey);
+    mysql_format(sql, query, sizeof(query), "UPDATE server_settings SET value = %d WHERE name = 'MonthBizDone'", newkey);
     mysql_tquery(sql, query, "ResetMonthlyNext3", "d", newkey);
     return 1;
 }
