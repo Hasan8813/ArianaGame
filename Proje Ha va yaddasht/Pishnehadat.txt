@@ -1,1 +1,1 @@
-1. Vaghti bazikoni be dalile nadashtane time play mahane biz ya housesh parid 70 darsade standarde biz ya house be hesabesh variz beshe
+1. Ezafe kardane ye rcon command baraye restart imene server va ezafeye update hameye biz ha ghabl az restart ba callbacke UpdateAllBizToDataBase();

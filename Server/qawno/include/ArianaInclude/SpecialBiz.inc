@@ -2,17 +2,34 @@
 	#endinput
 #endif
 #define _SPECIAL_BIZ_BY_MAMAD_PERSIAN_INC
-
 new BizID[MAX_BIZ], BizType[MAX_BIZ], BizName[MAX_BIZ][41], Text3D:BizLabel[MAX_BIZ], PlaceForThisBiz[MAX_BIZ], BizStandardPrice[MAX_BIZ], BizForSellPrice[MAX_BIZ], BizOwnerPID[MAX_BIZ], BizOwnerName[MAX_BIZ][25], BizFund[MAX_BIZ], BizReqLevel[MAX_BIZ], BizProds[MAX_BIZ], BizProdsMax[MAX_BIZ];
-
 //Type Enter Exit interiors
 #define                 INT_TYPE_GUNSHOP                1
 
+new Iterator:Bizs<MAX_BIZ>;
 
-stock LoadAllBiz(){
-    mysql_tquery(sql, "SELECT bid, x, y, z, a, tx, ty, tz, ta, intid, mapicon, type, bname, stanprice, reqlevel, owner_pid, owner_name, bizfsprice, bizfund, bizprods, bizprodsmax FROM biz ORDER by bid", "LoadedAllBiz");
+stock BizFlagUpdate(Biz){
+    if(Iter_Contains(Bizs, Biz)) return 1;
+    Iter_Add(Bizs, Biz);
     return 1;
 }
+stock LoadAllBiz(){
+    mysql_tquery(sql, "SELECT bid, x, y, z, a, tx, ty, tz, ta, intid, mapicon, type, bname, stanprice, reqlevel, owner_pid, owner_name, bizfsprice, bizfund, bizprods, bizprodsmax FROM biz ORDER by bid", "LoadedAllBiz");
+    SetTimer("UpdateAllBizToDataBase", 10000, true);
+    return 1;
+}
+forward UpdateAllBizToDataBase();
+public UpdateAllBizToDataBase(){
+    if(Iter_Count(Bizs) == 0) return 1;
+    foreach(new bi : Bizs){
+        new query[250];
+        mysql_format(sql, query, sizeof(query), "UPDATE biz SET bname = '%e', owner_name = '%e', bizfsprice = %d, bizfund = %d, bizprods = %d WHERE bid = %d", BizName[bi], BizOwnerName[bi], BizForSellPrice[bi], BizFund[bi], BizProds[bi], BizID[bi]);
+        mysql_pquery(sql, query, "BizUpdated", "d", bi);
+        Querys++;
+        printf("BizID %d updated", BizID[bi]);
+    }
+    return 1;
+}forward BizUpdated(Biz); public BizUpdated(Biz) return Querys--, Iter_Remove(Bizs, Biz);
 stock UpdateBizLabel(BID, bool:create = false){
     new StrLabel[400];
     if(BizOwnerPID[BID] == -1) format(StrLabel, sizeof(StrLabel), "Business ID %d\n{36F5A5}Business Price: {1A7936}$%d\n{36F5A5}Required Level: {F3F3F3}%d\n{36F5A5}Use the {F3F3F3}/buybiz {36F5A5}command to purchase this business\n{F3F3F3}Use /Enter to enter", BizID[BID], BizStandardPrice[BID], BizReqLevel[BID]);
@@ -74,13 +91,21 @@ stock CheckPlayerNumberOfBiz(playerid){
     }return numbers;
 }
 stock SetBizName(Biz, const NameB[]){
-    format(BizName[Biz], sizeof(BizName[Biz]), "%s", NameB);
+    format(BizName[Biz], sizeof(BizName[]), "%s", NameB);
     UpdateBizLabel(Biz);
+    BizFlagUpdate(Biz);
     return 1;
 }
 stock SetBizStandardPrice(Biz, Price){
     BizStandardPrice[Biz] = Price;
     UpdateBizLabel(Biz);
+    BizFlagUpdate(Biz);
+    return 1;
+}
+stock SetBizForSellPrice(Biz, Price){
+    BizForSellPrice[Biz] = Price;
+    UpdateBizLabel(Biz);
+    BizFlagUpdate(Biz);
     return 1;
 }
 stock SendPmBizNotExist(playerid, Tok) return SendPM(playerid, PMError, "Shoma nazdike hich Businessi nistid", "You are not near any business", Tok);
@@ -167,9 +192,23 @@ CMD:sellbiz(playerid, params[]){
     new PID = GetPlayerPID(playerid);
     if(PID != BizOwnerPID[BI]) return SendPM(playerid, PMError, "Shoma maleke in business nistid", "You are not the owner of this business", Tok);
     new NewPrice;
-    if(sscanf(params, "d", NewPrice)) return SendSyntaxCommand(playerid, "SellBiz <Price>", Tok), SendPM(playerid, PMWhite, "Baraye bastane foroosh gheymat ra 0 tanzim konid.", "Set the price to 0 to close the sale.", Tok);
-    BizForSellPrice[BI] = NewPrice;
-    UpdateBizLabel(BI);
+    if(sscanf(params, "d", NewPrice)) return SendSyntaxCommand(playerid, "sellbiz <Price>", Tok), SendPM(playerid, PMWhite, "Baraye bastane foroosh gheymat ra 0 tanzim konid.", "Set the price to 0 to close the sale.", Tok);
+    SetBizForSellPrice(BI, NewPrice);
+    return 1;
+}
+CMD:bizname(playerid, params[]){
+    new Tok = GetPlayerToken(playerid);
+    if(CheckPlayerNumberOfBiz(playerid) == 0) return SendPM(playerid, PMError, "Shoma hich businessi nadarid", "You have no business for sale", Tok);
+    new bid = FindPlaceForEnter(playerid);
+    if(bid == -1 || BizForThisPlace[bid] == -1) return SendPmBizNotExist(playerid, Tok);
+    new BI = BizForThisPlace[bid];
+    if(BI == -1) return SendPmBizNotExist(playerid, Tok);
+    new PID = GetPlayerPID(playerid);
+    if(PID != BizOwnerPID[BI]) return SendPM(playerid, PMError, "Shoma maleke in business nistid", "You are not the owner of this business", Tok);
+    new NewName[41];
+    if(sscanf(params, "s[40]", NewName)) return SendSyntaxCommand(playerid, "namebiz <Name>", Tok);
+    if(strlen(NewName) > 40 || strlen(NewName) < 3) return SendPM(playerid, PMError, "Esme business bayad hadeaghal 3 harf va hadeaksar 40 harf bashad", "The business name must be at least 3 characters and at most 40 characters long", Tok);
+    SetBizName(BI, NewName);
     return 1;
 }
 forward BizBuyed(playerid, PLID, const Name[], Biz, pid, Token, MoneyForOldOwner);

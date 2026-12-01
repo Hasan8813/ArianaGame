@@ -201,6 +201,10 @@ public OnQueryError(errorid, const error[], const callback[], const query[], MyS
 		format(LogsError, sizeof(LogsError), "GoldLog: %s", query);
 		SQLLogError(LogsError);
 		Querys--;
+	}else if(strcmp(callback, "BizUpdated", true) == 0){
+		format(LogsError, sizeof(LogsError), "BizUpdated: %s", query);
+		SQLLogError(LogsError);
+		Querys--;
 	}else if(strcmp(callback, "TempBanCallback", true) == 0){
 		format(LogsError, sizeof(LogsError), "TempBans: %s", query);
 		SQLLogError(LogsError);
