@@ -55,6 +55,10 @@ public ResetMonthlyNext2(newkey){
             new plid = GetPlayeridWithPID(BizOwnerPID[indexbiz]);
             new BizST = (BizStandardPrice[indexbiz] * 60) / 100;
             if(plid != -1){
+                new PM1[200], PM2[200];
+                format(PM1, sizeof(PM1), "Businesse shoma ba ID %d be dalile nadashtane time playe mahane be dolat forukhte shod va 60%% darsade arzeshe biz be hesabe shoma variz shod", BizID[indexbiz]);
+                format(PM2, sizeof(PM2), "Your business ID %d was sold to the government due to a lack of monthly playtime, and 60%% of its value has been deposited into your account", BizID[indexbiz]);
+                SendPM(plid, PMWhite, PM1, PM2, GetPlayerToken(plid));
                 SetPlayerPbank(plid, GetPlayerPbank(plid) + BizST);
                 FlagUpdate(plid);
             }else{

@@ -315,11 +315,14 @@ public OnQueryError(errorid, const error[], const callback[], const query[], MyS
 		format(LogsError, sizeof(LogsError), "BuyBiz: %s", query);
 		SQLLogError(LogsError);
 		Querys--;
+		BizBuyClosed[GetInt(ID, BizBuyIndexid)] = false;
 		CheckPlayerOnlineToCMD(ID);
 		CheckPlayerTokenCmp(ID, TOKEN);
 		GiveMoney(ID, 1, GetInt(ID, BizBuyPrice), TOKEN);
         MoneyLog(GetInt(ID, BizBuyPrice), ID, -1, -1, "Buybiz money back ID", "Query Error");
 		SendPM(ID, PMError, "Kharide business namovafagh bud", "Business purchase failed", TOKEN);
+		DeleteV(ID, BizBuyIndexid);
+    	DeleteV(ID, BizBuyPrice);
 	}return 1;
 }forward QueryUpdateLastLoginBazikon(); public QueryUpdateLastLoginBazikon() return Querys--;
 forward RefreshDataBase();

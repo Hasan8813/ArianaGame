@@ -198,6 +198,9 @@ new PWeaponLicense[MAX_PLAYERS];
 #define XP_FOR_LEVEL_UP 11
 
 
+#define                                 MAX_BIZ                            500
+
+
 
 // 								Variable 								//
 //Baraye systeme token dadan be bazikonan
@@ -209,7 +212,7 @@ new VersionUpdate[MAX_PLAYERS], LastVersionUpdate[MAX_PLAYERS], LastUpdatePayChe
 //Zakhireye check point faal va id check point bazikon
 new bool:PlayerActiveCheckPoint[MAX_PLAYERS], PlayerCheckPoint[MAX_PLAYERS];
 
-new bool:MonthOldBusy;//Baraye include ResetTimePlayMon hast in
+new bool:MonthOldBusy, bool:BizBuyClosed[MAX_BIZ];//Baraye include ResetTimePlayMon hast in
 
 //Reset kardane meghdarr vatiable moghe connect va disconnect
 stock ResetPlayerVariable(playerid){

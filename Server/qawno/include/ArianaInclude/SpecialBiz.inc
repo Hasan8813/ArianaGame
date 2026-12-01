@@ -3,8 +3,7 @@
 #endif
 #define _SPECIAL_BIZ_BY_MAMAD_PERSIAN_INC
 
-#define                                 MAX_BIZ                            500
-new BizID[MAX_BIZ], BizType[MAX_BIZ], BizName[MAX_BIZ][41], Text3D:BizLabel[MAX_BIZ], PlaceForThisBiz[MAX_BIZ], BizStandardPrice[MAX_BIZ], BizForSellPrice[MAX_BIZ], BizOwnerPID[MAX_BIZ], BizOwnerName[MAX_BIZ][25], BizFund[MAX_BIZ], BizReqLevel[MAX_BIZ], bool:BizBuyClosed[MAX_BIZ];
+new BizID[MAX_BIZ], BizType[MAX_BIZ], BizName[MAX_BIZ][41], Text3D:BizLabel[MAX_BIZ], PlaceForThisBiz[MAX_BIZ], BizStandardPrice[MAX_BIZ], BizForSellPrice[MAX_BIZ], BizOwnerPID[MAX_BIZ], BizOwnerName[MAX_BIZ][25], BizFund[MAX_BIZ], BizReqLevel[MAX_BIZ];
 
 //Type Enter Exit interiors
 #define                 INT_TYPE_GUNSHOP                1
@@ -154,6 +153,7 @@ public BizBuyed(playerid, PLID, const Name[], Biz, pid, Token, MoneyForOldOwner)
     Querys--;
     DeleteV(playerid, BizBuyIndexid);
     DeleteV(playerid, BizBuyPrice);
+    BizBuyClosed[Biz] = false;
     if(MoneyForOldOwner > 0){
         new plid = GetPlayeridWithPID(BizOwnerPID[Biz]);
         if(plid != -1){
