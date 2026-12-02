@@ -32,7 +32,7 @@ public UpdatePlayerData(){
         }
         if(VersionUpdate[PL] <= LastVersionUpdate[PL]) continue;
         SaveSeq[PL]++;
-        new query[500];
+        new query[700];
         mysql_format(sql, query, sizeof(query), "UPDATE users SET pMoney = %d, pBank = %d, pGold = %d, pLevel = %d, pXP = %d, pMonthTimePlay = %d, pTimeplay = %d, pTimeplaymin = %d, pLang = %d, pSex = %d, AutoLogin = %d, pDrivLic = %d, pFlyLic = %d, pSailingLic = %d, pWeaponLic = %d, pWanted = %d, pJobId = %d, pSaveSeq = %d WHERE pid = %d AND pSaveSeq < %d -- PID:%d:%d", GetPlayerPmoney(PL), GetPlayerPbank(PL), GetPlayerPgold(PL), GetPlayerPlevel(PL), GetPlayerPXP(PL), GetPlayerPmonthtimeplay(PL), GetPlayerPtimeplay(PL), GetPlayerPtimeplaymin(PL), GetPlayerPlanguage(PL), GetPlayerPsex(PL), GetPlayerPAutoLogin(PL), GetPlayerPdrivlic(PL), GetPlayerPflylic(PL), GetPlayerPsailinglic(PL), GetPlayerPweaponlic(PL), GetPlayerPwanted(PL), GetPlayerPjob(PL), SaveSeq[PL], GetPlayerPID(PL), SaveSeq[PL], PL, TK);
         mysql_pquery(sql, query, "UpdateDataCallback", "iii", PL, VersionUpdate[PL], TK);
         Querys++;
@@ -52,7 +52,7 @@ public UpdatePlayerDataDisconnect(playerid, token){
     CheckPlayerTokenCmp(playerid, token);
     UpdatePayCheck(playerid, false, token);
     SaveSeq[playerid]++;
-    new query[500];
+    new query[700];
     mysql_format(sql, query, sizeof(query), "UPDATE users SET pMoney = %d, pBank = %d, pGold = %d, pLevel = %d, pXP = %d, pMonthTimePlay = %d, pTimeplay = %d, pTimeplaymin = %d, pLang = %d, pSex = %d, AutoLogin = %d, pDrivLic = %d, pFlyLic = %d, pSailingLic = %d, pWeaponLic = %d, pWanted = %d, pJobId = %d, pSaveSeq = %d WHERE pid = %d AND pSaveSeq < %d -- PID:%d:%d", GetPlayerPmoney(playerid), GetPlayerPbank(playerid), GetPlayerPgold(playerid), GetPlayerPlevel(playerid), GetPlayerPXP(playerid), GetPlayerPmonthtimeplay(playerid), GetPlayerPtimeplay(playerid), GetPlayerPtimeplaymin(playerid), GetPlayerPlanguage(playerid), GetPlayerPsex(playerid), GetPlayerPAutoLogin(playerid), GetPlayerPdrivlic(playerid), GetPlayerPflylic(playerid), GetPlayerPsailinglic(playerid), GetPlayerPweaponlic(playerid), GetPlayerPwanted(playerid), GetPlayerPjob(playerid), SaveSeq[playerid], GetPlayerPID(playerid), SaveSeq[playerid], playerid, token);
     mysql_pquery(sql, query, "UpdateDataCallbackDisconnect");
     Querys++;

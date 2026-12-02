@@ -30,9 +30,9 @@ public UpdateAllBizToDataBase(){
     return 1;
 }forward BizUpdated(Biz); public BizUpdated(Biz) return Querys--, Iter_Remove(Bizs, Biz);
 stock UpdateBizLabel(BID, bool:create = false){
-    new StrLabel[400];
-    if(BizOwnerPID[BID] == -1) format(StrLabel, sizeof(StrLabel), "Business ID %d\n{36F5A5}Business Price: {1A7936}$%d\n{36F5A5}Required Level: {F3F3F3}%d\n{36F5A5}Use the {F3F3F3}/buybiz {36F5A5}command to purchase this business\n{F3F3F3}Use /Enter to enter", BizID[BID], BizStandardPrice[BID], BizReqLevel[BID]);
-    else if(BizOwnerPID[BID] > 0 && BizForSellPrice[BID] > 0) format(StrLabel, sizeof(StrLabel), "Business ID %d\n{F3F3F3}%s\n{36F5A5}The owner of this business: {F3F3F3}%s\n{36F5A5}Business Price: {1A7936}$%d\n{36F5A5}Required Level: {F3F3F3}%d\n{36F5A5}Use the {F3F3F3}/buybiz {36F5A5}command to purchase this business\n{F3F3F3}Use /Enter to enter", BizID[BID], BizName[BID], BizOwnerName[BID], BizForSellPrice[BID], BizReqLevel[BID]);
+    new StrLabel[400], PriceB[40];
+    if(BizOwnerPID[BID] == -1) FormatNumber(BizStandardPrice[BID], PriceB), format(StrLabel, sizeof(StrLabel), "Business ID %d\n{36F5A5}Business Price: {1A7936}$%s\n{36F5A5}Required Level: {F3F3F3}%d\n{36F5A5}Use the {F3F3F3}/buybiz {36F5A5}command to purchase this business\n{F3F3F3}Use /Enter to enter", BizID[BID], PriceB, BizReqLevel[BID]);
+    else if(BizOwnerPID[BID] > 0 && BizForSellPrice[BID] > 0) FormatNumber(BizForSellPrice[BID], PriceB), format(StrLabel, sizeof(StrLabel), "Business ID %d\n{F3F3F3}%s\n{36F5A5}The owner of this business: {F3F3F3}%s\n{36F5A5}Business Price: {1A7936}$%s\n{36F5A5}Required Level: {F3F3F3}%d\n{36F5A5}Use the {F3F3F3}/buybiz {36F5A5}command to purchase this business\n{F3F3F3}Use /Enter to enter", BizID[BID], BizName[BID], BizOwnerName[BID], PriceB, BizReqLevel[BID]);
     else format(StrLabel, sizeof(StrLabel), "Business ID %d\n{F3F3F3}%s\n{36F5A5}The owner of this business: {F3F3F3}%s\n{F3F3F3}Use /Enter to enter", BizID[BID], BizName[BID], BizOwnerName[BID]);
     if(create) BizLabel[BID] =  CreateDynamic3DTextLabel(StrLabel, 0x36F5A5FF, PlaceX[PlaceForThisBiz[BID]], PlaceY[PlaceForThisBiz[BID]], PlaceZ[PlaceForThisBiz[BID]], 8.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, 0, 0, -1, 150.0);
     else UpdateDynamic3DTextLabelText(BizLabel[BID], 0x36F5A5FF, StrLabel);
@@ -203,6 +203,7 @@ CMD:sellbiz(playerid, params[]){
     if(PID != BizOwnerPID[BI]) return SendPM(playerid, PMError, "Shoma maleke in business nistid", "You are not the owner of this business", Tok);
     new NewPrice;
     if(sscanf(params, "d", NewPrice)) return SendSyntaxCommand(playerid, "sellbiz <Price>", Tok), SendPM(playerid, PMWhite, "Baraye bastane foroosh gheymat ra 0 tanzim konid.", "Set the price to 0 to close the sale.", Tok);
+    if(NewPrice > 1000000000 || NewPrice < 0) return SendPM(playerid, PMError, "Gheymate business bayad beyne $1 ta $1,000,000,000 bashad", "The business price must be between $1 and $1,000,000,000.", Tok);
     SetBizForSellPrice(BI, NewPrice);
     return 1;
 }
@@ -231,8 +232,39 @@ CMD:mybiz(playerid){
         if(i == 0) format(DLGB, sizeof(DLGB), "Business ID %d\n", BizID[BI]);
         else format(DLGB, sizeof(DLGB), "%sBusiness ID %d\n", DLGB, BizID[BI]);
     }
-    ShowPlayerDialog(playerid, 1818, DIALOG_STYLE_LIST, "My Biz", DLGB, "Ok", "");
+    ShowPlayerDialog(playerid, DIALOGID_MYBIZ, DIALOG_STYLE_LIST, "My biz", DLGB, "Select", "Cancel");
+    SetShowingDialog(playerid, DIALOGID_MYBIZ);
     return 1;
+}
+SetDialogList(DIALOGID_MYBIZ){
+    CheckPlayerOnlineAndLogin(playerid);
+    CheckShowingDialog(playerid, DIALOGID_MYBIZ);
+    if(!response) return ResetShowingDialog(playerid);
+    new BIZNUM = CheckPlayerNumberOfBiz(playerid);
+    if(listitem >= BIZNUM || listitem < 0) return ResetShowingDialog(playerid);
+    new BI = GetPlayerBizIndexID(playerid, listitem+1);
+    new BIZi[400], FSP[30], Value[40], Fund[40];
+    FormatNumber(BizFund[BI], Fund);
+    FormatNumber(BizStandardPrice[BI], Value);
+    if(BizForSellPrice[BI] == 0) FSP = "{FF0000}No";
+    else FormatNumber(BizForSellPrice[BI], FSP), format(FSP, sizeof(FSP), "{1A7936}$%s", FSP);
+    format(BIZi, sizeof(BIZi), "{FFFFFF}ID: %d\nName: %s\nValue: {1A7936}%s\n{FFFFFF}For Sale: %s\n{FFFFFF}Level: %d\nFund: {1A7936}%s\n{FFFFFF}Prods: %d/%d", BizID[BI], BizName[BI], Value, FSP, BizReqLevel[BI], Fund, BizProds[BI], BizProdsMax[BI]);
+    ShowPlayerDialog(playerid, DIALOGID_BIZINFO, DIALOG_STYLE_MSGBOX, "Biz information", BIZi, "Ok", "Back");
+    return SetShowingDialog(playerid, DIALOGID_BIZINFO);
+}SetDialogMSG(DIALOGID_BIZINFO){
+    CheckPlayerOnlineAndLogin(playerid);
+    CheckShowingDialog(playerid, DIALOGID_BIZINFO);
+    if(!response){
+        new BizNum = CheckPlayerNumberOfBiz(playerid);
+        new DLGB[500];
+        for(new i; i < BizNum; i++){
+            new BI = GetPlayerBizIndexID(playerid, i+1);
+            if(i == 0) format(DLGB, sizeof(DLGB), "Business ID %d\n", BizID[BI]);
+            else format(DLGB, sizeof(DLGB), "%sBusiness ID %d\n", DLGB, BizID[BI]);
+        }
+        ShowPlayerDialog(playerid, DIALOGID_MYBIZ, DIALOG_STYLE_LIST, "My biz", DLGB, "Select", "Cancel");
+        return SetShowingDialog(playerid, DIALOGID_MYBIZ);
+    }return ResetShowingDialog(playerid);
 }
 forward BizBuyed(playerid, PLID, const Name[], Biz, pid, Token, MoneyForOldOwner);
 public BizBuyed(playerid, PLID, const Name[], Biz, pid, Token, MoneyForOldOwner){

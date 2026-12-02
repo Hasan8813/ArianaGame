@@ -31,6 +31,8 @@
 #define 								DIALOGID_VALIDATEEMAIL 								1012
 #define 								DIALOGID_SETTINGS 								1013
 #define 								DIALOGID_LICENSES 								1014
+#define 								DIALOGID_MYBIZ 								1015
+#define 								DIALOGID_BIZINFO 								1016
 
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[]){
 	switch(dialogid){
@@ -48,6 +50,8 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[]){
 		SetDialogIDList(DIALOGID_SETTINGS);
 		SetDialogIDMSG(DIALOGID_STATS);
 		SetDialogIDMSG(DIALOGID_LICENSES);
+		SetDialogIDList(DIALOGID_MYBIZ);
+		SetDialogIDMSG(DIALOGID_BIZINFO);
 	}     
 	return 1;
 }
