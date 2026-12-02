@@ -43,8 +43,8 @@
 #include 								<ArianaInclude/SystemBans.inc>//Systeme temp ban(Ban movaghat)
 #include 								<ArianaInclude/ItemsPrice.inc>//Systeme gheymat gozari mesle gheymate gold
 #include 								<ArianaInclude/XpAndLevel.inc>//Systeme level va xp
-#include 								<ArianaInclude/SystemeExam.inc>//Systeme exam
 #include 								<ArianaInclude/WeaponLic.inc>//Systeme teste lic weapon
+#include 								<ArianaInclude/SystemeExam.inc>//Systeme exam
 #include 								<ArianaInclude/SpecialBiz.inc>//Systeme biz ha
 #include 								<ArianaInclude/ResetTimePlayMon.inc>//Reset kardane time mahane bazikonan
 // 									**************************************** 							//
@@ -440,17 +440,15 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 	return 1;
 }
 public OnPlayerShootDynamicObject(playerid, weaponid, STREAMER_TAG_OBJECT:objectid, Float:x, Float:y, Float:z){
-	if(objectid == WPO[0]){
-		SendClientMessage(playerid, -1, "1");
-	}else if(objectid == WPO[1]){
-		SendClientMessage(playerid, -1, "2");
-	}else if(objectid == WPO[2]){
-		SendClientMessage(playerid, -1, "3");
-	}
+	if(objectid == WPO[0] || objectid == WPO[1] || objectid == WPO[2]) ObjectWepLicShootet(playerid);
+	return 1;
+}
+public OnDynamicObjectMoved(STREAMER_TAG_OBJECT:objectid){
+	if(objectid == WPO[0] || objectid == WPO[1] || objectid == WPO[2]) ObjectWepLicMoved();
 	return 1;
 }
 CMD:gun(playerid){
-	GivePlayerWeapon(playerid, WEAPON_RIFLE, 40);
+	GivePlayerWeapon(playerid, WEAPON_M4, 500);
 	return 1;
 }
 CMD:mypos(playerid){

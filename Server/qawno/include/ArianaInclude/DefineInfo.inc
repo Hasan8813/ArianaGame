@@ -174,6 +174,7 @@ new PWeaponLicense[MAX_PLAYERS];
 #define		STATE_DMV_TEST 1
 #define 	STATE_FLYSCHOOL_TEST 2
 #define 	STATE_SAILING_TEST 3
+#define 	STATE_WEAPON_TEST 4
 
 #define SetPState(%0,%1) SetInt(%0, PState, %1)
 #define GetPState(%0) GetInt(%0, PState)

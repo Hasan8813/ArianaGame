@@ -17,8 +17,8 @@ stock LoadMapExam(){
 	CreateDynamicPickup(1581, 1, 415.045288, 2535.450683, 19.058437, 0, 0, -1, 200.0);
 	Create3DTextLabel("To obtain a driving license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, 1353.544921, -2343.492187, 13.546875, 5.0, 0, true, DMV_LIC_FEE);
 	Create3DTextLabel("To obtain a sailing license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, -1769.167480, -184.762985, 3.554687, 5.0, 0, true, SAILING_LIC_FEE);
-	Create3DTextLabel("To obtain a flying license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, 415.045288, 2535.450683, 19.058437, 5.0, 0, true, FLY_LIC_FEE);
-    return 1;
+    Create3DTextLabel("To obtain a flying license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, 415.045288, 2535.450683, 19.058437, 5.0, 0, true, FLY_LIC_FEE);
+	return 1;
 }
 new ParkinPosAct[3], Iterator:ExamLic<MAX_PLAYERS>, TimerExamLic = -1;
 new const Float:ParkingPosExam[3][7][4] = {
@@ -274,15 +274,17 @@ public CheckPlayerExamLic(){
 }
 CMD:exam(playerid){
 	new TOK = GetPlayerToken(playerid);
-	if(GetPState(playerid) >= 1 && GetPState(playerid) <= 3) return SendPM(playerid, PMError, "Shoma dar azmun hastid", "You are in an exam", TOK);
-	if(GetPlayerVirtualWorld(playerid) != 0 || GetPlayerInterior(playerid) != 0) return SendPM(playerid, PMError, "Shoma dar makane hich yek az azmun ha nistid", "You are not at the location of any exam", TOK);
+	if(GetPState(playerid) >= 1 && GetPState(playerid) <= 4) return SendPM(playerid, PMError, "Shoma dar azmun hastid", "You are in an exam", TOK);
+	new Virt = GetPlayerVirtualWorld(playerid), Inter = GetPlayerInterior(playerid);
 	if(IsPlayerInAnyVehicle(playerid)) return SendPM(playerid, PMError, "Baraye estefade az in dastur bayad piyade bashid", "You must be on foot to use the command", TOK);
-	if(IsPlayerInRangeOfPoint(playerid, 2.0, 1353.544921, -2343.492187, 13.546875)){
+	if(IsPlayerInRangeOfPoint(playerid, 2.0, 1353.544921, -2343.492187, 13.546875) && Virt == 0 && Inter == 0){
 		StartTestLicense(playerid, 1, TOK);
-	}else if(IsPlayerInRangeOfPoint(playerid, 2.0, 415.045288, 2535.450683, 19.058437)){
+	}else if(IsPlayerInRangeOfPoint(playerid, 2.0, 415.045288, 2535.450683, 19.058437) && Virt == 0 && Inter == 0){
 		StartTestLicense(playerid, 2, TOK);
-	}else if(IsPlayerInRangeOfPoint(playerid, 2.0, -1769.167480, -184.762985, 3.554687)){
+	}else if(IsPlayerInRangeOfPoint(playerid, 2.0, -1769.167480, -184.762985, 3.554687) && Virt == 0 && Inter == 0){
 		StartTestLicense(playerid, 3, TOK);
+	}else if(IsPlayerInRangeOfPoint(playerid, 2.0, 295.702056, -58.774757, 1001.275625) && Virt == WorldPlaceWeaponLic && Inter == 4){
+		StartTestWeaponLicens(playerid, TOK);
 	}else{
 		SendPM(playerid, PMError, "Shoma dar makane hich yek az azmun ha nistid", "You are not at the location of any exam", TOK);
 	}return 1;
