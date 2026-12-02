@@ -5,6 +5,10 @@
 
 
 #define MAX_PLACES   1000
+//Type Enter Exit interiors
+#define                 INT_TYPE_GUNSHOP                1
+#define                 INT_TYPE_GUN_TRAINING               2
+
 
 //***********Dast kari nashe*************//
 #define CELL_SIZE    100.0
@@ -39,6 +43,7 @@ stock FindPlaceForEnter(playerid){
         }
     }return -1;
 }
+
 stock AddPlace(Float:x, Float:y, Float:z, Float:a, Float:tox, Float:toy, Float:toz, Float:toa, int_id, type, PlaceForBiz = -1){
     if(PlaceCount >= MAX_PLACES) return -1;
     new pid = PlaceCount++;
@@ -66,6 +71,7 @@ stock RemovePlace(pid){
         SetCameraBehindPlayer(p);
     }return 1;
 }
+stock GetWorldPlace(indexid) return 1000+indexid;
 CMD:enter(playerid){
     new Tok = GetPlayerToken(playerid);
     if(PlayerPlace[playerid] != -1) return SendPM(playerid, PMError, "Shoma nazdike hich dare vorudi nistid", "You are not near any entrance valley", Tok);

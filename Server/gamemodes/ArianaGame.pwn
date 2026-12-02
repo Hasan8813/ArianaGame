@@ -44,6 +44,7 @@
 #include 								<ArianaInclude/ItemsPrice.inc>//Systeme gheymat gozari mesle gheymate gold
 #include 								<ArianaInclude/XpAndLevel.inc>//Systeme level va xp
 #include 								<ArianaInclude/SystemeExam.inc>//Systeme exam
+#include 								<ArianaInclude/WeaponLic.inc>//Systeme teste lic weapon
 #include 								<ArianaInclude/SpecialBiz.inc>//Systeme biz ha
 #include 								<ArianaInclude/ResetTimePlayMon.inc>//Reset kardane time mahane bazikonan
 // 									**************************************** 							//
@@ -78,6 +79,7 @@ public OnGameModeInit(){
 	StartTimerUpdateData();
 	LoadAllZoneArea();//Sakhte zone(Mantaghe ha) mesle area69 ke vaghti beri tush ekhtar migiri
 	LoadAllBiz();//Load kardane hameye special biz ha
+	LoadWeaponLicSystem();//Load Systeme weapon lic
 	SetTimer("RefreshDataBase", 60000, true);//Recresh data base mesle time premium ha
 	//StartRefreshGoldPrice();//Start gheymat gozari bar asase gheymate lahzeyiye tala
 	LoadAllMap();//Load All Maperis
@@ -437,6 +439,20 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid){
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z){
 	return 1;
 }
+public OnPlayerShootDynamicObject(playerid, weaponid, STREAMER_TAG_OBJECT:objectid, Float:x, Float:y, Float:z){
+	if(objectid == WPO[0]){
+		SendClientMessage(playerid, -1, "1");
+	}else if(objectid == WPO[1]){
+		SendClientMessage(playerid, -1, "2");
+	}else if(objectid == WPO[2]){
+		SendClientMessage(playerid, -1, "3");
+	}
+	return 1;
+}
+CMD:gun(playerid){
+	GivePlayerWeapon(playerid, WEAPON_RIFLE, 40);
+	return 1;
+}
 CMD:mypos(playerid){
 	new Float:mp[4];
 	GetPlayerPos(playerid, mp[0], mp[1], mp[2]);
@@ -495,17 +511,11 @@ CMD:cancel(playerid, params[]){
 	return 1;
 }
 CMD:int0(playerid){
-	UpdateBizLabel(0);
+	SetPlayerInterior(playerid, 4);
+	SetPlayerPos(playerid, 291.7626, -80.1306, 1001.5156);
 	return 1;
 }
-CMD:int1(playerid){
-	UpdateBizLabel(1);
-	return 1;
-}
-CMD:int2(playerid){
-	UpdateBizLabel(2);
-	return 1;
-}
+
 CMD:goto(playerid, params[]){
 	new gid;
 	if(sscanf(params, "d", gid)) return SendClientMessage(playerid, -1, "id playerooo bede /goto <PlayerID>");

@@ -42,6 +42,8 @@ public OnGameModeInit()
 	return 1;
 }
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ){
-	SetPlayerPos(playerid, fX, fY, fZ);
+	//SetPlayerPos(playerid, fX, fY, fZ);
+	SetPlayerInterior(playerid, 4);
+	SetPlayerPos(playerid, 301.704101, -75.168151, 1001.515625);
 	return 1;
 }

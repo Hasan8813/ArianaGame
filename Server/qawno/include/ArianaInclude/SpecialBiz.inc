@@ -3,8 +3,7 @@
 #endif
 #define _SPECIAL_BIZ_BY_MAMAD_PERSIAN_INC
 new BizID[MAX_BIZ], BizType[MAX_BIZ], BizName[MAX_BIZ][41], Text3D:BizLabel[MAX_BIZ], PlaceForThisBiz[MAX_BIZ], BizStandardPrice[MAX_BIZ], BizForSellPrice[MAX_BIZ], BizOwnerPID[MAX_BIZ], BizOwnerName[MAX_BIZ][25], BizFund[MAX_BIZ], BizReqLevel[MAX_BIZ], BizProds[MAX_BIZ], BizProdsMax[MAX_BIZ];
-//Type Enter Exit interiors
-#define                 INT_TYPE_GUNSHOP                1
+
 
 new Iterator:Bizs<MAX_BIZ>;
 
