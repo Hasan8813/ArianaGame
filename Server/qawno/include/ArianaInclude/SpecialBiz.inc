@@ -229,6 +229,7 @@ CMD:mybiz(playerid){
     new DLGB[500];
     for(new i; i < BizNum; i++){
         new BI = GetPlayerBizIndexID(playerid, i+1);
+        if(BI == 0) return ResetShowingDialog(playerid);
         if(i == 0) format(DLGB, sizeof(DLGB), "Business ID %d\n", BizID[BI]);
         else format(DLGB, sizeof(DLGB), "%sBusiness ID %d\n", DLGB, BizID[BI]);
     }
@@ -241,8 +242,10 @@ SetDialogList(DIALOGID_MYBIZ){
     CheckShowingDialog(playerid, DIALOGID_MYBIZ);
     if(!response) return ResetShowingDialog(playerid);
     new BIZNUM = CheckPlayerNumberOfBiz(playerid);
+    if(BIZNUM == 0) return ResetShowingDialog(playerid);
     if(listitem >= BIZNUM || listitem < 0) return ResetShowingDialog(playerid);
     new BI = GetPlayerBizIndexID(playerid, listitem+1);
+    if(BI == 0) return ResetShowingDialog(playerid);
     new BIZi[400], FSP[30], Value[40], Fund[40];
     FormatNumber(BizFund[BI], Fund);
     FormatNumber(BizStandardPrice[BI], Value);
@@ -259,6 +262,7 @@ SetDialogList(DIALOGID_MYBIZ){
         new DLGB[500];
         for(new i; i < BizNum; i++){
             new BI = GetPlayerBizIndexID(playerid, i+1);
+            if(BI == 0) return ResetShowingDialog(playerid);
             if(i == 0) format(DLGB, sizeof(DLGB), "Business ID %d\n", BizID[BI]);
             else format(DLGB, sizeof(DLGB), "%sBusiness ID %d\n", DLGB, BizID[BI]);
         }
