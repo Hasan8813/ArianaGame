@@ -18,9 +18,10 @@ stock LoadMapExam(){
 	Create3DTextLabel("To obtain a driving license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, 1353.544921, -2343.492187, 13.546875, 5.0, 0, true, DMV_LIC_FEE);
 	Create3DTextLabel("To obtain a sailing license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, -1769.167480, -184.762985, 3.554687, 5.0, 0, true, SAILING_LIC_FEE);
     Create3DTextLabel("To obtain a flying license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, 415.045288, 2535.450683, 19.058437, 5.0, 0, true, FLY_LIC_FEE);
+	SetTimer("CheckPlayerExamLic", 3000, true);
 	return 1;
 }
-new ParkinPosAct[3], Iterator:ExamLic<MAX_PLAYERS>, TimerExamLic = -1;
+new ParkinPosAct[3];
 new const Float:ParkingPosExam[3][7][4] = {
 	{//Driving test
 		{1365.685791, -2344.500000, 14.000000, 90.471687},
@@ -223,7 +224,6 @@ stock StartTestLicense(playerid, TestNumber, Token){
 		PutPlayerInVehicle(playerid, DMVV, 0);
 		if(PARKINGP) ParkinPosAct[TestNumber-1]++;
 		Iter_Add(ExamLic, playerid);
-		if(!IsValidTimer(TimerExamLic)) TimerExamLic = SetTimer("CheckPlayerExamLic", 3000, true);
 		switch(TestNumber-1){
 			case 0: SetPlayerRaceCheckpoint(playerid, CP_TYPE_GROUND_NORMAL, DmvCpPos[TestNumber-1][0][0], DmvCpPos[TestNumber-1][0][1], DmvCpPos[TestNumber-1][0][2], DmvCpPos[TestNumber-1][1][0], DmvCpPos[TestNumber-1][1][1], DmvCpPos[TestNumber-1][1][2], 4.0), GiveMoney(playerid, 1, -DMV_LIC_FEE, Token), MoneyLog(-DMV_LIC_FEE, playerid, -1, -1, "Driving Lic", "/Exam");
 			case 1: SetPlayerRaceCheckpoint(playerid, CP_TYPE_AIR_NORMAL, DmvCpPos[TestNumber-1][0][0], DmvCpPos[TestNumber-1][0][1], DmvCpPos[TestNumber-1][0][2], DmvCpPos[TestNumber-1][1][0], DmvCpPos[TestNumber-1][1][1], DmvCpPos[TestNumber-1][1][2], 8.0), GiveMoney(playerid, 1, -FLY_LIC_FEE, Token), MoneyLog(-FLY_LIC_FEE, playerid, -1, -1, "Flying Lic", "/Exam");
@@ -245,9 +245,13 @@ stock StartTestLicense(playerid, TestNumber, Token){
 }
 forward CheckPlayerExamLic();
 public CheckPlayerExamLic(){
-	if(Iter_Count(ExamLic) == 0) return KillTimer(TimerExamLic), TimerExamLic = -1;
+	if(Iter_Count(ExamLic) == 0) return 1;
 	foreach(new PL : ExamLic){
 		new TOK = GetPlayerToken(PL), RJ;
+		if(GetPState(PL) == STATE_WEAPON_TEST){
+			CheckPlayerWeponLic(PL, TOK);
+			continue;
+		}
 		if(IsPlayerInAnyVehicle(PL) && GetPlayerVehicleSeat(PL) == 0){
 			new VehIn = GetPlayerVehicleID(PL), Float:VehHealth;
 			GetVehicleHealth(VehIn, VehHealth);

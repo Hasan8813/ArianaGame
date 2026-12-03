@@ -125,6 +125,7 @@ public OnPlayerDisconnect(playerid, reason){
 	UpdatePlayerDataDisconnect(playerid, GetPlayerToken(playerid));
 	DestroyVehicleGov(playerid);
 	StopTestDMV(playerid, true);
+	StopTestWeaponLicens(playerid)
 	ResetPlayerVariable(playerid);
 	ResetAntiCheatVariable(playerid);
 	PlayerPlace[playerid] = -1;

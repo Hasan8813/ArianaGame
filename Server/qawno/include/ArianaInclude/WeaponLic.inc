@@ -5,7 +5,8 @@
 
 #define WEAPON_LIC_FEE 400
 //new IndexPlaceWeaponLic;
-new WorldPlaceWeaponLic;
+#define MAX_WEPTEST_ROOM 8
+new WorldPlaceWeaponLic, Iterator:ExamLic<MAX_PLAYERS>, Iterator:WepTestRoom<MAX_WEPTEST_ROOM>;
 new WPO[3];
 stock LoadWeaponLicSystem(){
     new indexid = AddPlace(-2093.601318, -2464.809814, 30.625000, 143.0, 301.704101, -75.168151, 1001.515625, 180.0, 4, INT_TYPE_GUN_TRAINING);
@@ -21,6 +22,7 @@ stock LoadWeaponLicSystem(){
     WPO[0] = CreateDynamicObject(19315, 329.841, -56.893, 1002.615, 0.000,0.000, -90.000, WorldPlaceWeaponLic, 4, -1, 100.000, 100.000);
     WPO[1] = CreateDynamicObject(19315, 328.041, -71.793, 1001.715, 0.000,0.000, 90.000, WorldPlaceWeaponLic, 4, -1, 100.000, 100.000);
     WPO[2] = CreateDynamicObject(19315, 326.341, -56.893, 1001.015, 0.000,0.000, -90.000, WorldPlaceWeaponLic, 4, -1, 100.000, 100.000);
+    for(new i; i < MAX_WEPTEST_ROOM; i++) Iter_Add(WepTestRoom, i);
     return 1;
 }
 new bool:ObjectWepLicMov, bool:StopedObjectWepLicMove;
@@ -42,17 +44,49 @@ stock ObjectWepLicMoved(){
     }return 1;
 }
 stock ObjectWepLicShootet(playerid){
+    if(GetPState(playerid) == STATE_WEAPON_TEST){
+        new Score = GetInt(playerid, ScoreWepTest)+1;
+        SetInt(playerid, ScoreWepTest, Score);
+        if(Score >= 100){
+            StopTestWeaponLicens(playerid);
+        }else{
+            new PlayerText:WepLicTDD = PlayerText:GetInt(playerid, WepLicTD);
+	        PlayerTextDrawSetString(playerid, WepLicTDD, "Score: ~y~%d~w~/100", Score);
+	        PlayerTextDrawShow(playerid, WepLicTDD);
+        }
+    }
     return 1;
 }
+new const Float:RoomPosWepLic[MAX_WEPTEST_ROOM][4] = {
+    {302.891082, -59.60, 1001.515625, 270.0},
+    {302.891082, -61.05, 1001.515625, 270.0},
+    {302.891082, -62.65, 1001.515625, 270.0},
+    {302.891082, -64.15, 1001.515625, 270.0},
+    {302.891082, -65.65, 1001.515625, 270.0},
+    {302.891082, -67.15, 1001.515625, 270.0},
+    {302.891082, -68.75, 1001.515625, 270.0},
+    {302.891082, -70.25, 1001.515625, 270.0}
+};
 stock StartTestWeaponLicens(playerid, Token){
     new Level = GetPlayerPlevel(playerid);
 	if(Level < 3) return SendPM(playerid, PMError, "Baraye in mojavez, levele shoma bayad hadeaghal 3 bashad", "For this license, your level must be at least 3", Token);
     CheckPlayerMoneyForBuyAndSendError(playerid, WEAPON_LIC_FEE, Token);
     new LIC = GetPlayerPweaponlic(playerid);
     if(LIC >= 0 && LIC <= 10){
-        new PlayerText:ExamLicTd = CreatePlayerTextDraw(playerid, 297.0, 370.0, "~y~0~w~/100"); PlayerTextDrawFont(playerid, ExamLicTd, TEXT_DRAW_FONT_1); PlayerTextDrawLetterSize(playerid, ExamLicTd, 0.6, 3.5); PlayerTextDrawColour(playerid, ExamLicTd, 0xFFFFFFFF); PlayerTextDrawSetOutline(playerid, ExamLicTd, 1); PlayerTextDrawSetProportional(playerid, ExamLicTd, true); PlayerTextDrawSetShadow(playerid, ExamLicTd, true);
-		PlayerTextDrawShow(playerid, ExamLicTd);
-        SetInt(playerid, ExamCpNumTd, _:ExamLicTd);
+        if(Iter_Count(WepTestRoom) == 0) return SendPM(playerid, PMError, "Hameye otagh haye azmun eshghal shode, lotfan daghayeghi digar talash konid", "All test rooms are occupied, please try again in a few minutes", Token);
+        new numroom = Iter_First(WepTestRoom);
+        Iter_Remove(WepTestRoom, numroom);
+        SetInt(playerid, WepLicRoom, numroom+1);
+        SetPlayerVirtualWorld(playerid, WorldPlaceWeaponLic);
+        SetPlayerInterior(playerid, 4);
+        SetPlayerPos(playerid, RoomPosWepLic[numroom][0], RoomPosWepLic[numroom][1], RoomPosWepLic[numroom][2]);
+        SetPlayerFacingAngle(playerid, RoomPosWepLic[numroom][3]);
+        SetCameraBehindPlayer(playerid);
+        new PlayerText:WepLicTDD = CreatePlayerTextDraw(playerid, 257.0, 370.0, "~y~Be ~r~ahdaf ~y~shelik kon"); PlayerTextDrawFont(playerid, WepLicTDD, TEXT_DRAW_FONT_1); PlayerTextDrawLetterSize(playerid, WepLicTDD, 0.6, 3.5); PlayerTextDrawColour(playerid, WepLicTDD, 0xFFFFFFFF); PlayerTextDrawSetOutline(playerid, WepLicTDD, 1); PlayerTextDrawSetProportional(playerid, WepLicTDD, true); PlayerTextDrawSetShadow(playerid, WepLicTDD, true);
+		PlayerTextDrawShow(playerid, WepLicTDD);
+        SetInt(playerid, WepLicTD, _:WepLicTDD);
+        SetPState(playerid, STATE_WEAPON_TEST);
+        Iter_Add(ExamLic, playerid);
 	}else if(LIC > 10){
         SendPM(playerid, PMError, "Shoma dar hale hazer mojaveze aslahe darid, baraye tamdide an zamane enghezaye an bayad hadeaghal 10 saat bashad", "You currently hold a weapon license, The expiration period must be 10 hours for you to be able to extend it", Token);
 	}else if(LIC < 0){
@@ -61,5 +95,38 @@ stock StartTestWeaponLicens(playerid, Token){
 		format(MSG2, sizeof(MSG2), "Your weapon license has been suspended for %d hours", abs(LIC));
 		SendPM(playerid, PMError, MSG1, MSG2, Token);
 	}
+    return 1;
+}
+stock StopTestWeaponLicens(playerid){
+    new Room = GetInt(playerid, WepLicRoom);
+    if(Room == 0) return 1;
+    Iter_Add(WepTestRoom, Room-1);
+    DeleteV(playerid, WepLicRoom);
+    DeleteV(playerid, ScoreWepTest);
+    DeleteV(playerid, TimerWepLicTest);
+    PlayerTextDrawDestroy(playerid, PlayerText:GetInt(playerid, WepLicTD));
+    if(Iter_Contains(ExamLic, playerid)) Iter_Remove(ExamLic, playerid);
+    SetPState(playerid, 0);
+    return 1;
+}
+stock CheckPlayerWeponLic(playerid, Tok){
+    CheckPlayerTokenCmp(playerid, Tok);
+    if(GetPState(playerid) != STATE_WEAPON_TEST) return 1;
+    new Room = GetInt(playerid, WepLicRoom);
+    if(Room == 0) return 1;
+    if(!IsPlayerInRangeOfPoint(playerid, 1.0, RoomPosWepLic[Room-1][0], RoomPosWepLic[Room-1][1], RoomPosWepLic[Room-1][2]) || GetPlayerVirtualWorld(playerid) != WorldPlaceWeaponLic || GetPlayerInterior(playerid) != 4){
+        StopTestWeaponLicens(playerid);
+        return 1;
+    }
+    new Ttm = GetInt(playerid, TimerWepLicTest)+1;
+    if(Ttm >= 40){
+        StopTestWeaponLicens(playerid);
+        return 1;
+    }
+    SetInt(playerid, TimerWepLicTest, Ttm);
+    return 1;
+}
+CMD:start(){
+    StartObjectWepLicMoved();
     return 1;
 }
