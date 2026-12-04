@@ -196,9 +196,11 @@ stock GetPlayeridWithPID(pid){
         }
     }return idd;
 }
-stock SetFixCamera(playerid){
+stock SetFixCamera(playerid, Token){
     TogglePlayerControllable(playerid, false);
     task_await(task_ms(2000));
+    CheckPlayerOnlineAndLogin(playerid);
+    CheckPlayerTokenCmp(playerid, Token);
     TogglePlayerControllable(playerid, true);
     SetCameraBehindPlayer(playerid);
     return 1;

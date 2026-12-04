@@ -135,8 +135,13 @@ stock StopTestDMV(playerid, bool:RMLIST){
 	CancelPlayerRaceCheckPoint(playerid);
 	DeleteV(playerid, CheckPointNumberDMV);
 	DeleteV(playerid, PlayerPersonalUseDMV);
-	PlayerTextDrawDestroy(playerid, PlayerText:GetInt(playerid, ExamCpNumTd));
-	DeleteV(playerid, ExamCpNumTd);
+
+	new IdT = GetInt(playerid, ExamCpNumTd);
+    if(IdT != _:INVALID_TEXT_DRAW){
+        PlayerTextDrawDestroy(playerid, PlayerText:IdT);
+        SetInt(playerid, ExamCpNumTd, _:INVALID_TEXT_DRAW);
+    }
+	return 1;
 }
 CreateRaceCheckPointStock(CHECKPOINTID_ExamLic){
 	new DMVCPID = GetInt(playerid, CheckPointNumberDMV);
@@ -263,7 +268,7 @@ public CheckPlayerExamLic(){
 					SetPlayerInterior(PL, 4);
 					SetPlayerPos(PL, 296.482086, -61.929176, 1001.515625);
             		SetPlayerFacingAngle(PL, 270.0);
-					SetFixCamera(PL);
+					SetFixCamera(PL, TOK);
 					Iter_SafeRemove(ExamLic, PL, PL); 
 					continue;
 				}
@@ -278,7 +283,7 @@ public CheckPlayerExamLic(){
 				SetPlayerInterior(PL, 4);
 				SetPlayerPos(PL, 296.482086, -61.929176, 1001.515625);
             	SetPlayerFacingAngle(PL, 270.0);
-				SetFixCamera(PL);
+				SetFixCamera(PL, TOK);
 				Iter_SafeRemove(ExamLic, PL, PL); 
 				continue;
 			}
@@ -290,7 +295,7 @@ public CheckPlayerExamLic(){
 				SetPlayerInterior(PL, 4);
 				SetPlayerPos(PL, 296.482086, -61.929176, 1001.515625);
             	SetPlayerFacingAngle(PL, 270.0);
-				SetFixCamera(PL);
+				SetFixCamera(PL, TOK);
 				Iter_SafeRemove(ExamLic, PL, PL); 
 				continue;
 			}
@@ -303,9 +308,8 @@ public CheckPlayerExamLic(){
             	SetPlayerFacingAngle(PL, 270.0);
 				SetPlayerVirtualWorld(PL, WorldPlaceWeaponLic);
 				SetPlayerInterior(PL, 4);
-				SetFixCamera(PL);
+				SetFixCamera(PL, TOK);
 				Iter_SafeRemove(ExamLic, PL, PL);
-				SetFixCamera(PL);
 				continue;
 			}
 			continue;

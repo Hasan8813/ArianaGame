@@ -62,7 +62,7 @@ stock ObjectWepLicShootet(playerid){
 			SetPlayerPos(playerid, 296.482086, -61.929176, 1001.515625);
             SetPlayerFacingAngle(playerid, 270.0);
             Iter_Remove(ExamLic, playerid);
-            SetFixCamera(playerid);
+            SetFixCamera(playerid, TOK);
         }else if(Score >= 100){
             StopTestWeaponLicens(playerid);
             SendPM(playerid, PMBlueA, "Tabrik! Shoma azmun ra ba movafaghiyat poshte sar gozashtid, ba dasture \"/Account\" mitavanid mojavez haye khod ra moshahede konid.", "Congratulations! You have successfully passed the test, You can view your licenses using the \"/Account\" command.", TOK);
@@ -74,7 +74,7 @@ stock ObjectWepLicShootet(playerid){
 			SetPlayerPos(playerid, 296.482086, -61.929176, 1001.515625);
             SetPlayerFacingAngle(playerid, 270.0);
             Iter_Remove(ExamLic, playerid);
-            SetFixCamera(playerid);
+            SetFixCamera(playerid, TOK);
         }else{
             new PlayerText:WepLicTDD = PlayerText:GetInt(playerid, WepLicTD);
 	        PlayerTextDrawSetString(playerid, WepLicTDD, "Score: ~y~%d~w~/100", Score);
@@ -135,8 +135,11 @@ stock StopTestWeaponLicens(playerid){
     DeleteV(playerid, WepLicRoom);
     DeleteV(playerid, ScoreWepTest);
     DeleteV(playerid, TimerWepLicTest);
-    PlayerTextDrawDestroy(playerid, PlayerText:GetInt(playerid, WepLicTD));
-    DeleteV(playerid, WepLicTD);
+    new IdT = GetInt(playerid, WepLicTD);
+    if(IdT != _:INVALID_TEXT_DRAW){
+        PlayerTextDrawDestroy(playerid, PlayerText:IdT);
+        SetInt(playerid, WepLicTD, _:INVALID_TEXT_DRAW);
+    }
     if(Iter_Count(WepTestRoom) == 8) StopObjectWepLicMove();
     return 1;
 }
