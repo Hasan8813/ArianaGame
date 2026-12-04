@@ -196,3 +196,10 @@ stock GetPlayeridWithPID(pid){
         }
     }return idd;
 }
+stock SetFixCamera(playerid){
+    TogglePlayerControllable(playerid, false);
+    task_await(task_ms(2000));
+    TogglePlayerControllable(playerid, true);
+    SetCameraBehindPlayer(playerid);
+    return 1;
+}

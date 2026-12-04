@@ -3,6 +3,8 @@
 #endif
 #define _WEAPON_LIC_BY_MAMAD_PERSIAN_INC
 
+//Checke bazikon har 3 saniye tu SystemeExam.inc e
+
 #define WEAPON_LIC_FEE 400
 //new IndexPlaceWeaponLic;
 #define MAX_WEPTEST_ROOM 8
@@ -19,6 +21,9 @@ stock LoadWeaponLicSystem(){
     CreateDynamicObject(8656, 327.809, -64.554, 1000.115, 0.000, 0.000, 0.000, WorldPlaceWeaponLic, 4, -1, 100.000, 100.000);
     CreateDynamicObject(2165, 294.950, -57.506, 1000.485, 0.000, 0.000, -109.999, WorldPlaceWeaponLic, 4, -1, 100.000, 100.000);
     CreateDynamicObject(1714, 293.722, -57.578, 1000.515, 0.000, 0.000, 49.999, WorldPlaceWeaponLic, 4, -1, 100.000, 100.000);
+    CreateDynamicObject(19452,301.240,-57.173,1000.515,0.000,0.000,0.000, WorldPlaceWeaponLic,4,-1,100.000,100.000);
+    CreateDynamicObject(19452,301.240,-66.873,1000.515,0.000,0.000,0.000,WorldPlaceWeaponLic,4,-1,100.000,100.000);
+    CreateDynamicObject(19360,302.768,-71.782,1000.515,0.000,0.000,90.000,WorldPlaceWeaponLic,4,-1,100.000,100.000);
     WPO[0] = CreateDynamicObject(19315, 329.841, -56.893, 1002.615, 0.000,0.000, -90.000, WorldPlaceWeaponLic, 4, -1, 100.000, 100.000);
     WPO[1] = CreateDynamicObject(19315, 328.041, -71.793, 1001.715, 0.000,0.000, 90.000, WorldPlaceWeaponLic, 4, -1, 100.000, 100.000);
     WPO[2] = CreateDynamicObject(19315, 326.341, -56.893, 1001.015, 0.000,0.000, -90.000, WorldPlaceWeaponLic, 4, -1, 100.000, 100.000);
@@ -49,6 +54,11 @@ stock ObjectWepLicShootet(playerid){
         SetInt(playerid, ScoreWepTest, Score);
         if(Score >= 100){
             StopTestWeaponLicens(playerid);
+            ResetPlayerWeapons(playerid);
+			SetPlayerPos(playerid, 296.482086, -61.929176, 1001.515625);
+            SetPlayerFacingAngle(playerid, 270.0);
+            Iter_Remove(ExamLic, playerid);
+            SetFixCamera(playerid);
         }else{
             new PlayerText:WepLicTDD = PlayerText:GetInt(playerid, WepLicTD);
 	        PlayerTextDrawSetString(playerid, WepLicTDD, "Score: ~y~%d~w~/100", Score);
@@ -87,6 +97,9 @@ stock StartTestWeaponLicens(playerid, Token){
         SetInt(playerid, WepLicTD, _:WepLicTDD);
         SetPState(playerid, STATE_WEAPON_TEST);
         Iter_Add(ExamLic, playerid);
+        StartObjectWepLicMoved();
+        ResetPlayerWeapons(playerid);
+        GivePlayerWeapon(playerid, WEAPON_M4, 300);
 	}else if(LIC > 10){
         SendPM(playerid, PMError, "Shoma dar hale hazer mojaveze aslahe darid, baraye tamdide an zamane enghezaye an bayad hadeaghal 10 saat bashad", "You currently hold a weapon license, The expiration period must be 10 hours for you to be able to extend it", Token);
 	}else if(LIC < 0){
@@ -99,34 +112,14 @@ stock StartTestWeaponLicens(playerid, Token){
 }
 stock StopTestWeaponLicens(playerid){
     new Room = GetInt(playerid, WepLicRoom);
-    if(Room == 0) return 1;
+    if(Room <= 0) return 1;
+    SetPState(playerid, 0);
     Iter_Add(WepTestRoom, Room-1);
     DeleteV(playerid, WepLicRoom);
     DeleteV(playerid, ScoreWepTest);
     DeleteV(playerid, TimerWepLicTest);
     PlayerTextDrawDestroy(playerid, PlayerText:GetInt(playerid, WepLicTD));
-    if(Iter_Contains(ExamLic, playerid)) Iter_Remove(ExamLic, playerid);
-    SetPState(playerid, 0);
-    return 1;
-}
-stock CheckPlayerWeponLic(playerid, Tok){
-    CheckPlayerTokenCmp(playerid, Tok);
-    if(GetPState(playerid) != STATE_WEAPON_TEST) return 1;
-    new Room = GetInt(playerid, WepLicRoom);
-    if(Room == 0) return 1;
-    if(!IsPlayerInRangeOfPoint(playerid, 1.0, RoomPosWepLic[Room-1][0], RoomPosWepLic[Room-1][1], RoomPosWepLic[Room-1][2]) || GetPlayerVirtualWorld(playerid) != WorldPlaceWeaponLic || GetPlayerInterior(playerid) != 4){
-        StopTestWeaponLicens(playerid);
-        return 1;
-    }
-    new Ttm = GetInt(playerid, TimerWepLicTest)+1;
-    if(Ttm >= 40){
-        StopTestWeaponLicens(playerid);
-        return 1;
-    }
-    SetInt(playerid, TimerWepLicTest, Ttm);
-    return 1;
-}
-CMD:start(){
-    StartObjectWepLicMoved();
+    DeleteV(playerid, WepLicTD);
+    if(Iter_Count(WepTestRoom) == 8) StopObjectWepLicMove();
     return 1;
 }

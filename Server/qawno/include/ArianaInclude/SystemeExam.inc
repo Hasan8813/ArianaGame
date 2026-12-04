@@ -247,10 +247,36 @@ forward CheckPlayerExamLic();
 public CheckPlayerExamLic(){
 	if(Iter_Count(ExamLic) == 0) return 1;
 	foreach(new PL : ExamLic){
+		new PS = GetPState(PL);
+		if(PS <= 0 || PS > 4) return 1;
 		new TOK = GetPlayerToken(PL), RJ;
 		if(GetPState(PL) == STATE_WEAPON_TEST){
-			CheckPlayerWeponLic(PL, TOK);
-			continue;
+    		new Room = GetInt(PL, WepLicRoom);
+    		if(Room <= 0) return 1;
+			new Ttm = GetInt(PL, TimerWepLicTest)+1;
+    		if(!IsPlayerInRangeOfPoint(PL, 1.2, RoomPosWepLic[Room-1][0], RoomPosWepLic[Room-1][1], RoomPosWepLic[Room-1][2]) || GetPlayerVirtualWorld(PL) != WorldPlaceWeaponLic || GetPlayerInterior(PL) != 4){
+				if(Ttm > 1){
+					StopTestWeaponLicens(PL);
+					ResetPlayerWeapons(PL);
+					SetPlayerPos(PL, 296.482086, -61.929176, 1001.515625);
+            		SetPlayerFacingAngle(PL, 270.0);
+					SetFixCamera(PL);
+					Iter_SafeRemove(ExamLic, PL, PL); 
+					continue;
+				}
+			}
+			SetInt(PL, TimerWepLicTest, Ttm);
+    		if(Ttm >= 40){
+				StopTestWeaponLicens(PL);
+				ResetPlayerWeapons(PL);
+				SetPlayerPos(PL, 296.482086, -61.929176, 1001.515625);
+            	SetPlayerFacingAngle(PL, 270.0);
+				SetFixCamera(PL);
+				Iter_SafeRemove(ExamLic, PL, PL);
+				SetFixCamera(PL);
+				continue;
+			}
+			return 1;
 		}
 		if(IsPlayerInAnyVehicle(PL) && GetPlayerVehicleSeat(PL) == 0){
 			new VehIn = GetPlayerVehicleID(PL), Float:VehHealth;
@@ -266,9 +292,9 @@ public CheckPlayerExamLic(){
 			else if(RJ == 2) SendPM(PL, PMBlueA, "Shoma az vasileye naghliyeye khod kharej shodid va dar azmun mardud shodid, dobare mitavanid dar azmun sherkat konid.", "You got out of your vehicle and failed the test, you can take the test again.", TOK);
 			else if(RJ == 3) SendPM(PL, PMBlueA, "Zamane shoma be payan resid va dar azmun mardud shodid, dobare mitavanid dar azmun sherkat konid.", "Your time has run out and you have failed the exam, you may take the exam again.", TOK);
 			switch(GetPState(PL)){
-				case 1: SetPlayerPos(PL, 1353.544921, -2343.492187, 13.546875);
-				case 2: SetPlayerPos(PL, 415.045288, 2535.450683, 19.058437);
-				case 3: SetPlayerPos(PL, -1769.167480, -184.762985, 3.554687);
+				case 1: SetPlayerPos(PL, 1353.544921, -2343.492187, 13.546875), SetPlayerFacingAngle(PL, 0.0), SetCameraBehindPlayer(PL);
+				case 2: SetPlayerPos(PL, 415.045288, 2535.450683, 19.058437), SetPlayerFacingAngle(PL, 0.0), SetCameraBehindPlayer(PL);
+				case 3: SetPlayerPos(PL, -1769.167480, -184.762985, 3.554687), SetPlayerFacingAngle(PL, 90.0), SetCameraBehindPlayer(PL);
 			}
 			StopTestDMV(PL, false);
 			if(IsPlayerInAnyVehicle(PL) && GetPlayerVehicleSeat(PL) == 0) CheckPlayerLicenseForEnterToVehicle(PL, GetPlayerVehicleID(PL), true, TOK);
