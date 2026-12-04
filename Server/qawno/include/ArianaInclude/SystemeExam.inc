@@ -248,16 +248,19 @@ public CheckPlayerExamLic(){
 	if(Iter_Count(ExamLic) == 0) return 1;
 	foreach(new PL : ExamLic){
 		new PS = GetPState(PL);
-		if(PS <= 0 || PS > 4) return 1;
+		if(PS <= 0 || PS > 4){Iter_SafeRemove(ExamLic, PL, PL); continue;}
 		new TOK = GetPlayerToken(PL), RJ;
 		if(GetPState(PL) == STATE_WEAPON_TEST){
     		new Room = GetInt(PL, WepLicRoom);
-    		if(Room <= 0) return 1;
+    		if(Room <= 0){Iter_SafeRemove(ExamLic, PL, PL); continue;}
 			new Ttm = GetInt(PL, TimerWepLicTest)+1;
     		if(!IsPlayerInRangeOfPoint(PL, 1.2, RoomPosWepLic[Room-1][0], RoomPosWepLic[Room-1][1], RoomPosWepLic[Room-1][2]) || GetPlayerVirtualWorld(PL) != WorldPlaceWeaponLic || GetPlayerInterior(PL) != 4){
 				if(Ttm > 1){
 					StopTestWeaponLicens(PL);
+					SendPM(PL, PMBlueA, "Shoma az otaghake khod kharej shodid va dar azmun mardud shodid, dobare mitavanid dar azmun sherkat konid.", "You exited your cubicle and failed the exam, you may take the exam again.", TOK);
 					ResetPlayerWeapons(PL);
+					SetPlayerVirtualWorld(PL, WorldPlaceWeaponLic);
+					SetPlayerInterior(PL, 4);
 					SetPlayerPos(PL, 296.482086, -61.929176, 1001.515625);
             		SetPlayerFacingAngle(PL, 270.0);
 					SetFixCamera(PL);
@@ -265,18 +268,47 @@ public CheckPlayerExamLic(){
 					continue;
 				}
 			}
+			new WEAPON:Wep, Amm;
+			GetPlayerWeaponData(PL, WEAPON_SLOT_ASSAULT_RIFLE, Wep, Amm);
+			if(Wep != WEAPON_M4 || Amm > 300-GetInt(PL, ScoreWepTest) && Ttm > 1){
+				StopTestWeaponLicens(PL);
+				SendPM(PL, PMBlueA, "Shoma be dalile taghalob dar azmun mardud shodid, dobare mitavanid dar azmun sherkat konid.", "You failed the exam due to cheating, you may take the exam again.", TOK);
+				ResetPlayerWeapons(PL);
+				SetPlayerVirtualWorld(PL, WorldPlaceWeaponLic);
+				SetPlayerInterior(PL, 4);
+				SetPlayerPos(PL, 296.482086, -61.929176, 1001.515625);
+            	SetPlayerFacingAngle(PL, 270.0);
+				SetFixCamera(PL);
+				Iter_SafeRemove(ExamLic, PL, PL); 
+				continue;
+			}
+			if(Amm == 0 && Ttm > 1){
+				StopTestWeaponLicens(PL);
+				SendPM(PL, PMBlueA, "Mohemate shoma be etmam resid va dar azmun mardud shodid, dobare mitavanid dar azmun sherkat konid.", "You have run out of ammunition and have failed the exam, you may take the exam again.", TOK);
+				ResetPlayerWeapons(PL);
+				SetPlayerVirtualWorld(PL, WorldPlaceWeaponLic);
+				SetPlayerInterior(PL, 4);
+				SetPlayerPos(PL, 296.482086, -61.929176, 1001.515625);
+            	SetPlayerFacingAngle(PL, 270.0);
+				SetFixCamera(PL);
+				Iter_SafeRemove(ExamLic, PL, PL); 
+				continue;
+			}
 			SetInt(PL, TimerWepLicTest, Ttm);
     		if(Ttm >= 40){
 				StopTestWeaponLicens(PL);
+				SendPM(PL, PMBlueA, "Zamane shoma be payan resid va dar azmun mardud shodid, dobare mitavanid dar azmun sherkat konid.", "Your time has run out and you have failed the exam, you may take the exam again.", TOK);
 				ResetPlayerWeapons(PL);
 				SetPlayerPos(PL, 296.482086, -61.929176, 1001.515625);
             	SetPlayerFacingAngle(PL, 270.0);
+				SetPlayerVirtualWorld(PL, WorldPlaceWeaponLic);
+				SetPlayerInterior(PL, 4);
 				SetFixCamera(PL);
 				Iter_SafeRemove(ExamLic, PL, PL);
 				SetFixCamera(PL);
 				continue;
 			}
-			return 1;
+			continue;
 		}
 		if(IsPlayerInAnyVehicle(PL) && GetPlayerVehicleSeat(PL) == 0){
 			new VehIn = GetPlayerVehicleID(PL), Float:VehHealth;

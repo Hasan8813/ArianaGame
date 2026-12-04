@@ -124,8 +124,9 @@ public OnPlayerDisconnect(playerid, reason){
 	if(GetInt(playerid, TimerPremium) > 0) KillTimer(GetInt(playerid, TimerPremium));
 	UpdatePlayerDataDisconnect(playerid, GetPlayerToken(playerid));
 	DestroyVehicleGov(playerid);
-	StopTestDMV(playerid, true);
-	StopTestWeaponLicens(playerid)
+	new Sta = GetPState(playerid);
+	if(Sta >= 1 && Sta <= 3) StopTestDMV(playerid, true);
+	else if(Sta == STATE_WEAPON_TEST) StopTestWeaponLicens(playerid), Iter_Remove(ExamLic, playerid); 
 	ResetPlayerVariable(playerid);
 	ResetAntiCheatVariable(playerid);
 	PlayerPlace[playerid] = -1;
@@ -164,6 +165,9 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason){
 		RemovePlayerMapIcon(playerid, 0);
 	}
 	PlayerPlace[playerid] = -1;
+	new Sta = GetPState(playerid);
+	if(Sta >= 1 && Sta <= 3) StopTestDMV(playerid, true);
+	else if(Sta == STATE_WEAPON_TEST) StopTestWeaponLicens(playerid), Iter_Remove(ExamLic, playerid); 
 	return 1;
 }
 
@@ -445,7 +449,7 @@ public OnPlayerShootDynamicObject(playerid, weaponid, STREAMER_TAG_OBJECT:object
 	return 1;
 }
 public OnDynamicObjectMoved(STREAMER_TAG_OBJECT:objectid){
-	if(objectid == WPO[0] || objectid == WPO[1] || objectid == WPO[2]) ObjectWepLicMoved();
+	if(objectid == WPO[0]) ObjectWepLicMoved();
 	return 1;
 }
 CMD:gun(playerid){
@@ -524,5 +528,11 @@ CMD:goto(playerid, params[]){
 	SetPlayerPos(playerid, x+1.5, y+1.5, z);
 	GetNameP(playerid);
 	SendClientMessage(gid, -1, "%s goto kard roooottttttt", Name);
+	return 1;
+}
+CMD:s(playerid, params[]){
+	new idd;
+	if(sscanf(params, "d", idd)) return 1;
+	PlayerPlaySound(playerid, idd);
 	return 1;
 }

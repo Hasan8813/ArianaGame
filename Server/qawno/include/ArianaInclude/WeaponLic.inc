@@ -51,10 +51,26 @@ stock ObjectWepLicMoved(){
 stock ObjectWepLicShootet(playerid){
     if(GetPState(playerid) == STATE_WEAPON_TEST){
         new Score = GetInt(playerid, ScoreWepTest)+1;
+        new TOK = GetPlayerToken(playerid);
         SetInt(playerid, ScoreWepTest, Score);
-        if(Score >= 100){
+        if(GetPlayerWeapon(playerid) != WEAPON_M4){
             StopTestWeaponLicens(playerid);
+            SendPM(playerid, PMBlueA, "Shoma be dalile taghalob dar azmun mardud shodid, dobare mitavanid dar azmun sherkat konid.", "You failed the exam due to cheating; you may take the exam again.", TOK);
             ResetPlayerWeapons(playerid);
+            SetPlayerVirtualWorld(playerid, WorldPlaceWeaponLic);
+			SetPlayerInterior(playerid, 4);
+			SetPlayerPos(playerid, 296.482086, -61.929176, 1001.515625);
+            SetPlayerFacingAngle(playerid, 270.0);
+            Iter_Remove(ExamLic, playerid);
+            SetFixCamera(playerid);
+        }else if(Score >= 100){
+            StopTestWeaponLicens(playerid);
+            SendPM(playerid, PMBlueA, "Tabrik! Shoma azmun ra ba movafaghiyat poshte sar gozashtid, ba dasture \"/Account\" mitavanid mojavez haye khod ra moshahede konid.", "Congratulations! You have successfully passed the test, You can view your licenses using the \"/Account\" command.", TOK);
+            SetPlayerPweaponlic(playerid, 60);
+            FlagUpdate(playerid);
+            ResetPlayerWeapons(playerid);
+            SetPlayerVirtualWorld(playerid, WorldPlaceWeaponLic);
+			SetPlayerInterior(playerid, 4);
 			SetPlayerPos(playerid, 296.482086, -61.929176, 1001.515625);
             SetPlayerFacingAngle(playerid, 270.0);
             Iter_Remove(ExamLic, playerid);
@@ -100,6 +116,7 @@ stock StartTestWeaponLicens(playerid, Token){
         StartObjectWepLicMoved();
         ResetPlayerWeapons(playerid);
         GivePlayerWeapon(playerid, WEAPON_M4, 300);
+        GiveMoney(playerid, 1, -WEAPON_LIC_FEE, Token), MoneyLog(-WEAPON_LIC_FEE, playerid, -1, -1, "Weapon Lic", "/Exam");
 	}else if(LIC > 10){
         SendPM(playerid, PMError, "Shoma dar hale hazer mojaveze aslahe darid, baraye tamdide an zamane enghezaye an bayad hadeaghal 10 saat bashad", "You currently hold a weapon license, The expiration period must be 10 hours for you to be able to extend it", Token);
 	}else if(LIC < 0){
