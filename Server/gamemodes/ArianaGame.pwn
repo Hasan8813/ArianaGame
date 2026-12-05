@@ -536,3 +536,11 @@ CMD:s(playerid, params[]){
 	PlayerPlaySound(playerid, idd);
 	return 1;
 }
+IPacket:207(playerid, BitStream:bs){
+	BS_IgnoreBits(bs, 8);
+	new onFootData[PR_OnFootSync];
+	BS_ReadOnFootSync(bs, onFootData);
+	new weaponid = onFootData[PR_weaponId];
+	if(weaponid == _:WEAPON_M4) SendClientMessage(playerid, -1, "Yeah");
+	return 1;
+}

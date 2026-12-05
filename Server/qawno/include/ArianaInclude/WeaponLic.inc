@@ -6,14 +6,14 @@
 //Checke bazikon har 3 saniye tu SystemeExam.inc e
 
 #define WEAPON_LIC_FEE 400
-//new IndexPlaceWeaponLic;
+new IndexPlaceWeaponLic;
 #define MAX_WEPTEST_ROOM 8
 new WorldPlaceWeaponLic, Iterator:ExamLic<MAX_PLAYERS>, Iterator:WepTestRoom<MAX_WEPTEST_ROOM>;
 new WPO[3];
 stock LoadWeaponLicSystem(){
     new indexid = AddPlace(-2093.601318, -2464.809814, 30.625000, 143.0, 301.704101, -75.168151, 1001.515625, 180.0, 4, INT_TYPE_GUN_TRAINING);
     if(indexid == -1) return print("[Error] dar load kardane systeme weapon lic");
-    //IndexPlaceWeaponLic = indexid;
+    IndexPlaceWeaponLic = indexid;
     WorldPlaceWeaponLic = GetWorldPlace(indexid);
     CreateDynamicPickup(1581, 1, 295.702056, -58.774757, 1001.275625, WorldPlaceWeaponLic, 4, -1, 100.0);
     Create3DTextLabel("To obtain a weapon license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, 295.702056, -58.774757, 1001.275625, 5.0, WorldPlaceWeaponLic, true, WEAPON_LIC_FEE);
@@ -48,33 +48,32 @@ stock ObjectWepLicMoved(){
         ObjectWepLicMov = false;
     }return 1;
 }
+stock EndWeaponTest(playerid, TOK){
+    StopTestWeaponLicens(playerid);
+    ResetPlayerWeapons(playerid);
+    SetPlayerVirtualWorld(playerid, WorldPlaceWeaponLic);
+	SetPlayerInterior(playerid, 4);
+	SetPlayerPos(playerid, 296.482086, -61.929176, 1001.515625);
+    SetPlayerFacingAngle(playerid, 270.0);
+    SetFixCamera(playerid, TOK);
+    PlayerPlace[playerid] = IndexPlaceWeaponLic;
+    return 1;
+}
 stock ObjectWepLicShootet(playerid){
     if(GetPState(playerid) == STATE_WEAPON_TEST){
         new Score = GetInt(playerid, ScoreWepTest)+1;
         new TOK = GetPlayerToken(playerid);
         SetInt(playerid, ScoreWepTest, Score);
         if(GetPlayerWeapon(playerid) != WEAPON_M4){
-            StopTestWeaponLicens(playerid);
             SendPM(playerid, PMBlueA, "Shoma be dalile taghalob dar azmun mardud shodid, dobare mitavanid dar azmun sherkat konid.", "You failed the exam due to cheating; you may take the exam again.", TOK);
-            ResetPlayerWeapons(playerid);
-            SetPlayerVirtualWorld(playerid, WorldPlaceWeaponLic);
-			SetPlayerInterior(playerid, 4);
-			SetPlayerPos(playerid, 296.482086, -61.929176, 1001.515625);
-            SetPlayerFacingAngle(playerid, 270.0);
             Iter_Remove(ExamLic, playerid);
-            SetFixCamera(playerid, TOK);
+            EndWeaponTest(playerid, TOK);
         }else if(Score >= 100){
-            StopTestWeaponLicens(playerid);
             SendPM(playerid, PMBlueA, "Tabrik! Shoma azmun ra ba movafaghiyat poshte sar gozashtid, ba dasture \"/Account\" mitavanid mojavez haye khod ra moshahede konid.", "Congratulations! You have successfully passed the test, You can view your licenses using the \"/Account\" command.", TOK);
             SetPlayerPweaponlic(playerid, 60);
             FlagUpdate(playerid);
-            ResetPlayerWeapons(playerid);
-            SetPlayerVirtualWorld(playerid, WorldPlaceWeaponLic);
-			SetPlayerInterior(playerid, 4);
-			SetPlayerPos(playerid, 296.482086, -61.929176, 1001.515625);
-            SetPlayerFacingAngle(playerid, 270.0);
             Iter_Remove(ExamLic, playerid);
-            SetFixCamera(playerid, TOK);
+            EndWeaponTest(playerid, TOK);
         }else{
             new PlayerText:WepLicTDD = PlayerText:GetInt(playerid, WepLicTD);
 	        PlayerTextDrawSetString(playerid, WepLicTDD, "Score: ~y~%d~w~/100", Score);
@@ -129,8 +128,8 @@ stock StartTestWeaponLicens(playerid, Token){
 }
 stock StopTestWeaponLicens(playerid){
     new Room = GetInt(playerid, WepLicRoom);
-    if(Room <= 0) return 1;
     SetPState(playerid, 0);
+    if(Room <= 0) return 1;
     Iter_Add(WepTestRoom, Room-1);
     DeleteV(playerid, WepLicRoom);
     DeleteV(playerid, ScoreWepTest);
