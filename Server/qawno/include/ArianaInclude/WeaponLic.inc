@@ -16,6 +16,9 @@ stock LoadWeaponLicSystem(){
     IndexPlaceWeaponLic = indexid;
     WorldPlaceWeaponLic = GetWorldPlace(indexid);
     CreateDynamicPickup(1581, 1, 295.702056, -58.774757, 1001.275625, WorldPlaceWeaponLic, 4, -1, 100.0);
+    CreateDynamicPickup(1239, 1, -2093.601318, -2464.809814, 30.625000, 0, 0, -1, 200.0);
+    Create3DTextLabel("Weapons School\nType /Enter to enter", 0xF3F3F3FF, -2093.601318, -2464.809814, 30.625000, 5.0, 0, true);
+    CreateDynamicMapIcon(-2093.601318, -2464.809814, 30.625000, 36, 0, 0, 0, -1, 2000.0);
     Create3DTextLabel("To obtain a weapon license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, 295.702056, -58.774757, 1001.275625, 5.0, WorldPlaceWeaponLic, true, WEAPON_LIC_FEE);
     CreateDynamicObject(8656, 329.709, -64.354, 1001.015, 0.000, 0.000, 0.000, WorldPlaceWeaponLic, 4, -1, 100.000, 100.000);
     CreateDynamicObject(8656, 327.809, -64.554, 1000.115, 0.000, 0.000, 0.000, WorldPlaceWeaponLic, 4, -1, 100.000, 100.000);

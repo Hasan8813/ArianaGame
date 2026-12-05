@@ -16,8 +16,11 @@ stock LoadMapExam(){
 	CreateDynamicPickup(1581, 1, -1769.167480, -184.762985, 3.554687, 0, 0, -1, 200.0);
 	CreateDynamicPickup(1581, 1, 415.045288, 2535.450683, 19.058437, 0, 0, -1, 200.0);
 	Create3DTextLabel("To obtain a driving license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, 1353.544921, -2343.492187, 13.546875, 5.0, 0, true, DMV_LIC_FEE);
+	CreateDynamicMapIcon(1353.544921, -2343.492187, 13.546875, 36, 0, 0, 0, -1, 2000.0);
 	Create3DTextLabel("To obtain a sailing license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, -1769.167480, -184.762985, 3.554687, 5.0, 0, true, SAILING_LIC_FEE);
-    Create3DTextLabel("To obtain a flying license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, 415.045288, 2535.450683, 19.058437, 5.0, 0, true, FLY_LIC_FEE);
+    CreateDynamicMapIcon(-1769.167480, -184.762985, 3.554687, 36, 0, 0, 0, -1, 2000.0);
+	Create3DTextLabel("To obtain a flying license\nuse /exam\nExam fee: {1A7936}$%d", 0x70D8F8FF, 415.045288, 2535.450683, 19.058437, 5.0, 0, true, FLY_LIC_FEE);
+	CreateDynamicMapIcon(415.045288, 2535.450683, 19.058437, 36, 0, 0, 0, -1, 2000.0);
 	SetTimer("CheckPlayerExamLic", 3000, true);
 	return 1;
 }
@@ -158,8 +161,8 @@ CreateRaceCheckPointStock(CHECKPOINTID_ExamLic){
 	if(DMVCPID == DMVCPIDMAX+1){
 		switch(GetPState(playerid)){
 			case 1: SetPlayerPdrivlic(playerid, 60);
-			case 2: SetPlayerPflylic(playerid, 60), SetPlayerPos(playerid, 415.045288, 2535.450683, 19.108437);
-			case 3: SetPlayerPsailinglic(playerid, 60), SetPlayerPos(playerid, -1769.167480, -184.762985, 3.554687);
+			case 2: SetPlayerPflylic(playerid, 60), SetPlayerPos(playerid, 415.045288, 2535.450683, 19.108437), SetPlayerFacingAngle(playerid, 0.0), SetCameraBehindPlayer(playerid);
+			case 3: SetPlayerPsailinglic(playerid, 60), SetPlayerPos(playerid, -1769.167480, -184.762985, 3.554687), SetPlayerFacingAngle(playerid, 90.0), SetCameraBehindPlayer(playerid);
 		}
 		StopTestDMV(playerid, true);
 		SendPM(playerid, PMBlueA, "Tabrik! Shoma azmun ra ba movafaghiyat poshte sar gozashtid, ba dasture \"/Account\" mitavanid mojavez haye khod ra moshahede konid.", "Congratulations! You have successfully passed the test, You can view your licenses using the \"/Account\" command.", GetPlayerToken(playerid));

@@ -199,3 +199,25 @@ public SaveShod(playerid, const HashPass[], Token){
 	SendPM(playerid, PMKahrobA, "Ramze shoma ba movafaghiyat taghir kard.", "Your password has been successfully changed.", Token);
 	return 1;
 }
+CMD:cancel(playerid, params[]){
+	new CNID[50], Tok = GetPlayerToken(playerid);
+	if(sscanf(params, "s[50]", CNID)){
+		SendSyntaxCommand(playerid, "/Cancel <Name>", Tok);
+		SendLongMessage(playerid, -1, "Name: [C]eck[P]oint", Tok);
+		return 1;
+	}
+	if(strcmp(CNID, "checkpoint", true) == 0|| strcmp(CNID, "cp", true) == 0){
+		if(!GetPlayerCheckPointActive(playerid)) return SendPM(playerid, PMError, "Shoma checkpointe faal nadarid", "You do not have an active checkpoint", Tok);
+		switch(GetPlayerChechPointID(playerid)){
+			case CHECKPOINTID_ExamLic:{
+				SendPM(playerid, PMError, "Shoma nemitavanid checkpointe azmun ra cancel konid", "You cannot cancel the checkpoint exam", Tok);
+			}
+			default:{
+				CancelPlayerCheckPoint(playerid);
+			}
+		}return 1;
+	}else{
+		SendPM(playerid, PMError, "Name mo'tabar nist", "Name is not valid", Tok);
+	}
+	return 1;
+}

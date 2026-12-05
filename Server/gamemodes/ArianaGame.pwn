@@ -493,28 +493,7 @@ CMD:pos(playerid){
 	SendClientMessage(playerid, -1, "X: %f, Y: %f, Z: %f, A: %f", Pos[0], Pos[1], Pos[2], Pos[3]);
 	return 1;
 }
-CMD:cancel(playerid, params[]){
-	new CNID[50], Tok = GetPlayerToken(playerid);
-	if(sscanf(params, "s[50]", CNID)){
-		SendSyntaxCommand(playerid, "/Cancel <Name>", Tok);
-		SendLongMessage(playerid, -1, "Name: [C]eck[P]oint", Tok);
-		return 1;
-	}
-	if(strcmp(CNID, "checkpoint", true) == 0|| strcmp(CNID, "cp", true) == 0){
-		if(!GetPlayerCheckPointActive(playerid)) return SendPM(playerid, PMError, "Shoma checkpointe faal nadarid", "You do not have an active checkpoint", Tok);
-		switch(GetPlayerChechPointID(playerid)){
-			case CHECKPOINTID_ExamLic:{
-				SendPM(playerid, PMError, "Shoma nemitavanid checkpointe azmun ra cancel konid", "You cannot cancel the checkpoint exam", Tok);
-			}
-			default:{
-				CancelPlayerCheckPoint(playerid);
-			}
-		}return 1;
-	}else{
-		SendPM(playerid, PMError, "Name mo'tabar nist", "Name is not valid", Tok);
-	}
-	return 1;
-}
+
 CMD:int0(playerid){
 	SetPlayerInterior(playerid, 4);
 	SetPlayerPos(playerid, 291.7626, -80.1306, 1001.5156);
@@ -530,11 +509,5 @@ CMD:goto(playerid, params[]){
 	SetPlayerPos(playerid, x+1.5, y+1.5, z);
 	GetNameP(playerid);
 	SendClientMessage(gid, -1, "%s goto kard roooottttttt", Name);
-	return 1;
-}
-CMD:s(playerid, params[]){
-	new idd;
-	if(sscanf(params, "d", idd)) return 1;
-	PlayerPlaySound(playerid, idd);
 	return 1;
 }
