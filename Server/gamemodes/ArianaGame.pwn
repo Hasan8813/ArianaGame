@@ -452,8 +452,10 @@ public OnDynamicObjectMoved(STREAMER_TAG_OBJECT:objectid){
 	if(objectid == WPO[0]) ObjectWepLicMoved();
 	return 1;
 }
-CMD:gun(playerid){
-	GivePlayerWeapon(playerid, WEAPON_M4, 500);
+CMD:gun(playerid, params[]){
+	new idd;
+	if(sscanf(params, "d", idd)) return 1;
+	GivePlayerWeapon(playerid, WEAPON:idd, 500);
 	return 1;
 }
 CMD:mypos(playerid){
@@ -534,13 +536,5 @@ CMD:s(playerid, params[]){
 	new idd;
 	if(sscanf(params, "d", idd)) return 1;
 	PlayerPlaySound(playerid, idd);
-	return 1;
-}
-IPacket:207(playerid, BitStream:bs){
-	BS_IgnoreBits(bs, 8);
-	new onFootData[PR_OnFootSync];
-	BS_ReadOnFootSync(bs, onFootData);
-	new weaponid = onFootData[PR_weaponId];
-	if(weaponid == _:WEAPON_M4) SendClientMessage(playerid, -1, "Yeah");
 	return 1;
 }

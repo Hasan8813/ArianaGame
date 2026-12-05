@@ -139,6 +139,6 @@ stock StopTestWeaponLicens(playerid){
         PlayerTextDrawDestroy(playerid, PlayerText:IdT);
         SetInt(playerid, WepLicTD, _:INVALID_TEXT_DRAW);
     }
-    if(Iter_Count(WepTestRoom) == 8) StopObjectWepLicMove();
+    if(Iter_Count(WepTestRoom) == MAX_WEPTEST_ROOM) StopObjectWepLicMove();
     return 1;
 }
