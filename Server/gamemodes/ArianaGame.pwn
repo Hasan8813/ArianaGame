@@ -103,7 +103,7 @@ public OnPlayerConnect(playerid){
 	SetPlayerPlanguage(playerid, 1);//Language bazikonan taze ke default be zabane persian yani adade 1 set mishe
 	new Tok = GetPlayerToken(playerid);
 	if(CheckNick(playerid, Tok) == 0) return 1;
-	SetSpawnInfo(playerid, 0, 0, spawnx, spawny, spawnz, spawnr, WEAPON_FIST, 0, WEAPON_FIST, 0, WEAPON_FIST, 0);//Set kardane spawn bazikon
+	SetSpawnInfo(playerid, NO_TEAM, 0, spawnx, spawny, spawnz, spawnr, WEAPON_FIST, 0, WEAPON_FIST, 0, WEAPON_FIST, 0);//Set kardane spawn bazikon
 	SetInt(playerid, DarHaleKillShodan, 0);
 	SetPlayerColor(playerid, ColorName_CivilHex);//Set kardane range esme bazikon civil
 	SetPlayerVirtualWorld(playerid, 145000 + random(5001));//Set kardane world random baraye lag nashodan moghe login
@@ -134,11 +134,12 @@ public OnPlayerDisconnect(playerid, reason){
 	ResetAntiCheatVariable(playerid);
 	PlayerPlace[playerid] = -1;
 	if(Iter_Contains(UnWepLicPlayer, playerid)) Iter_Remove(UnWepLicPlayer, playerid);
+	if(Iter_Contains(PlayerInSafeZone, playerid)) Iter_Remove(PlayerInSafeZone, playerid);
 	return 1;
 }
 
 public OnPlayerRequestClass(playerid, classid){
-	SetSpawnInfo(playerid, 0, 0, spawnx, spawny, spawnz, spawnr, WEAPON_FIST, 0, WEAPON_FIST, 0, WEAPON_FIST, 0);
+	SetSpawnInfo(playerid, NO_TEAM, 0, spawnx, spawny, spawnz, spawnr, WEAPON_FIST, 0, WEAPON_FIST, 0, WEAPON_FIST, 0);
 	if(GetInt(playerid, DarHaleKillShodan) == 1) return SpawnPlayer(playerid);
 	return 0;
 }
@@ -146,6 +147,8 @@ public OnPlayerRequestClass(playerid, classid){
 public OnPlayerSpawn(playerid){
 	if(IsPlayerNPC(playerid)) return 1;
 	CheckPlayerLogin(playerid) return Skick(playerid, "Shoma be dalile mashkuk budan be cheat ya lag az server kick shodid.", "You have been kicked from the server due to suspected cheating or lag.", GetPlayerToken(playerid), true), 0;
+	SetPlayerHealth(playerid, 100.0);
+	PlayerIsDeathing[playerid] = false;
 	SetInt(playerid, DarHaleKillShodan, 1);
 	TogglePlayerSpectating(playerid, false);
 	SetPlayerColor(playerid, ColorName_CivilHex);
@@ -161,6 +164,7 @@ public OnPlayerSpawn(playerid){
 }
 
 public OnPlayerDeath(playerid, killerid, WEAPON:reason){
+	PlayerIsDeathing[playerid] = true;
 	HidePlayerAllTextDraw(playerid, GetPlayerToken(playerid));
 	SetInt(playerid, DarHaleKillShodan, 1);
 	if(IsValidDynamicObject(GetInt(playerid, ObjectMushakAre))){
@@ -385,6 +389,12 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source){
 }
 
 public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, Float:fX, Float:fY, Float:fZ){
+	if(hittype == BULLET_HIT_TYPE_PLAYER){
+		if(IsPlayerInSafeZone[hitid]){
+			SendPM(playerid, PMRed, "Shoma ejaze nadarid be bazikonani ke dar manateghe amn hastand shelik konid.","You are not allowed to shoot at players who are in safezones.", GetPlayerToken(playerid));
+			return 0;
+		}
+	}
 	return 1;
 }
 
@@ -495,12 +505,6 @@ CMD:pos(playerid){
 	GetVehiclePos(veh, Pos[0], Pos[1], Pos[2]);
 	GetVehicleZAngle(veh, Pos[3]);
 	SendClientMessage(playerid, -1, "X: %f, Y: %f, Z: %f, A: %f", Pos[0], Pos[1], Pos[2], Pos[3]);
-	return 1;
-}
-
-CMD:int0(playerid){
-	SetPlayerInterior(playerid, 4);
-	SetPlayerPos(playerid, 291.7626, -80.1306, 1001.5156);
 	return 1;
 }
 

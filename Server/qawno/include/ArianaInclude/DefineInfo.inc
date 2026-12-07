@@ -33,6 +33,7 @@ new Querys = 0;
 
 //Iteriors
 new Iterator:UnWepLicPlayer<MAX_PLAYERS>;
+new Iterator:PlayerInSafeZone<MAX_PLAYERS>;
 //********
 
 #define GetInt(%0,%1) GetPVarInt(%0, #%1)
@@ -239,7 +240,8 @@ new VersionUpdate[MAX_PLAYERS], LastVersionUpdate[MAX_PLAYERS], LastUpdatePayChe
 new bool:PlayerActiveCheckPoint[MAX_PLAYERS], PlayerCheckPoint[MAX_PLAYERS];
 
 new bool:MonthOldBusy, bool:BizBuyClosed[MAX_BIZ];//Baraye include ResetTimePlayMon hast in
-
+new bool:PlayerIsDeathing[MAX_PLAYERS];
+new bool:IsPlayerInSafeZone[MAX_PLAYERS];
 //Reset kardane meghdarr vatiable moghe connect va disconnect
 stock ResetPlayerVariable(playerid){
 	VersionUpdate[playerid] = 0, LastVersionUpdate[playerid] = 0, LastUpdatePayCheck[playerid] = 0, SaveSeq[playerid] = 0;
@@ -248,5 +250,7 @@ stock ResetPlayerVariable(playerid){
 	SetPlayerPflylic(playerid, 0);
 	SetPlayerPsailinglic(playerid, 0);
 	SetPlayerPweaponlic(playerid, 0);
+	PlayerIsDeathing[playerid] = false;
+	IsPlayerInSafeZone[playerid] = false;
 	return 1;
 }

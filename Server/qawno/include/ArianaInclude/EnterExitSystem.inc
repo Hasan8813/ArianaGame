@@ -73,6 +73,7 @@ stock RemovePlace(pid){
 }
 stock GetWorldPlace(indexid) return 1000+indexid;
 CMD:enter(playerid){
+    if(PlayerIsDeathing[playerid]) return 1;
     new Tok = GetPlayerToken(playerid);
     if(PlayerPlace[playerid] != -1) return SendPM(playerid, PMError, "Shoma nazdike hich dare vorudi nistid", "You are not near any entrance valley", Tok);
     new pid = FindPlaceForEnter(playerid);
@@ -87,6 +88,7 @@ CMD:enter(playerid){
 }
 
 CMD:exit(playerid){
+    if(PlayerIsDeathing[playerid]) return 1;
     new Int = PlayerPlace[playerid];
     new Tok = GetPlayerToken(playerid);
     if(Int == -1) return SendPM(playerid, PMError, "Shoma be hich noghteye khoruji nazdik nistid", "You are not close to any exit point", Tok);

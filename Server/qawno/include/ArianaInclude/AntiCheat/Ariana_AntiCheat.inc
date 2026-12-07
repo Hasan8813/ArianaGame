@@ -25,10 +25,17 @@ IPacket:200(playerid, BitStream:bs){
 	return 1;
 }
 IPacket:206(playerid, BitStream:bs){
+	if(IsPlayerInSafeZone[playerid]){
+		SetPlayerArmedWeapon(playerid, WEAPON_FIST);
+		SendPM(playerid, PMRed, "Dar manateghe amn nemitavanid az selah estefade konid.", "You cannot use weapons in the safezone.", GetPlayerToken(playerid));
+		SetFixCamera(playerid, GetPlayerToken(playerid));
+		return 0;
+	}
 	if(GetPlayerPweaponlic(playerid) <= 0){
 		new St = GetPState(playerid);
 		if(St != STATE_WEAPON_TEST){
 			ResetPlayerWeapons(playerid);
+			SendPM(playerid, PMBlueA, "Shoma mojaveze aslahe nadarid.", "You do not have a weapon license.", GetPlayerToken(playerid));
 			return 0;
 		}
 	}
@@ -36,6 +43,11 @@ IPacket:206(playerid, BitStream:bs){
 }
 forward ChecksAntiCheat();
 public ChecksAntiCheat(){
+	foreach(new s : PlayerInSafeZone){
+		if(GetPlayerLogin(s) == 0) continue;
+		if(!IsGunWeapon(GetPlayerWeapon(s))) continue;
+		SetPlayerArmedWeapon(s, WEAPON_FIST);
+	}
 	foreach(new i : UnWepLicPlayer){
 		if(GetPlayerPweaponlic(i) > 0) continue;
 		if(GetPlayerLogin(i) == 0) continue;
