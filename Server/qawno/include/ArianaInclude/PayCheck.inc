@@ -30,7 +30,12 @@ stock UpdatePayCheck(playerid, bool:CheckXP, Token){
         new DRL = GetPlayerPdrivlic(playerid); if(DRL > 0) SetPlayerPdrivlic(playerid, DRL - Whilee); else if(DRL < 0) SetPlayerPdrivlic(playerid, DRL + 1);
         new FLL = GetPlayerPflylic(playerid); if(FLL > 0) SetPlayerPflylic(playerid, FLL - Whilee); else if(FLL < 0) SetPlayerPflylic(playerid, FLL + 1);
         new SAL = GetPlayerPsailinglic(playerid); if(SAL > 0) SetPlayerPsailinglic(playerid, SAL - Whilee); else if(SAL < 0) SetPlayerPsailinglic(playerid, SAL + 1);
-        new WPL = GetPlayerPweaponlic(playerid); if(WPL > 0) SetPlayerPweaponlic(playerid, WPL - Whilee); else if(WPL < 0) SetPlayerPweaponlic(playerid, WPL + 1);
+        new WPL = GetPlayerPweaponlic(playerid); if(WPL > 0){
+            SetPlayerPweaponlic(playerid, WPL - Whilee);
+            if(WPL - Whilee == 0){
+                ResetPlayerWeapons(playerid);
+            }
+        }else if(WPL < 0) SetPlayerPweaponlic(playerid, WPL + 1);
         PlayerPlaySound(playerid, 1139);
         FlagUpdate(playerid);
         if(IsPlayerInAnyVehicle(playerid) && GetPlayerVehicleSeat(playerid) == 0){

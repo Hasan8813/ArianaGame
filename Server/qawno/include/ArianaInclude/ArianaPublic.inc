@@ -11,7 +11,7 @@ stock ShowPlayerAllTextDraw(playerid, Token){
 	CheckPlayerOnlineAndLogin(playerid);
 	CheckPlayerTokenCmp(playerid, Token);
 	//Time
-   	TextDrawShowForPlayer(playerid,txtTimeDisp); TextDrawShowForPlayer(playerid,txtTimeDis);
+   	if(GetPlayerPshowtimeTD(playerid) == 1) TextDrawShowForPlayer(playerid,txtTimeDisp), TextDrawShowForPlayer(playerid,txtTimeDis);
 	if(!worldtime_override){
 		gettime(hour, minute); getdate(yy, mm, dd);
 	}else{

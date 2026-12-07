@@ -58,12 +58,14 @@
 #include 								<ArianaInclude/Commands/AdminCommands.inc>//Systeme command haye marbut be admin ha
 // 								******** 							//
 
-// 								Zone 								//
-#include 								<ArianaInclude/SystemZones.inc>//System zone(Mantaghe ha)
-// 								**** 								//
 // 								Maps 								//
 #include 								<ArianaInclude/Maps/LoadAllMap.inc>//Load all map
 // 								**** 								//
+
+// 								Zone 								//
+#include 								<ArianaInclude/SystemZones.inc>//System zone(Mantaghe ha)
+// 								**** 								//
+
 main(){}
 
 public OnGameModeInit(){
@@ -83,6 +85,7 @@ public OnGameModeInit(){
 	SetTimer("RefreshDataBase", 60000, true);//Recresh data base mesle time premium ha
 	//StartRefreshGoldPrice();//Start gheymat gozari bar asase gheymate lahzeyiye tala
 	LoadAllMap();//Load All Maperis
+	SetTimer("ChecksAntiCheat", 400, true);
 	return 1;
 }
 
@@ -130,6 +133,7 @@ public OnPlayerDisconnect(playerid, reason){
 	ResetPlayerVariable(playerid);
 	ResetAntiCheatVariable(playerid);
 	PlayerPlace[playerid] = -1;
+	if(Iter_Contains(UnWepLicPlayer, playerid)) Iter_Remove(UnWepLicPlayer, playerid);
 	return 1;
 }
 

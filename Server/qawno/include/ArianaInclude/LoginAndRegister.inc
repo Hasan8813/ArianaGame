@@ -31,7 +31,7 @@ public CheckAccount(playerid, Token){
     CheckPlayerTokenCmp(playerid, Token);
     new query[400];
     GetNameP(playerid);
-    mysql_format(sql, query, sizeof(query), "SELECT pid, pKey, pEmail, pBank, pMoney, pLevel, pXP, pGold, pWanted, pJobId, pMonthTimePlay, pTimePlay, pTimePlaymin, pAdmin, AutoLogin, pIP, pGPCI, pDrivLic, pFlyLic, pSailingLic, pWeaponLic, pLastLogin, pSex, pLang, pPer, pRefCode, pSaveSeq FROM users WHERE pName = '%e' LIMIT 1 -- PID:%d:%d", Name, playerid, Token);
+    mysql_format(sql, query, sizeof(query), "SELECT pid, pKey, pEmail, pBank, pMoney, pLevel, pXP, pGold, pWanted, pJobId, pMonthTimePlay, pTimePlay, pTimePlaymin, pAdmin, AutoLogin, pIP, pGPCI, pDrivLic, pFlyLic, pSailingLic, pWeaponLic, pLastLogin, pSex, pLang, pShowNameTD, pShowGoldTD, pShowLevelXpTD, pShowTimeTD, pShowSafeZone, pPer, pRefCode, pSaveSeq FROM users WHERE pName = '%e' LIMIT 1 -- PID:%d:%d", Name, playerid, Token);
     mysql_pquery(sql, query, "OnAccountCheck", "id", playerid, GetPlayerToken(playerid));
     PlayAudioStreamForPlayer(playerid, MUSIC_WELCOME);
     return 1;
@@ -136,6 +136,21 @@ public OnAccountCheck(playerid, Token){
         new LANG;
         cache_get_value_name_int(0, "pLang", LANG);
         SetPlayerPlanguage(playerid, LANG);
+
+        //Settings TextDraw
+        new NTD, GTD, LXTD, TTD;
+        cache_get_value_name_int(0, "pShowNameTD", NTD);
+        cache_get_value_name_int(0, "pShowGoldTD", GTD);
+        cache_get_value_name_int(0, "pShowLevelXpTD", LXTD);
+        cache_get_value_name_int(0, "pShowTimeTD", TTD);
+        SetPlayerPshownameTD(playerid, NTD);
+        SetPlayerPshowgoldTD(playerid, GTD);
+        SetPlayerPshowlevelxpTD(playerid, LXTD);
+        SetPlayerPshowtimeTD(playerid, TTD);
+        //******************
+        new ShowSafeZ;
+        cache_get_value_name_int(0, "pShowSafeZone", ShowSafeZ);
+        SetPlayerPshowsafezone(playerid, ShowSafeZ);
 
         new PPer[30];
         cache_get_value_name(0, "pPer", PPer, sizeof(PPer));
@@ -370,6 +385,7 @@ public CheckPasswordLogin(playerid, bool:success, Token){
         UpdateAllTD(playerid, Token);
         SetPlayerStartTimePlay(playerid, GetTickCount());
         DeleteV(playerid, AutoLoginSuccessful);
+        if(GetPlayerPshowsafezone(playerid) == 1) ShowAllSafeZone(playerid);
 	}else{
         new WPASS = GetInt(playerid, WrongPassword) + 1;
         SetInt(playerid, WrongPassword, WPASS);
@@ -414,6 +430,11 @@ public OnPlayerRegistered(playerid, Token){
     GivePlayerMoney(playerid, GetPlayerPmoney(playerid));
     UpdateAllTD(playerid, Token);
     SetPlayerStartTimePlay(playerid, GetTickCount());
+    SetPlayerPshownameTD(playerid, 1);
+    SetPlayerPshowgoldTD(playerid, 1);
+    SetPlayerPshowlevelxpTD(playerid, 1);
+    SetPlayerPshowtimeTD(playerid, 1);
+    SetPlayerPshowsafezone(playerid, 0);
     return 1;
 }forward TimerPasswordForLogin(playerid, Token);
 public TimerPasswordForLogin(playerid, Token){

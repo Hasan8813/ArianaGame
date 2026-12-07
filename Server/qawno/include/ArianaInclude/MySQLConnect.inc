@@ -39,6 +39,11 @@ stock MySQLConnectAndLogAndCreateTable(){
             pLastLogin TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\
             pSex INT DEFAULT 0,\
             pLang INT DEFAULT 1,\
+			pShowNameTD INT DEFAULT 1,\
+			pShowGoldTD INT DEFAULT 1,\
+			pShowLevelXpTD INT DEFAULT 1,\
+			pShowTimeTD INT DEFAULT 1,\
+			pShowSafeZone INT DEFAULT 0,\
             pPer DATETIME DEFAULT 0,\
             created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\
             pRefCode VARCHAR(10) UNIQUE,\

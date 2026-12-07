@@ -18,8 +18,8 @@ new PlayerText:XPText[MAX_PLAYERS];
 new PlayerText:LevelText[MAX_PLAYERS];
 stock LoadAllTextDraws(){
 	//Time server
-   	txtTimeDis = TextDrawCreate(92.5, 434.0,"00-00-00"); TextDrawUseBox(txtTimeDis, false); TextDrawFont(txtTimeDis, TEXT_DRAW_FONT_1); TextDrawSetShadow(txtTimeDis,0); TextDrawSetOutline(txtTimeDis,2); TextDrawBackgroundColour(txtTimeDis,0x000000FF); TextDrawColour(txtTimeDis,0xFFFFFFFF); TextDrawAlignment(txtTimeDis, TEXT_DRAW_ALIGN_RIGHT); TextDrawLetterSize(txtTimeDis,0.3,1.0);
-	txtTimeDisp = TextDrawCreate(88.0, 417.0,"00:00"); TextDrawUseBox(txtTimeDisp, false); TextDrawFont(txtTimeDisp, TEXT_DRAW_FONT_3);
+   	txtTimeDis = TextDrawCreate(72.5, 434.0,"00-00-00"); TextDrawUseBox(txtTimeDis, false); TextDrawFont(txtTimeDis, TEXT_DRAW_FONT_1); TextDrawSetShadow(txtTimeDis,0); TextDrawSetOutline(txtTimeDis,2); TextDrawBackgroundColour(txtTimeDis,0x000000FF); TextDrawColour(txtTimeDis,0xFFFFFFFF); TextDrawAlignment(txtTimeDis, TEXT_DRAW_ALIGN_RIGHT); TextDrawLetterSize(txtTimeDis,0.3,1.0);
+	txtTimeDisp = TextDrawCreate(68.0, 417.0,"00:00"); TextDrawUseBox(txtTimeDisp, false); TextDrawFont(txtTimeDisp, TEXT_DRAW_FONT_3);
 	TextDrawSetShadow(txtTimeDisp,0); TextDrawSetOutline(txtTimeDisp,2); TextDrawBackgroundColour(txtTimeDisp,0x000000FF); TextDrawColour(txtTimeDisp,0xFFFFFFFF); TextDrawAlignment(txtTimeDisp, TEXT_DRAW_ALIGN_RIGHT); TextDrawLetterSize(txtTimeDisp,0.5,1.5);
     
 	//TextDraw logo server
@@ -42,7 +42,7 @@ stock LoadAllTextDraws(){
 	TextDrawShowForPlayer(playerid, fstd[13]); TextDrawShowForPlayer(playerid, fstd[12]); TextDrawShowForPlayer(playerid, fstd[11]); TextDrawShowForPlayer(playerid, fstd[10]); TextDrawShowForPlayer(playerid, fstd[9]); TextDrawShowForPlayer(playerid, fstd[8]); TextDrawShowForPlayer(playerid, fstd[7]); TextDrawShowForPlayer(playerid, fstd[6]); TextDrawShowForPlayer(playerid, fstd[5]); TextDrawShowForPlayer(playerid, fstd[4]); TextDrawShowForPlayer(playerid, fstd[3]); TextDrawShowForPlayer(playerid, fstd[2]); TextDrawShowForPlayer(playerid, fstd[1]); TextDrawShowForPlayer(playerid, fstd[0]);
 	return 1;
 }stock InfoTextDraw(playerid){
-	GoldText[playerid] = CreatePlayerTextDraw(playerid, 38.0, 403.0, "");
+	GoldText[playerid] = CreatePlayerTextDraw(playerid, 17.5, 403.0, "");
 	PlayerTextDrawFont(playerid, GoldText[playerid], TEXT_DRAW_FONT_1);
 	PlayerTextDrawLetterSize(playerid, GoldText[playerid], 0.3, 1.1);
 	PlayerTextDrawColour(playerid, GoldText[playerid], 0xEECD0FFF);
@@ -50,7 +50,7 @@ stock LoadAllTextDraws(){
 	PlayerTextDrawSetProportional(playerid, GoldText[playerid], true);
 	PlayerTextDrawSetShadow(playerid, GoldText[playerid], true);
 
-	XPText[playerid] = CreatePlayerTextDraw(playerid, 38.5, 379.0, "");
+	XPText[playerid] = CreatePlayerTextDraw(playerid, 77.5, 433.0, "");
 	PlayerTextDrawFont(playerid, XPText[playerid], TEXT_DRAW_FONT_1);
 	PlayerTextDrawLetterSize(playerid, XPText[playerid], 0.3, 1.1);
 	PlayerTextDrawColour(playerid, XPText[playerid], 0xFFB2B3B2);
@@ -58,7 +58,7 @@ stock LoadAllTextDraws(){
 	PlayerTextDrawSetProportional(playerid, XPText[playerid], true);
 	PlayerTextDrawSetShadow(playerid, XPText[playerid], true);
 
-	LevelText[playerid] = CreatePlayerTextDraw(playerid, 38.5, 391.0, "");
+	LevelText[playerid] = CreatePlayerTextDraw(playerid, 77.5, 421.0, "");
 	PlayerTextDrawFont(playerid, LevelText[playerid], TEXT_DRAW_FONT_1);
 	PlayerTextDrawLetterSize(playerid, LevelText[playerid], 0.3, 1.1);
 	PlayerTextDrawColour(playerid, LevelText[playerid], 0xFFB0A0FF);
@@ -66,22 +66,25 @@ stock LoadAllTextDraws(){
 	PlayerTextDrawSetProportional(playerid, LevelText[playerid], true);
 	PlayerTextDrawSetShadow(playerid, LevelText[playerid], true);
 
-	NameText[playerid] = CreatePlayerTextDraw(playerid, 108.0, 432.0, "");
+	NameText[playerid] = CreatePlayerTextDraw(playerid, 320.0, 432.0, "");
 	PlayerTextDrawFont(playerid, NameText[playerid], TEXT_DRAW_FONT_1);
 	PlayerTextDrawLetterSize(playerid, NameText[playerid], 0.3, 1.3);
 	PlayerTextDrawColour(playerid, NameText[playerid], GetPlayerColorNameHex(playerid));
 	PlayerTextDrawSetOutline(playerid, NameText[playerid], 1);
 	PlayerTextDrawSetProportional(playerid, NameText[playerid], true);
 	PlayerTextDrawSetShadow(playerid, NameText[playerid], true);
+	PlayerTextDrawAlignment(playerid, NameText[playerid], TEXT_DRAW_ALIGN_CENTER);
 	return 1;
 }stock UpdateGoldTD(playerid, Token){
 	CheckPlayerOnlineAndLogin(playerid);
+	if(GetPlayerPshowgoldTD(playerid) == 0) return 1;
 	CheckPlayerTokenCmp(playerid, Token);
 	PlayerTextDrawSetString(playerid, GoldText[playerid], "Gold: %d", GetPlayerPgold(playerid));
 	PlayerTextDrawShow(playerid, GoldText[playerid]);
 	return 1;
 }stock UpdateLevelAndXPTD(playerid, Token){
 	CheckPlayerOnlineAndLogin(playerid);
+	if(GetPlayerPshowlevelxpTD(playerid) == 0) return 1;
 	CheckPlayerTokenCmp(playerid, Token);
 	new required = RequiredXP(GetPlayerPlevel(playerid));
 	PlayerTextDrawSetString(playerid, XPText[playerid], "XP: %d/%d", GetPlayerPXP(playerid), required);
@@ -91,6 +94,7 @@ stock LoadAllTextDraws(){
 	return 1;
 }stock UpdateNameTD(playerid, Token){
 	CheckPlayerOnlineAndLogin(playerid);
+	if(GetPlayerPshownameTD(playerid) == 0) return 1;
 	CheckPlayerTokenCmp(playerid, Token);
 	GetNameP(playerid);
 	PlayerTextDrawSetString(playerid, NameText[playerid], "%s(%d)", Name, playerid);

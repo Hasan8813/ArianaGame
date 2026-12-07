@@ -205,3 +205,4 @@ stock SetFixCamera(playerid, Token){
     SetCameraBehindPlayer(playerid);
     return 1;
 }
+stock bool:IsGunWeapon(gunid) return (gunid >= 16 && gunid <= 18) || (gunid >= 22 && gunid <= 41);

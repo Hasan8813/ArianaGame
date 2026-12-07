@@ -31,7 +31,9 @@ new Querys = 0;
 #define 								Color_ArianaGame 								"{FF00FF}"
 #define 								Color_ArianaGameHex 								0xFF00FFFF
 
-
+//Iteriors
+new Iterator:UnWepLicPlayer<MAX_PLAYERS>;
+//********
 
 #define GetInt(%0,%1) GetPVarInt(%0, #%1)
 #define SetInt(%0,%1,%2) SetPVarInt(%0, #%1, %2)
@@ -128,14 +130,37 @@ new PSailingLicense[MAX_PLAYERS];
 #define GetPlayerPsailinglic(%0) PSailingLicense[%0]
 
 new PWeaponLicense[MAX_PLAYERS];
-#define SetPlayerPweaponlic(%0,%1) PWeaponLicense[%0] = %1
+#define SetPlayerPweaponlic(%0,%1) PWeaponLicense[%0] = %1, CheckWepLicForAddToList(%0)
 #define GetPlayerPweaponlic(%0)	PWeaponLicense[%0]
+stock CheckWepLicForAddToList(playerid){
+	if(PWeaponLicense[playerid] <= 0){
+		if(!Iter_Contains(UnWepLicPlayer, playerid)) Iter_Add(UnWepLicPlayer, playerid);
+	}else{
+		if(Iter_Contains(UnWepLicPlayer, playerid)) Iter_Remove(UnWepLicPlayer, playerid);
+	}
+	return 1;
+}
 
 #define SetPlayerPsex(%0,%1) SetInt(%0, Psex, %1)
 #define GetPlayerPsex(%0) GetInt(%0, Psex)
 
 #define SetPlayerPlanguage(%0,%1) SetInt(%0, Planguage, %1)
 #define GetPlayerPlanguage(%0) GetInt(%0, Planguage)
+
+#define SetPlayerPshownameTD(%0,%1) SetInt(%0, PShowNameTD, %1)
+#define GetPlayerPshownameTD(%0) GetInt(%0, PShowNameTD)
+
+#define SetPlayerPshowgoldTD(%0,%1) SetInt(%0, PShowGoldTD, %1)
+#define GetPlayerPshowgoldTD(%0) GetInt(%0, PShowGoldTD)
+
+#define SetPlayerPshowlevelxpTD(%0,%1) SetInt(%0, PShowLevelXpTD, %1)
+#define GetPlayerPshowlevelxpTD(%0) GetInt(%0, PShowLevelXpTD)
+
+#define SetPlayerPshowtimeTD(%0,%1) SetInt(%0, PShowTimeTD, %1)
+#define GetPlayerPshowtimeTD(%0) GetInt(%0, PShowTimeTD)
+
+#define SetPlayerPshowsafezone(%0,%1) SetInt(%0, PShowSafeZones, %1)
+#define GetPlayerPshowsafezone(%0) GetInt(%0, PShowSafeZones)
 
 #define SetPlayerPper(%0,%1) SetString(%0, Pper, %1)
 #define GetPlayerPper(%0,%1) GetString(%0, Pper, %1)

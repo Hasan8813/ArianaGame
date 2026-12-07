@@ -5,8 +5,8 @@
 
 #define DialogShowAccount(%0) ShowPlayerDialog(%0,DIALOGID_ACOOUNT,DIALOG_STYLE_LIST,"Account","{FFFFFF}Information\nLicenses\nChange Password\nSettings","Select","Cancel");\
 	SetShowingDialog(%0,DIALOGID_ACOOUNT)
-#define DialogShowSettings(%0) new DLG[100];\
-	format(DLG,sizeof(DLG),"{FFFFFF}Language: {49CAEB}%s\n{FFFFFF}Auto Login: %s",(GetPlayerPlanguage(%0) == 1) ? "Persian" : "English",(GetPlayerPAutoLogin(%0) == 1) ? "{00FF00}On" : "{FF0000}Off");\
+#define DialogShowSettings(%0) new DLG[400];\
+	format(DLG,sizeof(DLG),"{FFFFFF}Language: {49CAEB}%s\n{FFFFFF}Auto Login: %s\n{FFFFFF}Display your name and ID: %s\n{FFFFFF}Display your level and XP: %s\n{FFFFFF}Display your gold: %s\n{FFFFFF}Display Date Text: %s\n{FFFFFF}Display safezone on the minimap: %s",(GetPlayerPlanguage(%0) == 1) ? "Persian" : "English",(GetPlayerPAutoLogin(%0) == 1) ? "{00FF00}On" : "{FF0000}Off",(GetPlayerPshownameTD(%0) == 1) ? "{00FF00}On" : "{FF0000}Off",(GetPlayerPshowlevelxpTD(%0) == 1) ? "{00FF00}On" : "{FF0000}Off",(GetPlayerPshowgoldTD(%0) == 1) ? "{00FF00}On" : "{FF0000}Off",(GetPlayerPshowtimeTD(%0) == 1) ? "{00FF00}On" : "{FF0000}Off",(GetPlayerPshowsafezone(%0) == 1) ? "{00FF00}On" : "{FF0000}Off");\
 	ShowPlayerDialog(%0,DIALOGID_SETTINGS,DIALOG_STYLE_LIST,"Settings",DLG,"Select","Back");\
 	SetShowingDialog(%0,DIALOGID_SETTINGS)
 #define DialogShowPassword(%0) LanguagePersian(%0) ShowPlayerDialog(%0,DIALOGID_CHANGEPASSWORD,DIALOG_STYLE_PASSWORD,"taghire ramz","{FFFFFF}Ramze khod ra vared konid:","Enter","Back");\
@@ -98,7 +98,7 @@ CMD:account(playerid){
 		return 1;
 	} 
 	new TOK = GetPlayerToken(playerid);
-	if(listitem < 0 || listitem > 1) return 1;
+	if(listitem < 0 || listitem > 6) return 1;
 	switch(listitem){
 		case 0:{
 			new Lan = GetPlayerPlanguage(playerid);
@@ -110,6 +110,35 @@ CMD:account(playerid){
 			new ALG = GetPlayerPAutoLogin(playerid);
 			if(ALG == 0)SetPlayerPAutoLogin(playerid, 1);
 			else if(ALG == 1) SetPlayerPAutoLogin(playerid, 0);
+			DialogShowSettings(playerid);
+		}case 2:{
+			new NTD = GetPlayerPshownameTD(playerid);
+			if(NTD == 0)SetPlayerPshownameTD(playerid, 1);
+			else if(NTD == 1)SetPlayerPshownameTD(playerid, 0), PlayerTextDrawHide(playerid, NameText[playerid]);
+			UpdateAllTD(playerid, TOK);
+			DialogShowSettings(playerid);
+		}case 3:{
+			new XLTD = GetPlayerPshowlevelxpTD(playerid);
+			if(XLTD == 0)SetPlayerPshowlevelxpTD(playerid, 1);
+			else if(XLTD == 1)SetPlayerPshowlevelxpTD(playerid, 0), PlayerTextDrawHide(playerid, XPText[playerid]), PlayerTextDrawHide(playerid, LevelText[playerid]);
+			UpdateAllTD(playerid, TOK);
+			DialogShowSettings(playerid);
+		}case 4:{
+			new GTD = GetPlayerPshowgoldTD(playerid);
+			if(GTD == 0)SetPlayerPshowgoldTD(playerid, 1);
+			else if(GTD == 1)SetPlayerPshowgoldTD(playerid, 0), PlayerTextDrawHide(playerid, GoldText[playerid]);
+			UpdateAllTD(playerid, TOK);
+			DialogShowSettings(playerid);
+		}case 5:{
+			new TTD = GetPlayerPshowtimeTD(playerid);
+			if(TTD == 0)SetPlayerPshowtimeTD(playerid, 1), TextDrawShowForPlayer(playerid,txtTimeDisp), TextDrawShowForPlayer(playerid,txtTimeDis);
+			else if(TTD == 1)SetPlayerPshowtimeTD(playerid, 0), TextDrawHideForPlayer(playerid,txtTimeDisp), TextDrawHideForPlayer(playerid,txtTimeDis);
+			UpdateAllTD(playerid, TOK);
+			DialogShowSettings(playerid);
+		}case 6:{
+			new SFZN = GetPlayerPshowsafezone(playerid);
+			if(SFZN == 0)SetPlayerPshowsafezone(playerid, 1), ShowAllSafeZone(playerid);
+			else if(SFZN == 1)SetPlayerPshowsafezone(playerid, 0), HideAllSafeZone(playerid);
 			DialogShowSettings(playerid);
 		}
 	}FlagUpdate(playerid);
