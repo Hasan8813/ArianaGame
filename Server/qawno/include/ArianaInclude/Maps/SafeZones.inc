@@ -21,7 +21,7 @@ stock LoadAllSafeZone(){
     return 1;
 }
 stock ShowAllSafeZone(playerid){
-    for(new i; i < MAX_SAFE_ZONE; i++) GangZoneShowForPlayer(playerid, SafeZone[i], 0x00CF0049);
+    for(new i; i < MAX_SAFE_ZONE; i++) GangZoneShowForPlayer(playerid, SafeZone[i], 0x00FF0049);
     return 1;
 }stock HideAllSafeZone(playerid){
     for(new i; i < MAX_SAFE_ZONE; i++) GangZoneHideForPlayer(playerid, SafeZone[i]);
