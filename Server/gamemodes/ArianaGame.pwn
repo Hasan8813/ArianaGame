@@ -377,10 +377,26 @@ public OnPlayerStreamOut(playerid, forplayerid){
 }
 
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart){
+	if(IsPlayerInSafeZone[playerid]){
+		if(issuerid != INVALID_PLAYER_ID){
+			new Tok = GetPlayerToken(issuerid);
+			SendPM(issuerid, PMRed, "Shoma ejaze nadarid be bazikonani ke dar manateghe amn hastand asib beresanid.","You are not allowed to harm players who are in safezones.", Tok);
+			FreezePlayerFor5Sec(issuerid, Tok);
+			return 0;
+		}
+	}
 	return 1;
 }
 
 public OnPlayerGiveDamage(playerid, damagedid, Float:amount, WEAPON:weaponid, bodypart){
+	if(damagedid != INVALID_PLAYER_ID){
+		if(IsPlayerInSafeZone[damagedid]){
+			new Tok = GetPlayerToken(playerid);
+			SendPM(playerid, PMRed, "Shoma ejaze nadarid be bazikonani ke dar manateghe amn hastand asib beresanid.","You are not allowed to harm players who are in safezones.", Tok);
+			FreezePlayerFor5Sec(playerid, Tok)
+			return 0;
+		}
+	}
 	return 1;
 }
 

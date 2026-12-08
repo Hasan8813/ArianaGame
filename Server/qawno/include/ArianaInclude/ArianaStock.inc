@@ -206,3 +206,11 @@ stock SetFixCamera(playerid, Token){
     return 1;
 }
 stock bool:IsGunWeapon(gunid) return (gunid >= 16 && gunid <= 18) || (gunid >= 22 && gunid <= 41);
+stock FreezePlayerFor5Sec(playerid, Token){
+    TogglePlayerControllable(playerid, false);
+    task_await(task_ms(5000));
+    CheckPlayerOnlineAndLogin(playerid);
+    CheckPlayerTokenCmp(playerid, Token);
+    TogglePlayerControllable(playerid, true);
+    return 1;
+}

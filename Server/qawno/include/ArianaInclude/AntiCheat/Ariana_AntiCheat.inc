@@ -28,7 +28,7 @@ IPacket:206(playerid, BitStream:bs){
 	if(IsPlayerInSafeZone[playerid]){
 		SetPlayerArmedWeapon(playerid, WEAPON_FIST);
 		SendPM(playerid, PMRed, "Dar manateghe amn nemitavanid az selah estefade konid.", "You cannot use weapons in the safezone.", GetPlayerToken(playerid));
-		SetFixCamera(playerid, GetPlayerToken(playerid));
+		FreezePlayerFor5Sec(playerid, GetPlayerToken(playerid));
 		return 0;
 	}
 	if(GetPlayerPweaponlic(playerid) <= 0){
