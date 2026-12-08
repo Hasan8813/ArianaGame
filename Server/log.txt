@@ -353462,3 +353462,33 @@ Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\com
 [2026-12-08T17:50:30+0330] [Info] [join] Persian has joined the server (1:2.147.227.224)
 [2026-12-08T17:50:30+0330] [Info] [Nex-AC debug] ID 1 Bishtar Az 1 Etesal Az 1 IP-Address Ra Anjam Dad
 [2026-12-08T17:50:30+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 040
+[2026-12-08T17:54:45+0330] [Info] [chat] [Mohamad]: t
+[2026-12-08T17:54:48+0330] [Info] [part] Mohamad has left the server (0:1)
+[2026-12-08T17:54:48+0330] [Info] [part] Persian has left the server (1:2)
+[2026-12-08T17:55:03+0330] [Info] [connection] incoming connection: 2.147.227.224:48217 id: 0
+[2026-12-08T17:55:03+0330] [Info] [join] Mohamad has joined the server (0:2.147.227.224)
+[2026-12-08T17:55:18+0330] [Info] [part] Mohamad has left the server (0:1)
+[2026-12-08T17:55:33+0330] [Info] [connection] incoming connection: 2.147.227.224:48221 id: 0
+[2026-12-08T17:55:33+0330] [Info] [join] Mohamad has joined the server (0:2.147.227.224)
+[2026-12-08T17:55:41+0330] [Info] [part] Mohamad has left the server (0:1)
+[2026-12-08T17:55:56+0330] [Info] [connection] incoming connection: 2.147.227.224:48229 id: 0
+[2026-12-08T17:55:56+0330] [Info] [join] Mohamad has joined the server (0:2.147.227.224)
+[2026-12-08T17:58:30+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-08T17:58:30+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-08T17:58:30+0330] [Info]  
+[2026-12-08T17:58:30+0330] [Info] --------------------------------------
+[2026-12-08T17:58:30+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-08T17:58:30+0330] [Info]  Detected and prevented:
+[2026-12-08T17:58:30+0330] [Info]   0 Talash Baraye  Cheat
+[2026-12-08T17:58:30+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-08T17:58:30+0330] [Info]   0 Talash Baraye Crash
+[2026-12-08T17:58:30+0330] [Info]   0 Talash Baraye Flood
+[2026-12-08T17:58:30+0330] [Info]   5 Talash Baraye Hamle
+[2026-12-08T17:58:30+0330] [Info]  5 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-08T17:58:30+0330] [Info] --------------------------------------
+
+[2026-12-08T17:58:30+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-08T17:58:30+0330] [Info] plugin.mysql: Unloading plugin...
