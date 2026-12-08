@@ -373,6 +373,7 @@ public CheckPasswordLogin(playerid, bool:success, Token){
         StopAudioStreamForPlayer(playerid);
         TogglePlayerSpectating(playerid, false);
         SpawnPlayer(playerid);
+        SetFixCamera(playerid, Token);
         DeleteV(playerid, WrongPassword);
         DeleteV(playerid, TimerVaredKardanePass);
         new MSG[68], MSG2[72];
@@ -414,6 +415,7 @@ public OnPlayerRegistered(playerid, Token){
     TogglePlayerSpectating(playerid, false);
     SetPlayerPID(playerid, cache_insert_id());
     SpawnPlayer(playerid);
+    SetFixCamera(playerid, Token);
     SetPlayerPmoney(playerid, 500);
     MoneyLog(500, playerid, -1, -1, "Register", "None");
     SetPlayerPlevel(playerid, 1);
