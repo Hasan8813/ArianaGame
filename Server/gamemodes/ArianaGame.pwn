@@ -153,6 +153,7 @@ public OnPlayerSpawn(playerid){
 	TogglePlayerSpectating(playerid, false);
 	SetPlayerColor(playerid, ColorName_CivilHex);
 	SetPlayerInterior(playerid, 0);
+	SetCameraBehindPlayer(playerid);
 	ShowPlayerAllTextDraw(playerid, GetPlayerToken(playerid));
 	SetPlayerVirtualWorld(playerid, 0);
 	if(GetPlayerPsex(playerid) == 1) SetPlayerSkin(playerid, NewPlayerSkinMard);
@@ -243,6 +244,14 @@ public OnPlayerUpdate(playerid){
 }
 
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys){
+	if(newkeys & KEY_FIRE){
+		if(IsPlayerInSafeZone[playerid]){
+			ClearAnimations(playerid);
+			new Tok = GetPlayerToken(playerid);
+			SendPM(playerid, PMRed, "Shoma ejaze nadarid be bazikonani ke dar manateghe amn hastand asib beresanid.","You are not allowed to harm players who are in safezones.", Tok);
+			FreezePlayerFor5Sec(playerid, Tok);
+		}
+	}
 	return 1;
 }
 
@@ -378,12 +387,7 @@ public OnPlayerStreamOut(playerid, forplayerid){
 
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart){
 	if(IsPlayerInSafeZone[playerid]){
-		if(issuerid != INVALID_PLAYER_ID){
-			new Tok = GetPlayerToken(issuerid);
-			SendPM(issuerid, PMRed, "Shoma ejaze nadarid be bazikonani ke dar manateghe amn hastand asib beresanid.","You are not allowed to harm players who are in safezones.", Tok);
-			FreezePlayerFor5Sec(issuerid, Tok);
-			return 0;
-		}
+		if(issuerid != INVALID_PLAYER_ID) return 0;
 	}
 	return 1;
 }
@@ -391,9 +395,11 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 public OnPlayerGiveDamage(playerid, damagedid, Float:amount, WEAPON:weaponid, bodypart){
 	if(damagedid != INVALID_PLAYER_ID){
 		if(IsPlayerInSafeZone[damagedid]){
-			new Tok = GetPlayerToken(playerid);
-			SendPM(playerid, PMRed, "Shoma ejaze nadarid be bazikonani ke dar manateghe amn hastand asib beresanid.","You are not allowed to harm players who are in safezones.", Tok);
-			FreezePlayerFor5Sec(playerid, Tok)
+			if(IsPlayerInSafeZone[playerid]){
+				new Tok = GetPlayerToken(playerid);
+				SendPM(playerid, PMRed, "Shoma ejaze nadarid be bazikonani ke dar manateghe amn hastand asib beresanid.","You are not allowed to harm players who are in safezones.", Tok);
+				FreezePlayerFor5Sec(playerid, Tok);
+			}
 			return 0;
 		}
 	}
@@ -409,6 +415,14 @@ public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hi
 		if(IsPlayerInSafeZone[hitid]){
 			SendPM(playerid, PMRed, "Shoma ejaze nadarid be bazikonani ke dar manateghe amn hastand shelik konid.","You are not allowed to shoot at players who are in safezones.", GetPlayerToken(playerid));
 			return 0;
+		}
+	}if(hittype == BULLET_HIT_TYPE_VEHICLE){
+		new DRV = GetVehicleDriver(hitid);
+		if(DRV != INVALID_PLAYER_ID){
+			if(IsPlayerInSafeZone[DRV]){
+				SendPM(playerid, PMRed, "Shoma ejaze nadarid be bazikonani ke dar manateghe amn hastand shelik konid.","You are not allowed to shoot at players who are in safezones.", GetPlayerToken(playerid));
+				return 0;
+			}
 		}
 	}
 	return 1;
@@ -535,3 +549,24 @@ CMD:goto(playerid, params[]){
 	SendClientMessage(gid, -1, "%s goto kard roooottttttt", Name);
 	return 1;
 }
+
+/*
+#define SETTING_AUTOLOGIN (1 << 0)
+#define SETTING_SHOWSAFEZONE (1 << 1)
+#define SETTING_SHOWNAMETD (1 << 2)
+new PlayerSettings[MAX_PLAYERS];
+
+CMD:ch(playerid){
+	SendClientMessage(playerid, -1, "A: %s{FFFFFF}, B: %s{FFFFFF}, C: %s{FFFFFF}, %d", (PlayerSettings[playerid] & SETTING_AUTOLOGIN) ? "{00FF00}On" : "{FF0000}Off", (PlayerSettings[playerid] & SETTING_SHOWSAFEZONE) ? "{00FF00}On" : "{FF0000}Off", (PlayerSettings[playerid] & SETTING_SHOWNAMETD) ? "{00FF00}On" : "{FF0000}Off", PlayerSettings[playerid]);
+	return 1;
+}
+CMD:a(playerid){
+	PlayerSettings[playerid] ^= SETTING_AUTOLOGIN;
+	return 1;
+}CMD:b(playerid){
+	PlayerSettings[playerid] ^= SETTING_SHOWSAFEZONE;
+	return 1;
+}CMD:c(playerid){
+	PlayerSettings[playerid] ^= SETTING_SHOWNAMETD;
+	return 1;
+}*/

@@ -1,7 +1,7 @@
-#if defined _LOAD_ALL_MAPICON_BY_MAMAD_PERSIAN_INC
+#if defined _SAFEZONE_BY_MAMAD_PERSIAN_INC
 	#endinput
 #endif
-#define _LOAD_ALL_MAPICON_BY_MAMAD_PERSIAN_INC
+#define _SAFEZONE_BY_MAMAD_PERSIAN_INC
 #define MAX_SAFE_ZONE 6
 new SafeZone[MAX_SAFE_ZONE], SafeZoneArea[MAX_SAFE_ZONE], Text:Sa;
 new const Float:SafeZonesPos[MAX_SAFE_ZONE][4] = {
@@ -32,6 +32,11 @@ stock bool:CheckSafeZoneID(areaid){
         if(areaid == SafeZoneArea[i]) return true;
     }
     return false;
+}
+stock bool:CheckVehiclePosInSafeZone(Float:x, Float:y){
+    for(new i; i < MAX_SAFE_ZONE; i++){
+        if(x >= SafeZonesPos[i][0] && y >= SafeZonesPos[i][1] && x <= SafeZonesPos[i][2] && y <= SafeZonesPos[i][3]) return true;
+    }return false;
 }
 stock PlayerGoToSafeZone(playerid, Token){
     CheckPlayerTokenCmp(playerid, Token);

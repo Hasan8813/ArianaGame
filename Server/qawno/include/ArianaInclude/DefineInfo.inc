@@ -17,7 +17,7 @@ new Querys = 0;
 //Position civil spawn
 #define 								spawnx 								1448.214843//Position X
 #define 								spawny 								-2287.178710 //Position Y
-#define 								spawnz 								15.0 //Position Z
+#define 								spawnz 								13.5 //Position Z
 #define 								spawnr 								271.0 //Position Rotation
 #define 								spawnf								269.0 //FacingAngle
 //Message

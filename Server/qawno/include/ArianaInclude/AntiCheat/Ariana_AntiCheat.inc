@@ -45,6 +45,13 @@ forward ChecksAntiCheat();
 public ChecksAntiCheat(){
 	foreach(new s : PlayerInSafeZone){
 		if(GetPlayerLogin(s) == 0) continue;
+		new KEY:key, upd, left;
+		GetPlayerKeys(s, key, upd, left);
+		if(key & KEY_FIRE){
+			new Tok = GetPlayerToken(s);
+			SendPM(s, PMRed, "Shoma ejaze nadarid be bazikonani ke dar manateghe amn hastand asib beresanid.","You are not allowed to harm players who are in safezones.", Tok);
+			FreezePlayerFor5Sec(s, Tok);
+		}
 		if(!IsGunWeapon(GetPlayerWeapon(s))) continue;
 		SetPlayerArmedWeapon(s, WEAPON_FIST);
 	}
