@@ -7,6 +7,8 @@ new BizID[MAX_BIZ], BizType[MAX_BIZ], BizName[MAX_BIZ][41], Text3D:BizLabel[MAX_
 
 new Iterator:Bizs<MAX_BIZ>;
 
+#define BIZ_TYPE_GUNSHOP 1
+
 stock BizFlagUpdate(Biz){
     if(Iter_Contains(Bizs, Biz)) return 1;
     Iter_Add(Bizs, Biz);
@@ -73,7 +75,8 @@ public LoadedAllBiz(){
         if(PlaceForThisBiz[i] == -1){
             print("[Warning]: Place ha be saghfe tayin shode resid!");
             continue;
-        }UpdateBizLabel(i, true);
+        }CreateObjectToBiz(BizID[i], PlaceForThisBiz[i]);
+        UpdateBizLabel(i, true);
     }return 1;
 }
 stock FindBizIndexID(Biz){
@@ -116,6 +119,13 @@ stock SetBizForSellPrice(Biz, Price){
     UpdateBizLabel(Biz);
     BizFlagUpdate(Biz);
     return 1;
+}
+stock RecProds(Bizid, amount = 1){
+    if(BizProds[Bizid] < amount){
+        BizProds[Bizid] = 0;
+    }else{
+        BizProds[Bizid] -= amount;
+    }
 }
 stock SendPmBizNotExist(playerid, Tok) return SendPM(playerid, PMError, "Shoma nazdike hich Businessi nistid", "You are not near any business", Tok);
 CMD:bizstatus(playerid){
@@ -300,3 +310,141 @@ public BizBuyed(playerid, PLID, const Name[], Biz, pid, Token, MoneyForOldOwner)
     SetCameraBehindPlayer(playerid);
     return 1;
 }forward MoneyForOldOwnerBiz(); public MoneyForOldOwnerBiz() return Querys--;
+
+
+
+stock CreateObjectToBiz(Bizid, PlaceIndex){
+    if(Bizid == 1){
+        new W1 = GetWorldPlace(PlaceIndex);
+        CreateDynamicPickup(2061, 1, 314.008392, -133.932052, 999.601562, W1, 7, -1, 50.0);
+        CreateDynamic3DTextLabel("To purchase a weapon, type the command /Buygun", 0xF3F3F3FF, 314.008392, -133.932052, 999.601562, 5.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, W1, 7, -1, 50.0);
+    }else if(Bizid == 2){
+        new W1 = GetWorldPlace(PlaceIndex);
+        CreateDynamicPickup(2061, 1, 295.510162, -38.063697, 1001.515625, W1, 1, -1, 50.0);
+        CreateDynamic3DTextLabel("To purchase a weapon, type the command /Buygun", 0xF3F3F3FF, 295.510162, -38.063697, 1001.515625, 5.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, W1, 1, -1, 50.0);
+    }else if(Bizid == 3){
+        new W1 = GetWorldPlace(PlaceIndex);
+        CreateDynamicPickup(2061, 1, 294.740386, -80.368911, 1001.515625, W1, 4, -1, 50.0);
+	    CreateDynamic3DTextLabel("To purchase a weapon, type the command /Buygun", 0xF3F3F3FF, 294.740386, -80.368911, 1001.515625, 5.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, W1, 4, -1, 50.0);
+    }
+    return 1;
+}
+CMD:buygun(playerid){
+    new Tok = GetPlayerToken(playerid);
+    new plc = PlayerPlace[playerid];
+    if(plc == -1) return SendPM(playerid, PMError, "Shoma dar gunshop nistid", "You are not in a gunshop", Tok);
+    new BI = BizForThisPlace[plc];
+    if(BI == -1) return SendPM(playerid, PMError, "Shoma dar gunshop nistid", "You are not in a gunshop", Tok);
+    if(BizType[BI] != BIZ_TYPE_GUNSHOP) return SendPM(playerid, PMError, "Shoma dar gunshop nistid", "You are not in a gunshop", Tok);
+    if(GetPlayerPweaponlic(playerid <= 0)) return SendPM(playerid, PMError, "Shoma mojaveze aslahe nadarid", "You do not have a weapon license", Tok);
+    if(BizProds[BI] <= 0){
+        SendPM(playerid, PMError, "Tamame mahsoolate in forooshgah forookhte shode", "All products in this store have been sold", Tok);
+        return 1;
+    }
+    if(IsPlayerInRangeOfPoint(playerid, 5.0, 314.008392, -133.932052, 999.601562) || IsPlayerInRangeOfPoint(playerid, 5.0, 295.510162, -38.063697, 1001.515625) || IsPlayerInRangeOfPoint(playerid, 5.0, 294.740386, -80.368911, 1001.515625)){
+        ShowPlayerDialog(playerid, DIALOGID_BUYGUNCMD, DIALOG_STYLE_LIST, "{FFFFFF}Gun Shop", "{FFFFFF}Silenced Pistol\nDesert Eagle\nShotgun\nMP5\nAK-47\nM4\nRifle\nSpray Can\nGrenade", "Select", "Cancel");
+        SetShowingDialog(playerid, DIALOGID_BUYGUNCMD);
+    }else SendPM(playerid, PMError, "Shoma nazdike forooshande nistid", "You are not near the seller", Tok);
+    return 1;
+}
+SetDialogList(DIALOGID_BUYGUNCMD){
+    CheckPlayerOnlineAndLogin(playerid);
+	CheckShowingDialog(playerid, DIALOGID_BUYGUNCMD);
+    new Tok = GetPlayerToken(playerid);
+    new plc = PlayerPlace[playerid];
+    if(plc == -1) return SendPM(playerid, PMError, "Shoma dar gunshop nistid", "You are not in a gunshop", Tok), ResetShowingDialog(playerid);
+    new BI = BizForThisPlace[plc];
+    if(BI == -1) return SendPM(playerid, PMError, "Shoma dar gunshop nistid", "You are not in a gunshop", Tok), ResetShowingDialog(playerid);
+    if(BizType[BI] != BIZ_TYPE_GUNSHOP) return SendPM(playerid, PMError, "Shoma dar gunshop nistid", "You are not in a gunshop", Tok), ResetShowingDialog(playerid);
+    if(GetPlayerPweaponlic(playerid <= 0)){
+        SendPM(playerid, PMError, "Shoma mojaveze aslahe nadarid", "You do not have a weapon license", Tok);
+        return ResetShowingDialog(playerid);
+    }if(BizProds[BI] <= 0){
+        SendPM(playerid, PMError, "Tamame mahsoolate in forooshgah forookhte shode", "All products in this store have been sold", Tok);
+        return ResetShowingDialog(playerid);
+    }
+    if(!response) return ResetShowingDialog(playerid);
+    if(listitem > 8 || listitem < 0) return ResetShowingDialog(playerid);
+    SetInt(playerid, GunListForBuy, listitem);
+    ShowPlayerDialog(playerid, DIALOGID_BUYGUNAMMO, DIALOG_STYLE_INPUT, "{FFFFFF}Ammunition", "{FFFFFF}Enter the amount of ammunition:\nYou can purchase a minimum of 1 and a maximum of 1,000 rounds of ammunition", "Buy", "Back");
+    return SetShowingDialog(playerid, DIALOGID_BUYGUNAMMO);
+}
+SetDialogInput(DIALOGID_BUYGUNAMMO){
+    CheckPlayerOnlineAndLogin(playerid);
+	CheckShowingDialog(playerid, DIALOGID_BUYGUNAMMO);
+    new Tok = GetPlayerToken(playerid);
+    new plc = PlayerPlace[playerid];
+    if(plc == -1) return SendPM(playerid, PMError, "Shoma dar gunshop nistid", "You are not in a gunshop", Tok), ResetShowingDialog(playerid), DeleteV(playerid, GunListForBuy);
+    new BI = BizForThisPlace[plc];
+    if(BI == -1) return SendPM(playerid, PMError, "Shoma dar gunshop nistid", "You are not in a gunshop", Tok), ResetShowingDialog(playerid), DeleteV(playerid, GunListForBuy);
+    if(BizType[BI] != BIZ_TYPE_GUNSHOP) return SendPM(playerid, PMError, "Shoma dar gunshop nistid", "You are not in a gunshop", Tok), ResetShowingDialog(playerid), DeleteV(playerid, GunListForBuy);
+    if(GetPlayerPweaponlic(playerid <= 0)){
+        SendPM(playerid, PMError, "Shoma mojaveze aslahe nadarid", "You do not have a weapon license", Tok);
+        DeleteV(playerid, GunListForBuy);
+        return ResetShowingDialog(playerid);
+    }
+    if(BizProds[BI] <= 0){
+        SendPM(playerid, PMError, "Tamame mahsoolate in forooshgah forookhte shode", "All products in this store have been sold", Tok);
+        DeleteV(playerid, GunListForBuy);
+        return ResetShowingDialog(playerid);
+    }
+    if(!response){
+        ShowPlayerDialog(playerid, DIALOGID_BUYGUNCMD, DIALOG_STYLE_LIST, "{FFFFFF}Gun Shop", "{FFFFFF}Silenced Pistol\nDesert Eagle\nShotgun\nMP5\nAK-47\nM4\nRifle\nSpray Can\nGrenade", "Select", "Cancel");
+        DeleteV(playerid, GunListForBuy);
+        return SetShowingDialog(playerid, DIALOGID_BUYGUNCMD);
+    }
+    new Ammo;
+    if(sscanf(inputtext, "d", Ammo)) return ShowPlayerDialog(playerid, DIALOGID_BUYGUNAMMO, DIALOG_STYLE_INPUT, "{FFFFFF}Ammunition", "{FFFFFF}Enter the amount of ammunition:\nYou can purchase a minimum of 1 and a maximum of 1,000 rounds of ammunition", "Buy", "Back"), SetShowingDialog(playerid, DIALOGID_BUYGUNAMMO);
+    if(Ammo < 1 || Ammo > 1000){
+        ShowPlayerDialog(playerid, DIALOGID_BUYGUNAMMO, DIALOG_STYLE_INPUT, "{FFFFFF}Ammunition", "{FFFFFF}Enter the amount of ammunition:\n{FF0000}You can purchase a minimum of 1 and a maximum of 1,000 rounds of ammunition", "Buy", "Back");
+        return SetShowingDialog(playerid, DIALOGID_BUYGUNAMMO);
+    }
+    new GunId, Fee;
+    new AmmoFee = (Ammo / 100);
+    if(AmmoFee < 1) AmmoFee = 1;
+    switch(GetInt(playerid, GunListForBuy)){
+        case 0:{
+            GunId = 23;
+            Fee += 3;
+            Fee += (AmmoFee * 2);
+        }case 1:{
+            GunId = 24;
+            Fee += 5;
+            Fee += (AmmoFee * 4);
+        }case 2:{
+            GunId = 25;
+            Fee += 7;
+            Fee += (AmmoFee * 6);
+        }case 3:{
+            GunId = 29;
+            Fee += 7;
+            Fee += (AmmoFee * 3);
+        }case 4:{
+            GunId = 30;
+            Fee += 9;
+            Fee += (AmmoFee * 4);
+        }case 5:{
+            GunId = 31;
+            Fee += 11;
+            Fee += (AmmoFee * 4);
+        }case 6:{
+            GunId = 33;
+            Fee += 6;
+            Fee += (AmmoFee * 5);
+        }case 7:{
+            GunId = 41;
+            Fee += 15;
+            Fee += (AmmoFee * 7);
+        }case 8:{
+            GunId = 16;
+            Fee += 190;
+            Fee += (AmmoFee * 190);
+        }
+    }
+    if(CheckPlayerMoneyForBuyAndSendError(playerid, Fee, Tok)) return ResetShowingDialog(playerid), DeleteV(playerid, GunListForBuy);
+    RecProds(BI);
+    if(Ammo > 500) RecProds(BI);
+    BizFlagUpdate(BI);
+    DeleteV(playerid, GunListForBuy);
+    return ResetShowingDialog(playerid);
+}

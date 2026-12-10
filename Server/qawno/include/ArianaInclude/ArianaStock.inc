@@ -214,3 +214,9 @@ stock FreezePlayerFor5Sec(playerid, Token){
     TogglePlayerControllable(playerid, true);
     return 1;
 }
+stock CheckPlayerMoneyForBuyAndSendError(playerid, Fee, Token){
+    if(GetPlayerPmoney(playerid) < Fee){
+        SendPM(playerid, PMError, "Mojudiye hesabe shoma kafi nist", "Your account balance is insufficient", Token);
+        return true;
+    }return false;
+}

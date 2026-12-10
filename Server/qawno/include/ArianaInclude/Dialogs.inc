@@ -33,6 +33,8 @@
 #define 								DIALOGID_LICENSES 								1014
 #define 								DIALOGID_MYBIZ 								1015
 #define 								DIALOGID_BIZINFO 								1016
+#define 								DIALOGID_BUYGUNCMD 								 1017
+#define 								DIALOGID_BUYGUNAMMO 								1018
 
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[]){
 	switch(dialogid){
@@ -52,6 +54,8 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[]){
 		SetDialogIDMSG(DIALOGID_LICENSES);
 		SetDialogIDList(DIALOGID_MYBIZ);
 		SetDialogIDMSG(DIALOGID_BIZINFO);
+		SetDialogIDList(DIALOGID_BUYGUNCMD);
+		SetDialogIDInput(DIALOGID_BUYGUNAMMO);
 	}     
 	return 1;
 }

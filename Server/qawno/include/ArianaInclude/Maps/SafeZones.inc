@@ -33,11 +33,6 @@ stock bool:CheckSafeZoneID(areaid){
     }
     return false;
 }
-stock bool:CheckVehiclePosInSafeZone(Float:x, Float:y){
-    for(new i; i < MAX_SAFE_ZONE; i++){
-        if(x >= SafeZonesPos[i][0] && y >= SafeZonesPos[i][1] && x <= SafeZonesPos[i][2] && y <= SafeZonesPos[i][3]) return true;
-    }return false;
-}
 stock PlayerGoToSafeZone(playerid, Token){
     CheckPlayerTokenCmp(playerid, Token);
     if(!Iter_Contains(PlayerInSafeZone, playerid)) Iter_Add(PlayerInSafeZone, playerid);

@@ -542,8 +542,10 @@ CMD:goto(playerid, params[]){
 	new gid;
 	if(sscanf(params, "d", gid)) return SendClientMessage(playerid, -1, "id playerooo bede /goto <PlayerID>");
 	if(!IsPlayerConnected(gid)) return SendClientMessage(playerid, -1, "Innnn bazikon offlineeeeeeeeee");
-	new Float:x, Float:y, Float:z;
+	new Float:x, Float:y, Float:z, in = GetPlayerInterior(gid), wo = GetPlayerVirtualWorld(gid);
 	GetPlayerPos(gid, x, y, z);
+	SetPlayerVirtualWorld(playerid, wo);
+	SetPlayerInterior(playerid, in);
 	SetPlayerPos(playerid, x+1.5, y+1.5, z);
 	GetNameP(playerid);
 	SendClientMessage(gid, -1, "%s goto kard roooottttttt", Name);

@@ -98,7 +98,7 @@ new const Float:RoomPosWepLic[MAX_WEPTEST_ROOM][4] = {
 stock StartTestWeaponLicens(playerid, Token){
     new Level = GetPlayerPlevel(playerid);
 	if(Level < 3) return SendPM(playerid, PMError, "Baraye in mojavez, levele shoma bayad hadeaghal 3 bashad", "For this license, your level must be at least 3", Token);
-    CheckPlayerMoneyForBuyAndSendError(playerid, WEAPON_LIC_FEE, Token);
+    if(CheckPlayerMoneyForBuyAndSendError(playerid, WEAPON_LIC_FEE, Token)) return 1;
     new LIC = GetPlayerPweaponlic(playerid);
     if(LIC >= 0 && LIC <= 10){
         if(Iter_Count(WepTestRoom) == 0) return SendPM(playerid, PMError, "Hameye otagh haye azmun eshghal shode, lotfan daghayeghi digar talash konid", "All test rooms are occupied, please try again in a few minutes", Token);

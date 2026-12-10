@@ -196,19 +196,19 @@ stock StartTestLicense(playerid, TestNumber, Token){
 	new LIC, VehTestId, LicNameP[30], LicNameE[20];
 	switch(TestNumber){
 		case 1:{
-			CheckPlayerMoneyForBuyAndSendError(playerid, DMV_LIC_FEE, Token);
+			if(CheckPlayerMoneyForBuyAndSendError(playerid, DMV_LIC_FEE, Token)) return 1;
 			LIC = GetPlayerPdrivlic(playerid);
 			VehTestId = 589;
 			LicNameP = "govahinameye ranandegi";
 			LicNameE = "driving license";
 		}case 2:{
-			CheckPlayerMoneyForBuyAndSendError(playerid, FLY_LIC_FEE, Token);
+			if(CheckPlayerMoneyForBuyAndSendError(playerid, FLY_LIC_FEE, Token)) return 1;
 			LIC = GetPlayerPflylic(playerid);
 			VehTestId = 469;
 			LicNameP = "mojaveze parvaz";
 			LicNameE = "flying license";
 		}case 3:{
-			CheckPlayerMoneyForBuyAndSendError(playerid, SAILING_LIC_FEE, Token);
+			if(CheckPlayerMoneyForBuyAndSendError(playerid, SAILING_LIC_FEE, Token)) return 1;
 			LIC = GetPlayerPsailinglic(playerid);
 			VehTestId = 446;
 			LicNameP = "mojaveze ghayegh rani";
