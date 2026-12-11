@@ -167,6 +167,7 @@ public OnPlayerSpawn(playerid){
 public OnPlayerDeath(playerid, killerid, WEAPON:reason){
 	PlayerIsDeathing[playerid] = true;
 	HidePlayerAllTextDraw(playerid, GetPlayerToken(playerid));
+	HidePlayerDialog(playerid);
 	SetInt(playerid, DarHaleKillShodan, 1);
 	if(IsValidDynamicObject(GetInt(playerid, ObjectMushakAre))){
 		DestroyDynamicObject(GetInt(playerid, ObjectMushakAre));
@@ -551,7 +552,6 @@ CMD:goto(playerid, params[]){
 	SendClientMessage(gid, -1, "%s goto kard roooottttttt", Name);
 	return 1;
 }
-
 /*
 #define SETTING_AUTOLOGIN (1 << 0)
 #define SETTING_SHOWSAFEZONE (1 << 1)

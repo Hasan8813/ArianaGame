@@ -363415,3 +363415,2583 @@ Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\com
 [2026-12-10T18:48:39+0330] [Info] [connection] incoming connection: 2.147.149.38:40090 id: 0
 [2026-12-10T18:48:39+0330] [Info] [join] Vexer has joined the server (0:2.147.149.38)
 [2026-12-10T19:14:38+0330] [Info] [part] Vexer has left the server (0:0)
+[2026-12-10T23:26:51+0330] [Info] [connection] incoming connection: 2.147.139.180:51507 id: 0
+[2026-12-10T23:26:51+0330] [Info] [join] Vexer has joined the server (0:2.147.139.180)
+[2026-12-10T23:30:10+0330] [Info] [Nex-AC debug] AC veh health: 668.072021, veh health: 1000.000000, veh: 1, playerid: 0
+[2026-12-10T23:30:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 011
+[2026-12-10T23:32:35+0330] [Info] [Nex-AC debug] AC veh health: 535.384704, veh health: 1000.000000, veh: 1, playerid: 0
+[2026-12-10T23:32:35+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 011
+[2026-12-10T23:32:56+0330] [Info] [death] Vexer died 54
+[2026-12-10T23:35:37+0330] [Info] [Nex-AC debug] AC veh health: 995.066894, veh health: 1000.000000, veh: 1, playerid: 0
+[2026-12-10T23:35:37+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 011
+[2026-12-10T23:38:00+0330] [Info] [Nex-AC debug] ID 0 Az NOP GivePlayerWeapon Estefade Kard
+[2026-12-10T23:38:00+0330] [Info] [Nex-AC debug] AC weapon: 18, weaponid: 0
+[2026-12-10T23:38:00+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 052 (13)
+[2026-12-10T23:40:18+0330] [Info] [part] Vexer has left the server (0:0)
+[2026-12-11T10:22:32+0330] [Info] [connection] incoming connection: 2.147.27.177:11919 id: 0
+[2026-12-11T10:22:32+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T10:22:47+0330] [Info] [connection] incoming connection: 2.147.33.58:9192 id: 1
+[2026-12-11T10:22:47+0330] [Info] [join] Persian has joined the server (1:2.147.33.58)
+[2026-12-11T10:23:56+0330] [Info] [Nex-AC debug] AC veh health: 900.777038, veh health: 1000.000000, veh: 1, playerid: 1
+[2026-12-11T10:23:56+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 011
+[2026-12-11T10:24:38+0330] [Info] [death] Persian died 255
+[2026-12-11T10:24:54+0330] [Info] [death] Persian died 255
+[2026-12-11T10:26:19+0330] [Info] [death] Persian died 255
+[2026-12-11T10:26:59+0330] [Info] [Nex-AC debug] Weaponid: 38, AC ammo: 440, ammo: 443, acCheatCount[7]: 10
+[2026-12-11T10:26:59+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 017 (2)
+[2026-12-11T10:27:05+0330] [Info] [death] Persian died 255
+[2026-12-11T10:27:30+0330] [Info] [death] Persian died 255
+[2026-12-11T10:28:48+0330] [Info] [death] Persian died 255
+[2026-12-11T10:29:58+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.215461, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:29:58+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:29:58+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.216118, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:29:58+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:30:01+0330] [Info] [Nex-AC debug] Speed: 269, old speed: 0, veh model: 520, veh: 1
+[2026-12-11T10:30:01+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 010 (5)
+[2026-12-11T10:30:02+0330] [Info] [Nex-AC debug] AC veh health: 713.089904, veh health: 1000.000000, veh: 1, playerid: 0
+[2026-12-11T10:30:02+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 011
+[2026-12-11T10:30:56+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.220538, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:30:56+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:30:56+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.220618, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:30:56+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:30:56+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.220543, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:30:56+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:30:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.220613, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:30:57+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:30:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.220352, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:30:57+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:30:57+0330] [Info] [Nex-AC debug] AC veh health: 214.345901, veh health: 1000.000000, veh: 1, playerid: 0
+[2026-12-11T10:30:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 011
+[2026-12-11T10:31:01+0330] [Info] [death] Vexer died 255
+[2026-12-11T10:31:15+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.210131, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:31:15+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:31:15+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.210161, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:31:15+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:31:15+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.210191, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:31:15+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:31:15+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.210196, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:31:15+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:31:15+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.210197, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:31:15+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:31:19+0330] [Info] [Nex-AC debug] AC veh health: 876.236083, veh health: 1000.000000, veh: 1, playerid: 0
+[2026-12-11T10:31:19+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 011
+[2026-12-11T10:32:02+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.218380, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:32:02+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:32:02+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.219809, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:32:02+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:32:40+0330] [Info] [death] Vexer died 255
+[2026-12-11T10:34:02+0330] [Info] [Nex-AC debug] AC veh health: 470.564239, veh health: 1000.000000, veh: 1, playerid: 0
+[2026-12-11T10:34:02+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 011
+[2026-12-11T10:34:52+0330] [Info] [Nex-AC debug] Hittype: 4, weaponid: 38, pZ: 13.546875, oZ: 14.262028, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:34:52+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:34:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.271713, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:34:53+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:34:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.271500, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:34:53+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:34:53+0330] [Info] [Nex-AC debug] Hittype: 4, weaponid: 38, pZ: 13.546875, oZ: 14.257820, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:34:53+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:34:53+0330] [Info] [Nex-AC debug] Hittype: 4, weaponid: 38, pZ: 13.546875, oZ: 14.254391, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:34:53+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:34:53+0330] [Info] [Nex-AC debug] Hittype: 4, weaponid: 38, pZ: 13.546875, oZ: 14.253573, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:34:53+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:34:53+0330] [Info] [Nex-AC debug] Hittype: 4, weaponid: 38, pZ: 13.546875, oZ: 14.253081, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:34:53+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:34:54+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.268535, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:34:54+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:34:55+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.259103, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:34:55+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:34:55+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.258064, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:34:55+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:35:36+0330] [Info] [death] Vexer died 255
+[2026-12-11T10:36:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.216667, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:36:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:36:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.213698, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:36:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:36:30+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.210852, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:36:30+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:36:30+0330] [Info] [death] Vexer died 255
+[2026-12-11T10:36:55+0330] [Info] [Nex-AC debug] AC veh health: 770.114562, veh health: 1000.000000, veh: 1, playerid: 0
+[2026-12-11T10:36:55+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 011
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209801, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209641, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209741, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209698, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209700, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209733, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209748, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209778, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209589, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209675, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209737, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209671, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:16+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:17+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.210219, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:17+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:17+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.210280, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:17+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:17+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.210352, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:17+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:17+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.210488, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:17+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:17+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209657, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:17+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:17+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209464, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:17+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:18+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209486, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:18+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:37:18+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209250, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:37:18+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:38:07+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209785, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:38:07+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:38:08+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 13.546875, oZ: 14.209806, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:38:08+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:38:20+0330] [Info] [Nex-AC debug] Speed: 269, old speed: 0, veh model: 520, veh: 1
+[2026-12-11T10:38:20+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 010 (5)
+[2026-12-11T10:38:20+0330] [Info] [Nex-AC debug] AC veh health: 208.017227, veh health: 1000.000000, veh: 1, playerid: 0
+[2026-12-11T10:38:20+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 011
+[2026-12-11T10:39:06+0330] [Info] [part] Persian has left the server (1:0)
+[2026-12-11T10:41:20+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T10:41:20+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T10:41:20+0330] [Info]  
+[2026-12-11T10:41:20+0330] [Info] --------------------------------------
+[2026-12-11T10:41:20+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T10:41:20+0330] [Info]  Detected and prevented:
+[2026-12-11T10:41:20+0330] [Info]   62 Talash Baraye  Cheat
+[2026-12-11T10:41:20+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T10:41:20+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T10:41:20+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T10:41:20+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T10:41:20+0330] [Info]  63 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T10:41:20+0330] [Info] --------------------------------------
+
+[2026-12-11T10:41:20+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T10:41:20+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T10:41:31+0330] [Info] 
+[2026-12-11T10:41:31+0330] [Info]  ===============================
+[2026-12-11T10:41:31+0330] [Info] 
+[2026-12-11T10:41:31+0330] [Info]      sscanf component loaded.   
+[2026-12-11T10:41:31+0330] [Info] 
+[2026-12-11T10:41:31+0330] [Info]          Version: 2.13.8
+[2026-12-11T10:41:31+0330] [Info] 
+[2026-12-11T10:41:31+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T10:41:31+0330] [Info] 
+[2026-12-11T10:41:31+0330] [Info]  ===============================
+[2026-12-11T10:41:31+0330] [Info] 
+[2026-12-11T10:41:31+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T10:41:31+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T10:41:31+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T10:41:31+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T10:41:31+0330] [Info] Loading plugin: mysql
+[2026-12-11T10:41:31+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T10:41:31+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T10:41:31+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T10:41:31+0330] [Info] Loading plugin: streamer
+[2026-12-11T10:41:32+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T10:41:32+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T10:41:32+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T10:41:32+0330] [Info]  Created by IS4
+[2026-12-11T10:41:32+0330] [Info]  
+[2026-12-11T10:41:32+0330] [Info] --------------------------------------
+[2026-12-11T10:41:32+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T10:41:32+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T10:41:32+0330] [Info]  Sazande: Nexius
+[2026-12-11T10:41:32+0330] [Info] --------------------------------------
+
+[2026-12-11T10:41:32+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T10:41:32+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T10:41:39+0330] [Info] [connection] incoming connection: 2.147.27.177:12674 id: 0
+[2026-12-11T10:41:39+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T10:41:40+0330] [Info] [connection] incoming connection: 2.147.33.58:9205 id: 1
+[2026-12-11T10:41:40+0330] [Info] [join] Persian has joined the server (1:2.147.33.58)
+[2026-12-11T10:42:31+0330] [Info] [death] Vexer died 255
+[2026-12-11T10:43:42+0330] [Info] [death] Vexer died 255
+[2026-12-11T10:44:50+0330] [Info] [death] Vexer died 255
+[2026-12-11T10:45:20+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T10:45:20+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T10:45:20+0330] [Info]  
+[2026-12-11T10:45:20+0330] [Info] --------------------------------------
+[2026-12-11T10:45:20+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T10:45:20+0330] [Info]  Detected and prevented:
+[2026-12-11T10:45:20+0330] [Info]   0 Talash Baraye  Cheat
+[2026-12-11T10:45:20+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T10:45:20+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T10:45:20+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T10:45:20+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T10:45:20+0330] [Info]  0 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T10:45:20+0330] [Info] --------------------------------------
+
+[2026-12-11T10:45:20+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T10:45:20+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T10:45:27+0330] [Info] 
+[2026-12-11T10:45:27+0330] [Info]  ===============================
+[2026-12-11T10:45:27+0330] [Info] 
+[2026-12-11T10:45:27+0330] [Info]      sscanf component loaded.   
+[2026-12-11T10:45:27+0330] [Info] 
+[2026-12-11T10:45:27+0330] [Info]          Version: 2.13.8
+[2026-12-11T10:45:27+0330] [Info] 
+[2026-12-11T10:45:27+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T10:45:27+0330] [Info] 
+[2026-12-11T10:45:27+0330] [Info]  ===============================
+[2026-12-11T10:45:27+0330] [Info] 
+[2026-12-11T10:45:27+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T10:45:27+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T10:45:27+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T10:45:27+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T10:45:27+0330] [Info] Loading plugin: mysql
+[2026-12-11T10:45:27+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T10:45:27+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T10:45:27+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T10:45:27+0330] [Info] Loading plugin: streamer
+[2026-12-11T10:45:27+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T10:45:27+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T10:45:27+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T10:45:27+0330] [Info]  Created by IS4
+[2026-12-11T10:45:27+0330] [Info]  
+[2026-12-11T10:45:27+0330] [Info] --------------------------------------
+[2026-12-11T10:45:27+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T10:45:27+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T10:45:27+0330] [Info]  Sazande: Nexius
+[2026-12-11T10:45:27+0330] [Info] --------------------------------------
+
+[2026-12-11T10:45:27+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T10:45:27+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T10:45:41+0330] [Info] [connection] incoming connection: 2.147.27.177:13399 id: 0
+[2026-12-11T10:45:41+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T10:46:28+0330] [Info] [connection] incoming connection: 2.147.33.58:9926 id: 1
+[2026-12-11T10:46:28+0330] [Info] [join] Persian has joined the server (1:2.147.33.58)
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 26.301046, oZ: 26.963611, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 26.301046, oZ: 26.963514, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 26.301046, oZ: 26.963409, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 26.301046, oZ: 26.963373, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 26.301046, oZ: 26.963327, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 26.301046, oZ: 26.963088, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 26.301046, oZ: 26.963157, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 26.301046, oZ: 26.963420, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 26.301046, oZ: 26.963680, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 26.301046, oZ: 26.963809, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 26.301046, oZ: 26.963874, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T10:47:34+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T10:48:00+0330] [Info] [death] Vexer died 255
+[2026-12-11T10:48:44+0330] [Info] [death] Persian died 255
+[2026-12-11T10:49:56+0330] [Info] [death] Vexer died 255
+[2026-12-11T10:50:08+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T10:50:08+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T10:50:08+0330] [Info]  
+[2026-12-11T10:50:08+0330] [Info] --------------------------------------
+[2026-12-11T10:50:08+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T10:50:08+0330] [Info]  Detected and prevented:
+[2026-12-11T10:50:08+0330] [Info]   11 Talash Baraye  Cheat
+[2026-12-11T10:50:08+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T10:50:08+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T10:50:08+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T10:50:08+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T10:50:08+0330] [Info]  11 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T10:50:08+0330] [Info] --------------------------------------
+
+[2026-12-11T10:50:08+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T10:50:08+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T10:51:53+0330] [Info] 
+[2026-12-11T10:51:53+0330] [Info]  ===============================
+[2026-12-11T10:51:53+0330] [Info] 
+[2026-12-11T10:51:53+0330] [Info]      sscanf component loaded.   
+[2026-12-11T10:51:53+0330] [Info] 
+[2026-12-11T10:51:53+0330] [Info]          Version: 2.13.8
+[2026-12-11T10:51:53+0330] [Info] 
+[2026-12-11T10:51:53+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T10:51:53+0330] [Info] 
+[2026-12-11T10:51:53+0330] [Info]  ===============================
+[2026-12-11T10:51:53+0330] [Info] 
+[2026-12-11T10:51:53+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T10:51:53+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T10:51:53+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T10:51:53+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T10:51:53+0330] [Info] Loading plugin: mysql
+[2026-12-11T10:51:53+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T10:51:53+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T10:51:53+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T10:51:53+0330] [Info] Loading plugin: streamer
+[2026-12-11T10:51:53+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T10:51:53+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T10:51:53+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T10:51:53+0330] [Info]  Created by IS4
+[2026-12-11T10:51:53+0330] [Info]  
+[2026-12-11T10:51:53+0330] [Info] --------------------------------------
+[2026-12-11T10:51:53+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T10:51:53+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T10:51:53+0330] [Info]  Sazande: Nexius
+[2026-12-11T10:51:53+0330] [Info] --------------------------------------
+
+[2026-12-11T10:51:53+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T10:51:53+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T10:52:31+0330] [Info] [connection] incoming connection: 2.147.33.58:9935 id: 0
+[2026-12-11T10:52:31+0330] [Info] [join] Persian has joined the server (0:2.147.33.58)
+[2026-12-11T10:55:36+0330] [Info] [Nex-AC debug] Speed: 302, old speed: 0, veh model: 521, veh: 1
+[2026-12-11T10:55:36+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 010 (5)
+[2026-12-11T10:57:15+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T10:57:15+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T10:57:15+0330] [Info]  
+[2026-12-11T10:57:15+0330] [Info] --------------------------------------
+[2026-12-11T10:57:15+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T10:57:15+0330] [Info]  Detected and prevented:
+[2026-12-11T10:57:15+0330] [Info]   1 Talash Baraye  Cheat
+[2026-12-11T10:57:15+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T10:57:15+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T10:57:15+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T10:57:15+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T10:57:15+0330] [Info]  1 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T10:57:15+0330] [Info] --------------------------------------
+
+[2026-12-11T10:57:15+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T10:57:15+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T10:57:22+0330] [Info] 
+[2026-12-11T10:57:22+0330] [Info]  ===============================
+[2026-12-11T10:57:22+0330] [Info] 
+[2026-12-11T10:57:22+0330] [Info]      sscanf component loaded.   
+[2026-12-11T10:57:22+0330] [Info] 
+[2026-12-11T10:57:22+0330] [Info]          Version: 2.13.8
+[2026-12-11T10:57:22+0330] [Info] 
+[2026-12-11T10:57:22+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T10:57:22+0330] [Info] 
+[2026-12-11T10:57:22+0330] [Info]  ===============================
+[2026-12-11T10:57:22+0330] [Info] 
+[2026-12-11T10:57:22+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T10:57:22+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T10:57:22+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T10:57:22+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T10:57:22+0330] [Info] Loading plugin: mysql
+[2026-12-11T10:57:22+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T10:57:22+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T10:57:22+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T10:57:22+0330] [Info] Loading plugin: streamer
+[2026-12-11T10:57:22+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T10:57:22+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T10:57:22+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T10:57:22+0330] [Info]  Created by IS4
+[2026-12-11T10:57:22+0330] [Info]  
+[2026-12-11T10:57:22+0330] [Info] --------------------------------------
+[2026-12-11T10:57:22+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T10:57:22+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T10:57:22+0330] [Info]  Sazande: Nexius
+[2026-12-11T10:57:22+0330] [Info] --------------------------------------
+
+[2026-12-11T10:57:22+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T10:57:22+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T10:57:25+0330] [Info] [connection] incoming connection: 2.147.27.177:14151 id: 0
+[2026-12-11T10:57:25+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T10:57:37+0330] [Info] [connection] incoming connection: 2.147.33.58:9942 id: 1
+[2026-12-11T10:57:37+0330] [Info] [join] Persian has joined the server (1:2.147.33.58)
+[2026-12-11T10:57:45+0330] [Info] [part] Vexer has left the server (0:0)
+[2026-12-11T10:57:54+0330] [Info] [connection] incoming connection: 2.147.27.177:14159 id: 0
+[2026-12-11T10:57:54+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T11:05:37+0330] [Info] [part] Persian has left the server (1:0)
+[2026-12-11T11:05:39+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T11:05:39+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T11:05:39+0330] [Info]  
+[2026-12-11T11:05:39+0330] [Info] --------------------------------------
+[2026-12-11T11:05:39+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T11:05:39+0330] [Info]  Detected and prevented:
+[2026-12-11T11:05:39+0330] [Info]   0 Talash Baraye  Cheat
+[2026-12-11T11:05:39+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T11:05:39+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T11:05:39+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T11:05:39+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T11:05:39+0330] [Info]  0 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T11:05:39+0330] [Info] --------------------------------------
+
+[2026-12-11T11:05:39+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T11:05:39+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T11:05:51+0330] [Info] 
+[2026-12-11T11:05:51+0330] [Info]  ===============================
+[2026-12-11T11:05:51+0330] [Info] 
+[2026-12-11T11:05:51+0330] [Info]      sscanf component loaded.   
+[2026-12-11T11:05:51+0330] [Info] 
+[2026-12-11T11:05:51+0330] [Info]          Version: 2.13.8
+[2026-12-11T11:05:51+0330] [Info] 
+[2026-12-11T11:05:51+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T11:05:51+0330] [Info] 
+[2026-12-11T11:05:51+0330] [Info]  ===============================
+[2026-12-11T11:05:51+0330] [Info] 
+[2026-12-11T11:05:51+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T11:05:51+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T11:05:51+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T11:05:51+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T11:05:51+0330] [Info] Loading plugin: mysql
+[2026-12-11T11:05:51+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T11:05:51+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T11:05:51+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T11:05:51+0330] [Info] Loading plugin: streamer
+[2026-12-11T11:05:51+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T11:05:51+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T11:05:52+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T11:05:52+0330] [Info]  Created by IS4
+[2026-12-11T11:05:52+0330] [Info]  
+[2026-12-11T11:05:52+0330] [Info] --------------------------------------
+[2026-12-11T11:05:52+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T11:05:52+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T11:05:52+0330] [Info]  Sazande: Nexius
+[2026-12-11T11:05:52+0330] [Info] --------------------------------------
+
+[2026-12-11T11:05:52+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T11:05:52+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T11:06:03+0330] [Info] [connection] incoming connection: 2.147.27.177:14908 id: 0
+[2026-12-11T11:06:03+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T11:06:41+0330] [Info] [death] Vexer died 255
+[2026-12-11T11:08:29+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T11:08:29+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T11:08:29+0330] [Info]  
+[2026-12-11T11:08:29+0330] [Info] --------------------------------------
+[2026-12-11T11:08:29+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T11:08:29+0330] [Info]  Detected and prevented:
+[2026-12-11T11:08:29+0330] [Info]   0 Talash Baraye  Cheat
+[2026-12-11T11:08:29+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T11:08:29+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T11:08:29+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T11:08:29+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T11:08:29+0330] [Info]  0 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T11:08:29+0330] [Info] --------------------------------------
+
+[2026-12-11T11:08:29+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T11:08:29+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T11:09:07+0330] [Info] 
+[2026-12-11T11:09:07+0330] [Info]  ===============================
+[2026-12-11T11:09:07+0330] [Info] 
+[2026-12-11T11:09:07+0330] [Info]      sscanf component loaded.   
+[2026-12-11T11:09:07+0330] [Info] 
+[2026-12-11T11:09:07+0330] [Info]          Version: 2.13.8
+[2026-12-11T11:09:07+0330] [Info] 
+[2026-12-11T11:09:07+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T11:09:07+0330] [Info] 
+[2026-12-11T11:09:07+0330] [Info]  ===============================
+[2026-12-11T11:09:07+0330] [Info] 
+[2026-12-11T11:09:07+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T11:09:07+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T11:09:07+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T11:09:07+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T11:09:07+0330] [Info] Loading plugin: mysql
+[2026-12-11T11:09:07+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T11:09:07+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T11:09:07+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T11:09:07+0330] [Info] Loading plugin: streamer
+[2026-12-11T11:09:07+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T11:09:07+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T11:09:07+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T11:09:07+0330] [Info]  Created by IS4
+[2026-12-11T11:09:07+0330] [Info]  
+[2026-12-11T11:09:07+0330] [Info] --------------------------------------
+[2026-12-11T11:09:07+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T11:09:07+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T11:09:07+0330] [Info]  Sazande: Nexius
+[2026-12-11T11:09:07+0330] [Info] --------------------------------------
+
+[2026-12-11T11:09:07+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T11:09:07+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T11:09:10+0330] [Info] [connection] incoming connection: 2.147.27.177:15646 id: 0
+[2026-12-11T11:09:10+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T11:13:51+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T11:13:51+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T11:13:51+0330] [Info]  
+[2026-12-11T11:13:51+0330] [Info] --------------------------------------
+[2026-12-11T11:13:51+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T11:13:51+0330] [Info]  Detected and prevented:
+[2026-12-11T11:13:51+0330] [Info]   0 Talash Baraye  Cheat
+[2026-12-11T11:13:51+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T11:13:51+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T11:13:51+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T11:13:51+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T11:13:51+0330] [Info]  0 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T11:13:51+0330] [Info] --------------------------------------
+
+[2026-12-11T11:13:51+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T11:13:51+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T11:13:58+0330] [Info] 
+[2026-12-11T11:13:58+0330] [Info]  ===============================
+[2026-12-11T11:13:58+0330] [Info] 
+[2026-12-11T11:13:58+0330] [Info]      sscanf component loaded.   
+[2026-12-11T11:13:58+0330] [Info] 
+[2026-12-11T11:13:58+0330] [Info]          Version: 2.13.8
+[2026-12-11T11:13:58+0330] [Info] 
+[2026-12-11T11:13:58+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T11:13:58+0330] [Info] 
+[2026-12-11T11:13:58+0330] [Info]  ===============================
+[2026-12-11T11:13:58+0330] [Info] 
+[2026-12-11T11:13:58+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T11:13:58+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T11:13:58+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T11:13:58+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T11:13:58+0330] [Info] Loading plugin: mysql
+[2026-12-11T11:13:58+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T11:13:58+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T11:13:58+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T11:13:58+0330] [Info] Loading plugin: streamer
+[2026-12-11T11:13:58+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T11:13:58+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T11:13:58+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T11:13:58+0330] [Info]  Created by IS4
+[2026-12-11T11:13:58+0330] [Info]  
+[2026-12-11T11:13:58+0330] [Info] --------------------------------------
+[2026-12-11T11:13:58+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T11:13:58+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T11:13:58+0330] [Info]  Sazande: Nexius
+[2026-12-11T11:13:58+0330] [Info] --------------------------------------
+
+[2026-12-11T11:13:58+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T11:13:58+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T11:14:08+0330] [Info] [connection] incoming connection: 2.147.27.177:16370 id: 0
+[2026-12-11T11:14:08+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T11:14:20+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T11:14:20+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T11:14:20+0330] [Info]  
+[2026-12-11T11:14:20+0330] [Info] --------------------------------------
+[2026-12-11T11:14:20+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T11:14:20+0330] [Info]  Detected and prevented:
+[2026-12-11T11:14:20+0330] [Info]   0 Talash Baraye  Cheat
+[2026-12-11T11:14:20+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T11:14:20+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T11:14:20+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T11:14:20+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T11:14:20+0330] [Info]  0 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T11:14:20+0330] [Info] --------------------------------------
+
+[2026-12-11T11:14:20+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T11:14:20+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T11:15:17+0330] [Info] 
+[2026-12-11T11:15:17+0330] [Info]  ===============================
+[2026-12-11T11:15:17+0330] [Info] 
+[2026-12-11T11:15:17+0330] [Info]      sscanf component loaded.   
+[2026-12-11T11:15:17+0330] [Info] 
+[2026-12-11T11:15:17+0330] [Info]          Version: 2.13.8
+[2026-12-11T11:15:17+0330] [Info] 
+[2026-12-11T11:15:17+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T11:15:17+0330] [Info] 
+[2026-12-11T11:15:17+0330] [Info]  ===============================
+[2026-12-11T11:15:17+0330] [Info] 
+[2026-12-11T11:15:17+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T11:15:17+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T11:15:17+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T11:15:17+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T11:15:17+0330] [Info] Loading plugin: mysql
+[2026-12-11T11:15:17+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T11:15:17+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T11:15:17+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T11:15:17+0330] [Info] Loading plugin: streamer
+[2026-12-11T11:15:17+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T11:15:17+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T11:15:17+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T11:15:17+0330] [Info]  Created by IS4
+[2026-12-11T11:15:17+0330] [Info]  
+[2026-12-11T11:15:17+0330] [Info] --------------------------------------
+[2026-12-11T11:15:17+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T11:15:17+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T11:15:17+0330] [Info]  Sazande: Nexius
+[2026-12-11T11:15:17+0330] [Info] --------------------------------------
+
+[2026-12-11T11:15:17+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T11:15:17+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T11:15:21+0330] [Info] [connection] incoming connection: 2.147.27.177:16372 id: 0
+[2026-12-11T11:15:21+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T11:22:55+0330] [Info] [part] Vexer has left the server (0:0)
+[2026-12-11T11:23:58+0330] [Info] [connection] incoming connection: 2.147.27.177:16392 id: 0
+[2026-12-11T11:23:58+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T11:27:41+0330] [Info] [connection] incoming connection: 2.147.33.58:10682 id: 1
+[2026-12-11T11:27:41+0330] [Info] [join] Persian has joined the server (1:2.147.33.58)
+[2026-12-11T11:28:47+0330] [Info] [kill] Vexer killed Persian Shotgun
+[2026-12-11T11:29:08+0330] [Info] [Nex-AC debug] Dist: 256.725830, dist set: 25000.000000, speed: 1, pos x, y, z: 1343.375000, -1503.750000, 14.494372, old pos x, y, z: 1368.023803, -1276.722167, -102.804214
+[2026-12-11T11:29:08+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 002 (2)
+[2026-12-11T11:30:45+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 30, pZ: 1004.062500, oZ: 1004.731689, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T11:30:45+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T11:30:46+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 30, pZ: 1004.062500, oZ: 1004.746093, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T11:30:46+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T11:30:47+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 30, pZ: 1004.062500, oZ: 1004.746276, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T11:30:47+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T11:30:47+0330] [Info] [kill] Persian killed Vexer AK47
+[2026-12-11T11:31:02+0330] [Info] [Nex-AC debug] Dist: 1463.093261, dist set: 1514.913330, speed: 0, pos x, y, z: 779.500000, -1505.625000, 14.500000, old pos x, y, z: 702.724609, -49.277587, -102.971679
+[2026-12-11T11:31:02+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 002 (2)
+[2026-12-11T11:31:24+0330] [Info] [part] Persian has left the server (1:0)
+[2026-12-11T11:31:31+0330] [Info] [death] Vexer died 255
+[2026-12-11T11:31:34+0330] [Info] [connection] incoming connection: 2.147.33.58:10688 id: 1
+[2026-12-11T11:31:34+0330] [Info] [join] Persian has joined the server (1:2.147.33.58)
+[2026-12-11T11:32:48+0330] [Info] [death] Vexer died 255
+[2026-12-11T11:32:48+0330] [Info] [kill] Vexer killed Persian Explosion
+[2026-12-11T11:34:30+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 31, pZ: 1004.062500, oZ: 1004.651306, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T11:34:30+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T11:34:32+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 31, pZ: 1004.062500, oZ: 1004.728027, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T11:34:32+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T11:34:32+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 31, pZ: 1004.062500, oZ: 1004.726623, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T11:34:32+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T11:34:32+0330] [Info] [kill] Persian killed Vexer M4
+[2026-12-11T11:34:32+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 31, pZ: 1004.062500, oZ: 1004.671325, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T11:34:32+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T11:34:34+0330] [Info] [kill] Vexer killed Persian Explosion
+[2026-12-11T11:34:39+0330] [Info] [Nex-AC debug] AC weaponid: 0, AC ammo: 0, weaponid: 24, ammo: 1000
+[2026-12-11T11:34:39+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 015 (2)
+[2026-12-11T11:34:39+0330] [Info] [Nex-AC debug] AC weaponid: 0, AC ammo: 0, weaponid: 31, ammo: 970
+[2026-12-11T11:34:39+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 015 (2)
+[2026-12-11T11:34:39+0330] [Info] [Nex-AC debug] AC weaponid: 0, AC ammo: 0, weaponid: 33, ammo: 1000
+[2026-12-11T11:34:39+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 015 (2)
+[2026-12-11T11:34:54+0330] [Info] [part] Persian has left the server (1:0)
+[2026-12-11T11:36:16+0330] [Info] [part] Vexer has left the server (0:0)
+[2026-12-11T11:36:20+0330] [Info] [connection] incoming connection: 2.147.27.177:17118 id: 0
+[2026-12-11T11:36:20+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T11:37:49+0330] [Info] [death] Vexer died 54
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T11:48:51+0330] [Info] 
+[2026-12-11T11:48:51+0330] [Info]  ===============================
+[2026-12-11T11:48:51+0330] [Info] 
+[2026-12-11T11:48:51+0330] [Info]      sscanf component loaded.   
+[2026-12-11T11:48:51+0330] [Info] 
+[2026-12-11T11:48:51+0330] [Info]          Version: 2.13.8
+[2026-12-11T11:48:51+0330] [Info] 
+[2026-12-11T11:48:51+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T11:48:51+0330] [Info] 
+[2026-12-11T11:48:51+0330] [Info]  ===============================
+[2026-12-11T11:48:51+0330] [Info] 
+[2026-12-11T11:48:51+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T11:48:51+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T11:48:51+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T11:48:51+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T11:48:51+0330] [Info] Loading plugin: mysql
+[2026-12-11T11:48:51+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T11:48:51+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T11:48:51+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T11:48:51+0330] [Info] Loading plugin: streamer
+[2026-12-11T11:48:51+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T11:48:51+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T11:48:51+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T11:48:51+0330] [Info]  Created by IS4
+[2026-12-11T11:48:51+0330] [Info]  
+[2026-12-11T11:48:51+0330] [Info] --------------------------------------
+[2026-12-11T11:48:51+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T11:48:51+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T11:48:51+0330] [Info]  Sazande: Nexius
+[2026-12-11T11:48:51+0330] [Info] --------------------------------------
+
+[2026-12-11T11:48:51+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T11:48:51+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T11:48:54+0330] [Info] [connection] incoming connection: 2.147.27.177:17142 id: 0
+[2026-12-11T11:48:54+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T11:49:08+0330] [Info] [connection] incoming connection: 2.147.151.56:24656 id: 1
+[2026-12-11T11:49:08+0330] [Info] [join] Persian has joined the server (1:2.147.151.56)
+[2026-12-11T11:51:20+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 29, pZ: 1002.420043, oZ: 1003.109436, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T11:51:20+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T11:51:20+0330] [Info] [kill] Vexer killed Persian MP5
+[2026-12-11T11:51:47+0330] [Info] [Nex-AC debug] Dist: 252.895294, dist set: 25000.000000, speed: 0, pos x, y, z: 1343.375000, -1503.750000, 14.500000, old pos x, y, z: 1369.245239, -1281.797973, -103.923217
+[2026-12-11T11:51:47+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 002 (2)
+[2026-12-11T11:53:07+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 29, pZ: 999.601562, oZ: 1000.240539, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T11:53:07+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T11:53:23+0330] [Info] [kill] Vexer killed Persian MP5
+[2026-12-11T11:55:02+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 30, pZ: 1004.062500, oZ: 1004.730773, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T11:55:02+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T11:55:02+0330] [Info] [kill] Persian killed Vexer AK47
+[2026-12-11T11:55:36+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 30, pZ: 1004.062500, oZ: 1004.644287, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T11:55:36+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T11:55:37+0330] [Info] [kill] Vexer killed Persian Desert Eagle
+[2026-12-11T11:56:46+0330] [Info] [kill] Vexer killed Persian Fist
+[2026-12-11T11:56:50+0330] [Info] [Nex-AC debug] AC weaponid: 0, AC ammo: 0, weaponid: 33, ammo: 995
+[2026-12-11T11:56:50+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 015 (2)
+[2026-12-11T11:57:41+0330] [Info] [death] Vexer died 255
+[2026-12-11T11:58:48+0330] [Info] [kill] Vexer killed Persian Desert Eagle
+[2026-12-11T11:58:52+0330] [Info] [Nex-AC debug] AC weaponid: 0, AC ammo: 0, weaponid: 23, ammo: 996
+[2026-12-11T11:58:52+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 015 (2)
+[2026-12-11T12:00:12+0330] [Info] [kill] Vexer killed Persian Desert Eagle
+[2026-12-11T12:00:29+0330] [Info] [death] Vexer died 255
+[2026-12-11T12:02:04+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 25, pZ: 999.601562, oZ: 999.775207, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:02:04+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:02:06+0330] [Info] [Nex-AC debug] AC health: 29, health: 29, AC armour: 0, armour: 0
+[2026-12-11T12:02:06+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 019
+[2026-12-11T12:02:07+0330] [Info] [kill] Vexer killed Persian Shotgun
+[2026-12-11T12:03:28+0330] [Info] [kill] Persian killed Vexer Shotgun
+[2026-12-11T12:03:57+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 25, pZ: 999.601562, oZ: 1000.209411, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:03:57+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:03:58+0330] [Info] [kill] Persian killed Vexer Shotgun
+[2026-12-11T12:03:58+0330] [Info] [kill] Vexer killed Persian Explosion
+[2026-12-11T12:04:02+0330] [Info] [Nex-AC debug] AC weaponid: 0, AC ammo: 0, weaponid: 25, ammo: 82
+[2026-12-11T12:04:02+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 015 (2)
+[2026-12-11T12:04:55+0330] [Info] [kill] Vexer killed Persian Silenced Pistol
+[2026-12-11T12:05:58+0330] [Info] [kill] Persian killed Vexer Shotgun
+[2026-12-11T12:06:33+0330] [Info] [kill] Vexer killed Persian Minigun
+[2026-12-11T12:07:04+0330] [Info] [Nex-AC debug] Dist: 332.724731, dist set: 25000.000000, speed: 0, pos x, y, z: 1708.125000, -1502.875000, 14.500000, old pos x, y, z: 1721.610839, -1193.798339, -107.956092
+[2026-12-11T12:07:04+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 002 (2)
+[2026-12-11T12:07:55+0330] [Info] [kill] Vexer killed Persian Minigun
+[2026-12-11T12:08:24+0330] [Info] [kill] Vexer killed Persian Minigun
+[2026-12-11T12:09:23+0330] [Info] [part] Persian has left the server (1:0)
+[2026-12-11T12:11:05+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T12:11:05+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T12:11:05+0330] [Info]  
+[2026-12-11T12:11:05+0330] [Info] --------------------------------------
+[2026-12-11T12:11:05+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T12:11:05+0330] [Info]  Detected and prevented:
+[2026-12-11T12:11:05+0330] [Info]   12 Talash Baraye  Cheat
+[2026-12-11T12:11:05+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T12:11:05+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T12:11:05+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T12:11:05+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T12:11:05+0330] [Info]  12 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T12:11:05+0330] [Info] --------------------------------------
+
+[2026-12-11T12:11:05+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T12:11:05+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T12:11:12+0330] [Info] 
+[2026-12-11T12:11:12+0330] [Info]  ===============================
+[2026-12-11T12:11:12+0330] [Info] 
+[2026-12-11T12:11:12+0330] [Info]      sscanf component loaded.   
+[2026-12-11T12:11:12+0330] [Info] 
+[2026-12-11T12:11:12+0330] [Info]          Version: 2.13.8
+[2026-12-11T12:11:12+0330] [Info] 
+[2026-12-11T12:11:12+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T12:11:12+0330] [Info] 
+[2026-12-11T12:11:12+0330] [Info]  ===============================
+[2026-12-11T12:11:12+0330] [Info] 
+[2026-12-11T12:11:12+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T12:11:12+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T12:11:12+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T12:11:12+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T12:11:12+0330] [Info] Loading plugin: mysql
+[2026-12-11T12:11:12+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T12:11:12+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T12:11:12+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T12:11:12+0330] [Info] Loading plugin: streamer
+[2026-12-11T12:11:12+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T12:11:12+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T12:11:12+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T12:11:12+0330] [Info]  Created by IS4
+[2026-12-11T12:11:12+0330] [Info]  
+[2026-12-11T12:11:12+0330] [Info] --------------------------------------
+[2026-12-11T12:11:12+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T12:11:12+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T12:11:12+0330] [Info]  Sazande: Nexius
+[2026-12-11T12:11:12+0330] [Info] --------------------------------------
+
+[2026-12-11T12:11:12+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T12:11:12+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T12:11:27+0330] [Info] [connection] incoming connection: 2.147.27.177:18606 id: 0
+[2026-12-11T12:11:27+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T12:19:13+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T12:19:13+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T12:19:13+0330] [Info]  
+[2026-12-11T12:19:13+0330] [Info] --------------------------------------
+[2026-12-11T12:19:13+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T12:19:13+0330] [Info]  Detected and prevented:
+[2026-12-11T12:19:13+0330] [Info]   0 Talash Baraye  Cheat
+[2026-12-11T12:19:13+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T12:19:13+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T12:19:13+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T12:19:13+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T12:19:13+0330] [Info]  0 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T12:19:13+0330] [Info] --------------------------------------
+
+[2026-12-11T12:19:13+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T12:19:13+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T12:19:20+0330] [Info] 
+[2026-12-11T12:19:20+0330] [Info]  ===============================
+[2026-12-11T12:19:20+0330] [Info] 
+[2026-12-11T12:19:20+0330] [Info]      sscanf component loaded.   
+[2026-12-11T12:19:20+0330] [Info] 
+[2026-12-11T12:19:20+0330] [Info]          Version: 2.13.8
+[2026-12-11T12:19:20+0330] [Info] 
+[2026-12-11T12:19:20+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T12:19:20+0330] [Info] 
+[2026-12-11T12:19:20+0330] [Info]  ===============================
+[2026-12-11T12:19:20+0330] [Info] 
+[2026-12-11T12:19:20+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T12:19:20+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T12:19:20+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T12:19:20+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T12:19:20+0330] [Info] Loading plugin: mysql
+[2026-12-11T12:19:20+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T12:19:20+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T12:19:20+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T12:19:20+0330] [Info] Loading plugin: streamer
+[2026-12-11T12:19:20+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T12:19:20+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T12:19:20+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T12:19:20+0330] [Info]  Created by IS4
+[2026-12-11T12:19:20+0330] [Info]  
+[2026-12-11T12:19:20+0330] [Info] --------------------------------------
+[2026-12-11T12:19:20+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T12:19:20+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T12:19:20+0330] [Info]  Sazande: Nexius
+[2026-12-11T12:19:20+0330] [Info] --------------------------------------
+
+[2026-12-11T12:19:20+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T12:19:20+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T12:19:38+0330] [Info] [connection] incoming connection: 2.147.27.177:18612 id: 0
+[2026-12-11T12:19:38+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T12:21:09+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T12:21:09+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T12:21:09+0330] [Info]  
+[2026-12-11T12:21:09+0330] [Info] --------------------------------------
+[2026-12-11T12:21:09+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T12:21:09+0330] [Info]  Detected and prevented:
+[2026-12-11T12:21:09+0330] [Info]   0 Talash Baraye  Cheat
+[2026-12-11T12:21:09+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T12:21:09+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T12:21:09+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T12:21:09+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T12:21:09+0330] [Info]  0 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T12:21:09+0330] [Info] --------------------------------------
+
+[2026-12-11T12:21:09+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T12:21:09+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T12:24:47+0330] [Info] 
+[2026-12-11T12:24:47+0330] [Info]  ===============================
+[2026-12-11T12:24:47+0330] [Info] 
+[2026-12-11T12:24:47+0330] [Info]      sscanf component loaded.   
+[2026-12-11T12:24:47+0330] [Info] 
+[2026-12-11T12:24:47+0330] [Info]          Version: 2.13.8
+[2026-12-11T12:24:47+0330] [Info] 
+[2026-12-11T12:24:47+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T12:24:47+0330] [Info] 
+[2026-12-11T12:24:47+0330] [Info]  ===============================
+[2026-12-11T12:24:47+0330] [Info] 
+[2026-12-11T12:24:47+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T12:24:47+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T12:24:47+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T12:24:47+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T12:24:47+0330] [Info] Loading plugin: mysql
+[2026-12-11T12:24:47+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T12:24:47+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T12:24:47+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T12:24:47+0330] [Info] Loading plugin: streamer
+[2026-12-11T12:24:47+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T12:24:47+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T12:24:47+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T12:24:47+0330] [Info]  Created by IS4
+[2026-12-11T12:24:47+0330] [Info]  
+[2026-12-11T12:24:47+0330] [Info] --------------------------------------
+[2026-12-11T12:24:47+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T12:24:47+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T12:24:47+0330] [Info]  Sazande: Nexius
+[2026-12-11T12:24:47+0330] [Info] --------------------------------------
+
+[2026-12-11T12:24:48+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T12:24:48+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T12:25:22+0330] [Info] [connection] incoming connection: 2.147.27.177:18619 id: 0
+[2026-12-11T12:25:22+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T12:27:24+0330] [Info] [connection] incoming connection: 2.147.151.56:25418 id: 1
+[2026-12-11T12:27:24+0330] [Info] [join] Persian has joined the server (1:2.147.151.56)
+[2026-12-11T12:29:48+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T12:29:48+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T12:29:48+0330] [Info]  
+[2026-12-11T12:29:48+0330] [Info] --------------------------------------
+[2026-12-11T12:29:48+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T12:29:48+0330] [Info]  Detected and prevented:
+[2026-12-11T12:29:48+0330] [Info]   0 Talash Baraye  Cheat
+[2026-12-11T12:29:48+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T12:29:48+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T12:29:48+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T12:29:48+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T12:29:48+0330] [Info]  0 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T12:29:48+0330] [Info] --------------------------------------
+
+[2026-12-11T12:29:48+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T12:29:48+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T12:29:54+0330] [Info] 
+[2026-12-11T12:29:54+0330] [Info]  ===============================
+[2026-12-11T12:29:54+0330] [Info] 
+[2026-12-11T12:29:54+0330] [Info]      sscanf component loaded.   
+[2026-12-11T12:29:54+0330] [Info] 
+[2026-12-11T12:29:54+0330] [Info]          Version: 2.13.8
+[2026-12-11T12:29:54+0330] [Info] 
+[2026-12-11T12:29:54+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T12:29:54+0330] [Info] 
+[2026-12-11T12:29:54+0330] [Info]  ===============================
+[2026-12-11T12:29:54+0330] [Info] 
+[2026-12-11T12:29:54+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T12:29:54+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T12:29:54+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T12:29:54+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T12:29:54+0330] [Info] Loading plugin: mysql
+[2026-12-11T12:29:54+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T12:29:54+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T12:29:54+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T12:29:55+0330] [Info] Loading plugin: streamer
+[2026-12-11T12:29:55+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T12:29:55+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T12:29:55+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T12:29:55+0330] [Info]  Created by IS4
+[2026-12-11T12:29:55+0330] [Info]  
+[2026-12-11T12:29:55+0330] [Info] --------------------------------------
+[2026-12-11T12:29:55+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T12:29:55+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T12:29:55+0330] [Info]  Sazande: Nexius
+[2026-12-11T12:29:55+0330] [Info] --------------------------------------
+
+[2026-12-11T12:29:55+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T12:29:55+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T12:30:08+0330] [Info] [connection] incoming connection: 2.147.151.56:25420 id: 0
+[2026-12-11T12:30:08+0330] [Info] [join] Persian has joined the server (0:2.147.151.56)
+[2026-12-11T12:30:18+0330] [Info] [connection] incoming connection: 2.147.27.177:18627 id: 1
+[2026-12-11T12:30:18+0330] [Info] [join] Vexer has joined the server (1:2.147.27.177)
+[2026-12-11T12:30:43+0330] [Info] [Nex-AC debug] AC driver: 1, driver: 0, veh: 1
+[2026-12-11T12:30:43+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 032 (2)
+[2026-12-11T12:30:51+0330] [Info] [Nex-AC debug] AC driver: 0, driver: 1, veh: 1
+[2026-12-11T12:30:51+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 032 (2)
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T12:35:29+0330] [Info] 
+[2026-12-11T12:35:29+0330] [Info]  ===============================
+[2026-12-11T12:35:29+0330] [Info] 
+[2026-12-11T12:35:29+0330] [Info]      sscanf component loaded.   
+[2026-12-11T12:35:29+0330] [Info] 
+[2026-12-11T12:35:29+0330] [Info]          Version: 2.13.8
+[2026-12-11T12:35:29+0330] [Info] 
+[2026-12-11T12:35:29+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T12:35:29+0330] [Info] 
+[2026-12-11T12:35:29+0330] [Info]  ===============================
+[2026-12-11T12:35:29+0330] [Info] 
+[2026-12-11T12:35:29+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T12:35:29+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T12:35:29+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T12:35:29+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T12:35:29+0330] [Info] Loading plugin: mysql
+[2026-12-11T12:35:29+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T12:35:29+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T12:35:29+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T12:35:29+0330] [Info] Loading plugin: streamer
+[2026-12-11T12:35:29+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T12:35:29+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T12:35:29+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T12:35:29+0330] [Info]  Created by IS4
+[2026-12-11T12:35:29+0330] [Info]  
+[2026-12-11T12:35:29+0330] [Info] --------------------------------------
+[2026-12-11T12:35:29+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T12:35:29+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T12:35:29+0330] [Info]  Sazande: Nexius
+[2026-12-11T12:35:29+0330] [Info] --------------------------------------
+
+[2026-12-11T12:35:29+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T12:35:30+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T12:35:34+0330] [Info] [connection] incoming connection: 2.147.27.177:19351 id: 0
+[2026-12-11T12:35:34+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T12:35:59+0330] [Info] [connection] incoming connection: 2.147.151.56:26141 id: 1
+[2026-12-11T12:35:59+0330] [Info] [join] Persian has joined the server (1:2.147.151.56)
+[2026-12-11T12:39:12+0330] [Info] [death] Persian died 255
+[2026-12-11T12:39:32+0330] [Info] [part] Persian has left the server (1:0)
+[2026-12-11T12:41:23+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T12:41:23+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T12:41:23+0330] [Info]  
+[2026-12-11T12:41:23+0330] [Info] --------------------------------------
+[2026-12-11T12:41:23+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T12:41:23+0330] [Info]  Detected and prevented:
+[2026-12-11T12:41:23+0330] [Info]   0 Talash Baraye  Cheat
+[2026-12-11T12:41:23+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T12:41:23+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T12:41:23+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T12:41:23+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T12:41:23+0330] [Info]  0 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T12:41:23+0330] [Info] --------------------------------------
+
+[2026-12-11T12:41:23+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T12:41:23+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T12:41:33+0330] [Info] 
+[2026-12-11T12:41:33+0330] [Info]  ===============================
+[2026-12-11T12:41:33+0330] [Info] 
+[2026-12-11T12:41:33+0330] [Info]      sscanf component loaded.   
+[2026-12-11T12:41:33+0330] [Info] 
+[2026-12-11T12:41:33+0330] [Info]          Version: 2.13.8
+[2026-12-11T12:41:33+0330] [Info] 
+[2026-12-11T12:41:33+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T12:41:33+0330] [Info] 
+[2026-12-11T12:41:33+0330] [Info]  ===============================
+[2026-12-11T12:41:33+0330] [Info] 
+[2026-12-11T12:41:33+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T12:41:33+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T12:41:33+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T12:41:33+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T12:41:34+0330] [Info] Loading plugin: mysql
+[2026-12-11T12:41:34+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T12:41:34+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T12:41:34+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T12:41:34+0330] [Info] Loading plugin: streamer
+[2026-12-11T12:41:34+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T12:41:34+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T12:41:34+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T12:41:34+0330] [Info]  Created by IS4
+[2026-12-11T12:41:34+0330] [Info]  
+[2026-12-11T12:41:34+0330] [Info] --------------------------------------
+[2026-12-11T12:41:34+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T12:41:34+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T12:41:34+0330] [Info]  Sazande: Nexius
+[2026-12-11T12:41:34+0330] [Info] --------------------------------------
+
+[2026-12-11T12:41:34+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T12:41:34+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T12:41:39+0330] [Info] [connection] incoming connection: 2.147.27.177:19359 id: 0
+[2026-12-11T12:41:39+0330] [Info] [join] Vexer has joined the server (0:2.147.27.177)
+[2026-12-11T12:42:13+0330] [Info] [connection] incoming connection: 2.147.151.56:26159 id: 1
+[2026-12-11T12:42:13+0330] [Info] [join] Persian has joined the server (1:2.147.151.56)
+[2026-12-11T12:43:02+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.267395, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:02+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:02+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.267395, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:02+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:02+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.267395, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:02+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:02+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.267395, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:02+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.267395, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:03+0330] [Info] [kill] Persian killed Vexer Minigun
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.267395, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.267395, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.267395, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.267395, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.267395, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.267395, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:03+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.329467, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.328857, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.328796, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.328796, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.328491, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.328613, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.328430, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.328247, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.328186, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.328186, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC debug] Hittype: 1, weaponid: 38, pZ: 999.601562, oZ: 1000.328247, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-11T12:43:05+0330] [Info] [Nex-AC] ID 1 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-11T12:43:15+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T12:43:15+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T12:43:15+0330] [Info]  
+[2026-12-11T12:43:15+0330] [Info] --------------------------------------
+[2026-12-11T12:43:15+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T12:43:15+0330] [Info]  Detected and prevented:
+[2026-12-11T12:43:15+0330] [Info]   22 Talash Baraye  Cheat
+[2026-12-11T12:43:15+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T12:43:15+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T12:43:15+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T12:43:15+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T12:43:15+0330] [Info]  22 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T12:43:15+0330] [Info] --------------------------------------
+
+[2026-12-11T12:43:15+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T12:43:15+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T14:04:22+0330] [Info] 
+[2026-12-11T14:04:22+0330] [Info]  ===============================
+[2026-12-11T14:04:22+0330] [Info] 
+[2026-12-11T14:04:22+0330] [Info]      sscanf component loaded.   
+[2026-12-11T14:04:22+0330] [Info] 
+[2026-12-11T14:04:22+0330] [Info]          Version: 2.13.8
+[2026-12-11T14:04:22+0330] [Info] 
+[2026-12-11T14:04:22+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T14:04:22+0330] [Info] 
+[2026-12-11T14:04:22+0330] [Info]  ===============================
+[2026-12-11T14:04:22+0330] [Info] 
+[2026-12-11T14:04:22+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T14:04:22+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T14:04:22+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T14:04:22+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T14:04:22+0330] [Info] Loading plugin: mysql
+[2026-12-11T14:04:22+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T14:04:22+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T14:04:22+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T14:04:22+0330] [Info] Loading plugin: streamer
+[2026-12-11T14:04:22+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T14:04:22+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T14:04:22+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T14:04:22+0330] [Info]  Created by IS4
+[2026-12-11T14:04:22+0330] [Info]  
+[2026-12-11T14:04:22+0330] [Info] --------------------------------------
+[2026-12-11T14:04:22+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T14:04:22+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T14:04:22+0330] [Info]  Sazande: Nexius
+[2026-12-11T14:04:22+0330] [Info] --------------------------------------
+
+[2026-12-11T14:04:22+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T14:04:22+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T14:05:05+0330] [Info] [connection] incoming connection: 2.147.141.44:64343 id: 0
+[2026-12-11T14:05:05+0330] [Info] [join] Vexer has joined the server (0:2.147.141.44)
+[2026-12-11T14:06:50+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T14:06:50+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T14:06:50+0330] [Info]  
+[2026-12-11T14:06:50+0330] [Info] --------------------------------------
+[2026-12-11T14:06:50+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T14:06:50+0330] [Info]  Detected and prevented:
+[2026-12-11T14:06:50+0330] [Info]   0 Talash Baraye  Cheat
+[2026-12-11T14:06:50+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T14:06:50+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T14:06:50+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T14:06:50+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-11T14:06:50+0330] [Info]  0 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T14:06:50+0330] [Info] --------------------------------------
+
+[2026-12-11T14:06:50+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T14:06:50+0330] [Info] plugin.mysql: Unloading plugin...
+Starting open.mp server (1.6.7.3218) from commit 3d20f3dc0e26917264cdc8585c65913e080a143c
+Loading component $CAPI.dll
+	Successfully loaded component C-API (1.6.7.3218) with UID 10467dd8d4c56fc6
+Loading component Actors.dll
+	Successfully loaded component Actors (1.6.7.3218) with UID c81ca021eae2ad5c
+Loading component Checkpoints.dll
+	Successfully loaded component Checkpoints (1.6.7.3218) with UID 44a937350d611dde
+Loading component Classes.dll
+	Successfully loaded component Classes (1.6.7.3218) with UID 8cfb3183976da208
+Loading component Console.dll
+	Successfully loaded component Console (1.6.7.3218) with UID bfa24e49d0c95ee4
+Loading component CustomModels.dll
+	Successfully loaded component CustomModels (1.6.7.3218) with UID 15e3cb1e7c77ffff
+Loading component Databases.dll
+	Successfully loaded component Databases (1.6.7.3218) with UID 80092e7eb5821a96
+Loading component Dialogs.dll
+	Successfully loaded component Dialogs (1.6.7.3218) with UID 44a111350d611dde
+Loading component GangZones.dll
+	Successfully loaded component GangZones (1.6.7.3218) with UID b3351d11ee8d8056
+Loading component LegacyConfig.dll
+	Successfully loaded component LegacyConfig (1.6.7.3218) with UID 24ef6216838f9ffc
+Loading component LegacyNetwork.dll
+	Successfully loaded component RakNetLegacyNetwork (1.6.7.3218) with UID ea9799fd79cf8442
+Loading component Menus.dll
+	Successfully loaded component Menus (1.6.7.3218) with UID 621e219eb97ee0b2
+Loading component NPCs.dll
+	Successfully loaded component NPCs (1.6.7.3218) with UID 3d0e59e87f4e90bc
+Loading component Objects.dll
+	Successfully loaded component Objects (1.6.7.3218) with UID 59f8415f72da6160
+Loading component Pawn.dll
+	Successfully loaded component Pawn (1.6.7.3218) with UID 78906cd9f19c36a6
+Loading component pawncmd.dll
+	Successfully loaded component Pawn.CMD (0.3.4.0) with UID a03b47c907a96c29
+Loading component pawnraknet.dll
+	Successfully loaded component Pawn.RakNet (0.1.6.0) with UID 4a8b15c16d23e42f
+Loading component Pickups.dll
+	Successfully loaded component Pickups (1.6.7.3218) with UID cf304faa363dd971
+Loading component Recordings.dll
+	Successfully loaded component Recordings (1.6.7.3218) with UID 871144d399f5f613
+Loading component sscanf.dll
+	Successfully loaded component sscanf (2.13.8.0) with UID a1e7c01e55caa1f2
+Loading component TextDraws.dll
+	Successfully loaded component TextDraws (1.6.7.3218) with UID 9b5dc2b1d15c992a
+Loading component TextLabels.dll
+	Successfully loaded component TextLabels (1.6.7.3218) with UID a0c57ea80a009742
+Loading component Timers.dll
+	Successfully loaded component Timers (1.6.7.3218) with UID 2ad8124c5ea257a3
+Loading component Variables.dll
+	Successfully loaded component Variables (1.6.7.3218) with UID 75e121848bc01fa2
+Loading component Vehicles.dll
+	Successfully loaded component Vehicles (1.6.7.3218) with UID 3f1f62ee9e22ab19
+Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\components
+[2026-12-11T14:08:25+0330] [Info] 
+[2026-12-11T14:08:25+0330] [Info]  ===============================
+[2026-12-11T14:08:25+0330] [Info] 
+[2026-12-11T14:08:25+0330] [Info]      sscanf component loaded.   
+[2026-12-11T14:08:25+0330] [Info] 
+[2026-12-11T14:08:25+0330] [Info]          Version: 2.13.8
+[2026-12-11T14:08:25+0330] [Info] 
+[2026-12-11T14:08:25+0330] [Info]    (c) 2022 Alex "Y_Less" Cole  
+[2026-12-11T14:08:25+0330] [Info] 
+[2026-12-11T14:08:25+0330] [Info]  ===============================
+[2026-12-11T14:08:25+0330] [Info] 
+[2026-12-11T14:08:25+0330] [Info] [Pawn.RakNet] plugin v1.6.0 loading...
+[2026-12-11T14:08:25+0330] [Info] [Pawn.RakNet] 
+
+    | Pawn.RakNet 1.6.0 | open.mp | 2016 - 2023
+    |--------------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 16:51:14
+    |--------------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.RakNet/tree/omp
+    |--------------------------------------------------------------
+    | Wiki: https://github.com/katursis/Pawn.RakNet/wiki
+
+[2026-12-11T14:08:25+0330] [Info] [Pawn.CMD] plugin v3.4.0 loading...
+[2026-12-11T14:08:25+0330] [Info] [Pawn.CMD] 
+
+    | Pawn.CMD 3.4.0 | open.mp | 2016 - 2023
+    |-----------------------------------------
+    | Author and maintainer: katursis
+
+
+    | Compiled: Feb 12 2023 at 17:25:09
+    |----------------------------------------------------------
+    | Repository: https://github.com/katursis/Pawn.CMD/tree/omp
+
+[2026-12-11T14:08:25+0330] [Info] Loading plugin: mysql
+[2026-12-11T14:08:25+0330] [Info]  >> plugin.mysql: R41-4 successfully loaded.
+[2026-12-11T14:08:25+0330] [Info] Loading plugin: samp_bcrypt
+[2026-12-11T14:08:25+0330] [Info] [SampBcrypt] [info]: Version: 0.4.1
+[2026-12-11T14:08:25+0330] [Info] Loading plugin: streamer
+[2026-12-11T14:08:25+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[2026-12-11T14:08:25+0330] [Info] Loading plugin: PawnPlus
+[2026-12-11T14:08:25+0330] [Info]  PawnPlus v1.5.3 loaded
+[2026-12-11T14:08:25+0330] [Info]  Created by IS4
+[2026-12-11T14:08:25+0330] [Info]  
+[2026-12-11T14:08:25+0330] [Info] --------------------------------------
+[2026-12-11T14:08:25+0330] [Info]  Anticheat Nex-AC Load Shod
+[2026-12-11T14:08:25+0330] [Info]  Noskhe Anticheat: 1.9.69
+[2026-12-11T14:08:25+0330] [Info]  Sazande: Nexius
+[2026-12-11T14:08:25+0330] [Info] --------------------------------------
+
+[2026-12-11T14:08:25+0330] [Info] [MySQL]: MySQL connected to ArianaGames, Database: [ariana]
+[2026-12-11T14:08:25+0330] [Info] Legacy Network started on port 7777
+[2026-12-11T14:08:28+0330] [Info] [connection] incoming connection: 2.147.141.44:64348 id: 0
+[2026-12-11T14:08:28+0330] [Info] [join] Vexer has joined the server (0:2.147.141.44)
+[2026-12-11T14:13:46+0330] [Info] [part] Vexer has left the server (0:0)
+[2026-12-11T14:14:18+0330] [Info] [connection] incoming connection: 2.147.141.44:65072 id: 0
+[2026-12-11T14:14:18+0330] [Info] [join] Vexer has joined the server (0:2.147.141.44)
+[2026-12-11T14:14:27+0330] [Info] [Nex-AC debug] Max ping: 500, ping: 723
+[2026-12-11T14:14:27+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 038
+[2026-12-11T14:14:54+0330] [Info] [part] Vexer has left the server (0:0)
+[2026-12-11T15:15:57+0330] [Info] [connection] incoming connection: 2.147.123.163:14466 id: 0
+[2026-12-11T15:15:57+0330] [Info] [join] Persian has joined the server (0:2.147.123.163)
+[2026-12-11T15:17:53+0330] [Info] [part] Persian has left the server (0:0)
+[2026-12-11T15:18:25+0330] [Info] [connection] incoming connection: 2.147.181.25:59513 id: 0
+[2026-12-11T15:18:25+0330] [Info] [join] Persian has joined the server (0:2.147.181.25)
+[2026-12-11T15:18:39+0330] [Info] [Nex-AC debug] Max ping: 500, ping: 912
+[2026-12-11T15:18:39+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 038
+[2026-12-11T15:18:56+0330] [Info] [part] Persian has left the server (0:0)
+[2026-12-11T15:19:07+0330] [Info] [connection] incoming connection: 2.147.181.25:59517 id: 0
+[2026-12-11T15:19:07+0330] [Info] [join] Persian has joined the server (0:2.147.181.25)
+[2026-12-11T15:19:51+0330] [Info] [Nex-AC debug] Max ping: 500, ping: 730
+[2026-12-11T15:19:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 038
+[2026-12-11T15:20:10+0330] [Info] [Nex-AC debug] Dist: 155.949981, dist set: 1077.727783, acSet[7]: -1, speed: 157, veh: 2
+[2026-12-11T15:20:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 003 (3)
+[2026-12-11T15:21:41+0330] [Info] [Nex-AC debug] Max ping: 500, ping: 535
+[2026-12-11T15:21:41+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 038
+[2026-12-11T15:25:20+0330] [Info] [part] Persian has left the server (0:0)
+[2026-12-11T15:25:41+0330] [Info] [connection] incoming connection: 2.147.181.25:60242 id: 0
+[2026-12-11T15:25:41+0330] [Info] [join] Persian has joined the server (0:2.147.181.25)
+[2026-12-11T15:28:43+0330] [Info] [part] Persian has left the server (0:0)
+[2026-12-11T15:28:58+0330] [Info] [connection] incoming connection: 2.147.181.25:60245 id: 0
+[2026-12-11T15:28:58+0330] [Info] [join] Persian has joined the server (0:2.147.181.25)
+[2026-12-11T15:29:43+0330] [Info] [Nex-AC debug] Dist: 221.425659, dist set: 4035.304931, acSet[7]: -1, speed: 11, veh: 1
+[2026-12-11T15:29:43+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 003 (3)
+[2026-12-11T15:31:03+0330] [Info] [death] Persian died 255
+[2026-12-11T15:32:19+0330] [Info] [part] Persian has left the server (0:0)
+[2026-12-11T15:32:53+0330] [Info] [connection] incoming connection: 2.147.181.25:60252 id: 0
+[2026-12-11T15:32:53+0330] [Info] [join] Persian has joined the server (0:2.147.181.25)
+[2026-12-11T15:33:02+0330] [Info] [Nex-AC debug] Max ping: 500, ping: 560
+[2026-12-11T15:33:02+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 038
+[2026-12-11T15:33:39+0330] [Info] [part] Persian has left the server (0:0)
+[2026-12-11T17:13:06+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-11T17:13:06+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-11T17:13:06+0330] [Info]  
+[2026-12-11T17:13:06+0330] [Info] --------------------------------------
+[2026-12-11T17:13:06+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-11T17:13:06+0330] [Info]  Detected and prevented:
+[2026-12-11T17:13:06+0330] [Info]   2 Talash Baraye  Cheat
+[2026-12-11T17:13:06+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-11T17:13:06+0330] [Info]   0 Talash Baraye Crash
+[2026-12-11T17:13:06+0330] [Info]   0 Talash Baraye Flood
+[2026-12-11T17:13:06+0330] [Info]   5 Talash Baraye Hamle
+[2026-12-11T17:13:06+0330] [Info]  7 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-11T17:13:06+0330] [Info] --------------------------------------
+
+[2026-12-11T17:13:06+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-11T17:13:06+0330] [Info] plugin.mysql: Unloading plugin...
