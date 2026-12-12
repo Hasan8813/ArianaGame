@@ -439,8 +439,28 @@ CMD:buyarmour(playerid){
         return 1;
     }
     if(IsPlayerInRangeOfPoint(playerid, 5.0, 308.123748, -141.220733, 999.601562) || IsPlayerInRangeOfPoint(playerid, 5.0, 298.126556, -37.143890, 1001.515625) || IsPlayerInRangeOfPoint(playerid, 5.0, 298.174926, -80.292007, 1001.515625)){
-        ShowPlayerDialog(playerid, 88282, DIALOG_STYLE_LIST, "{FFFFFF}Armour", "{FFFFFF}15% Armor\n25% Armor\n35% Armor", "Select", "Cancel");
-        //SetShowingDialog(playerid, DIALOGID_BUYGUNCMD);
+        ShowPlayerDialog(playerid, DIALOGID_BUYARMOUR, DIALOG_STYLE_LIST, "{FFFFFF}Armour", "{FFFFFF}15% Armor\n25% Armor\n35% Armor", "Select", "Cancel");
+        SetShowingDialog(playerid, DIALOGID_BUYARMOUR);
     }else SendPM(playerid, PMError, "Shoma nazdike forooshande nistid", "You are not near the seller", Tok);
+    return 1;
+}
+SetDialogList(DIALOGID_BUYARMOUR){
+    CheckPlayerOnlineAndLogin(playerid);
+	CheckShowingDialog(playerid, DIALOGID_BUYARMOUR);
+    new Tok = GetPlayerToken(playerid);
+    new plc = PlayerPlace[playerid];
+    if(plc == -1) return SendPM(playerid, PMError, "Shoma dar gunshop nistid", "You are not in a gunshop", Tok), ResetShowingDialog(playerid);
+    new BI = BizForThisPlace[plc];
+    if(BI == -1) return SendPM(playerid, PMError, "Shoma dar gunshop nistid", "You are not in a gunshop", Tok), ResetShowingDialog(playerid);
+    if(BizType[BI] != BIZ_TYPE_GUNSHOP) return SendPM(playerid, PMError, "Shoma dar gunshop nistid", "You are not in a gunshop", Tok), ResetShowingDialog(playerid);
+    if(GetPlayerPweaponlic(playerid) <= 0){
+        SendPM(playerid, PMError, "Shoma mojaveze aslahe nadarid", "You do not have a weapon license", Tok);
+        return ResetShowingDialog(playerid);
+    }if(BizProds[BI] <= 0){
+        SendPM(playerid, PMError, "Tamame mahsoolate in forooshgah forookhte shode", "All products in this store have been sold", Tok);
+        return ResetShowingDialog(playerid);
+    }
+    if(!response) return ResetShowingDialog(playerid);
+    if(listitem > 2 || listitem < 0) return ResetShowingDialog(playerid);
     return 1;
 }
