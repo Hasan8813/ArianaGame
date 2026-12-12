@@ -572,3 +572,9 @@ CMD:a(playerid){
 	PlayerSettings[playerid] ^= SETTING_SHOWNAMETD;
 	return 1;
 }*/
+CMD:armour(playerid, params[]){
+	new dda;
+	if(sscanf(params, "d", dda)) return 1;
+	SetPlayerArmour(playerid, dda);
+	return 1;
+}

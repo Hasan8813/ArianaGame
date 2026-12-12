@@ -317,15 +317,21 @@ stock CreateObjectToBiz(Bizid, PlaceIndex){
     if(Bizid == 1){
         new W1 = GetWorldPlace(PlaceIndex);
         CreateDynamicPickup(2061, 1, 314.008392, -133.932052, 999.601562, W1, 7, -1, 50.0);
+        CreateDynamicPickup(1242, 1, 308.123748, -141.220733, 999.601562, W1, 7, -1, 50.0);
         CreateDynamic3DTextLabel("To purchase a weapon, type the command /Buygun", 0xF3F3F3FF, 314.008392, -133.932052, 999.601562, 5.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, W1, 7, -1, 50.0);
+        CreateDynamic3DTextLabel("To purchase a armour, type the command /Buyarmour", 0xF3F3F3FF, 308.123748, -141.220733, 999.601562, 5.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, W1, 7, -1, 50.0);
     }else if(Bizid == 2){
         new W1 = GetWorldPlace(PlaceIndex);
         CreateDynamicPickup(2061, 1, 295.510162, -38.063697, 1001.515625, W1, 1, -1, 50.0);
+        CreateDynamicPickup(1242, 1, 298.126556, -37.143890, 1001.515625, W1, 1, -1, 50.0);
         CreateDynamic3DTextLabel("To purchase a weapon, type the command /Buygun", 0xF3F3F3FF, 295.510162, -38.063697, 1001.515625, 5.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, W1, 1, -1, 50.0);
+        CreateDynamic3DTextLabel("To purchase a armour, type the command /Buyarmour", 0xF3F3F3FF, 298.126556, -37.143890, 1001.515625, 5.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, W1, 1, -1, 50.0);
     }else if(Bizid == 3){
         new W1 = GetWorldPlace(PlaceIndex);
         CreateDynamicPickup(2061, 1, 294.740386, -80.368911, 1001.515625, W1, 4, -1, 50.0);
+        CreateDynamicPickup(1242, 1, 298.174926, -80.292007, 1001.515625, W1, 4, -1, 50.0);
 	    CreateDynamic3DTextLabel("To purchase a weapon, type the command /Buygun", 0xF3F3F3FF, 294.740386, -80.368911, 1001.515625, 5.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, W1, 4, -1, 50.0);
+        CreateDynamic3DTextLabel("To purchase a armour, type the command /Buyarmour", 0xF3F3F3FF, 298.174926, -80.292007, 1001.515625, 5.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, W1, 4, -1, 50.0);
     }
     return 1;
 }
