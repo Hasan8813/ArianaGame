@@ -367204,3 +367204,22 @@ Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\com
 [2026-12-12T21:05:38+0330] [Info] [kill] Mohamad killed Persian Minigun
 [2026-12-12T21:05:54+0330] [Info] [part] Persian has left the server (1:0)
 [2026-12-12T21:05:59+0330] [Info] [part] Mohamad has left the server (0:0)
+[2026-12-13T11:47:42+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-13T11:47:42+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-13T11:47:42+0330] [Info]  
+[2026-12-13T11:47:42+0330] [Info] --------------------------------------
+[2026-12-13T11:47:42+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-13T11:47:42+0330] [Info]  Detected and prevented:
+[2026-12-13T11:47:42+0330] [Info]   31 Talash Baraye  Cheat
+[2026-12-13T11:47:42+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-13T11:47:42+0330] [Info]   0 Talash Baraye Crash
+[2026-12-13T11:47:42+0330] [Info]   0 Talash Baraye Flood
+[2026-12-13T11:47:42+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-13T11:47:42+0330] [Info]  31 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-13T11:47:42+0330] [Info] --------------------------------------
+
+[2026-12-13T11:47:42+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-13T11:47:42+0330] [Info] plugin.mysql: Unloading plugin...
