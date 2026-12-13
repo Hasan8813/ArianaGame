@@ -348,7 +348,7 @@ CMD:buygun(playerid){
         return 1;
     }
     if(IsPlayerInRangeOfPoint(playerid, 5.0, 314.008392, -133.932052, 999.601562) || IsPlayerInRangeOfPoint(playerid, 5.0, 295.510162, -38.063697, 1001.515625) || IsPlayerInRangeOfPoint(playerid, 5.0, 294.740386, -80.368911, 1001.515625)){
-        ShowPlayerDialog(playerid, DIALOGID_BUYGUNCMD, DIALOG_STYLE_LIST, "{FFFFFF}Gun Shop", "{FFFFFF}Silenced Pistol\nDesert Eagle\nShotgun\nMP5\nAK-47\nM4\nRifle\nSpray Can\nGrenade", "Select", "Cancel");
+        ShowPlayerDialog(playerid, DIALOGID_BUYGUNCMD, DIALOG_STYLE_LIST, "{FFFFFF}Gun Shop", "{FFFFFF}Silenced Pistol - {1A7936}$3\n{FFFFFF}Desert Eagle - {1A7936}$5\n{FFFFFF}Shotgun - {1A7936}$7\n{FFFFFF}MP5 - {1A7936}$7\n{FFFFFF}AK-47 - {1A7936}$9\n{FFFFFF}M4 - {1A7936}$11\n{FFFFFF}Rifle - {1A7936}$6\n{FFFFFF}Spray Can - {1A7936}$15\n{FFFFFF}Grenade - {1A7936}$190", "Select", "Cancel");
         SetShowingDialog(playerid, DIALOGID_BUYGUNCMD);
     }else SendPM(playerid, PMError, "Shoma nazdike forooshande nistid", "You are not near the seller", Tok);
     return 1;
@@ -393,7 +393,7 @@ SetDialogInput(DIALOGID_BUYGUNAMMO){
         DeleteV(playerid, GunListForBuy);
         return ResetShowingDialog(playerid);
     }if(!response){
-        ShowPlayerDialog(playerid, DIALOGID_BUYGUNCMD, DIALOG_STYLE_LIST, "{FFFFFF}Gun Shop", "{FFFFFF}Silenced Pistol\nDesert Eagle\nShotgun\nMP5\nAK-47\nM4\nRifle\nSpray Can\nGrenade", "Select", "Cancel");
+        ShowPlayerDialog(playerid, DIALOGID_BUYGUNCMD, DIALOG_STYLE_LIST, "{FFFFFF}Gun Shop", "{FFFFFF}Silenced Pistol - {1A7936}$3\n{FFFFFF}Desert Eagle - {1A7936}$5\n{FFFFFF}Shotgun - {1A7936}$7\n{FFFFFF}MP5 - {1A7936}$7\n{FFFFFF}AK-47 - {1A7936}$9\n{FFFFFF}M4 - {1A7936}$11\n{FFFFFF}Rifle - {1A7936}$6\n{FFFFFF}Spray Can - {1A7936}$15\n{FFFFFF}Grenade - {1A7936}$190", "Select", "Cancel");
         DeleteV(playerid, GunListForBuy);
         return SetShowingDialog(playerid, DIALOGID_BUYGUNCMD);
     }
