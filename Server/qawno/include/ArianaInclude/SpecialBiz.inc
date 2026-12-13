@@ -439,7 +439,7 @@ CMD:buyarmour(playerid){
         return 1;
     }
     if(IsPlayerInRangeOfPoint(playerid, 5.0, 308.123748, -141.220733, 999.601562) || IsPlayerInRangeOfPoint(playerid, 5.0, 298.126556, -37.143890, 1001.515625) || IsPlayerInRangeOfPoint(playerid, 5.0, 298.174926, -80.292007, 1001.515625)){
-        ShowPlayerDialog(playerid, DIALOGID_BUYARMOUR, DIALOG_STYLE_LIST, "{FFFFFF}Armour", "{FFFFFF}15% Armor\n25% Armor\n35% Armor", "Select", "Cancel");
+        ShowPlayerDialog(playerid, DIALOGID_BUYARMOUR, DIALOG_STYLE_LIST, "{FFFFFF}Armour", "{FFFFFF}Armour 15% - {1A7936}$125\n{FFFFFF}Armour 25% - {1A7936}$220\n{FFFFFF}Armour 35% - {1A7936}$390", "Select", "Cancel");
         SetShowingDialog(playerid, DIALOGID_BUYARMOUR);
     }else SendPM(playerid, PMError, "Shoma nazdike forooshande nistid", "You are not near the seller", Tok);
     return 1;
@@ -462,5 +462,18 @@ SetDialogList(DIALOGID_BUYARMOUR){
     }
     if(!response) return ResetShowingDialog(playerid);
     if(listitem > 2 || listitem < 0) return ResetShowingDialog(playerid);
-    return 1;
+    new Fee, Float:Armo;
+    switch(listitem){
+        case 0: Armo = 15.0, Fee = 125;
+        case 1: Armo = 25.0, Fee = 220;
+        case 2: Armo = 35.0, Fee = 390;
+    }if(CheckPlayerMoneyForBuyAndSendError(playerid, Fee, Tok)) return ResetShowingDialog(playerid);
+    GiveMoney(playerid, 1, -Fee, Tok);
+    SetPlayerArmour(playerid, Armo);
+    RecProds(BI);
+    if(listitem == 1) RecProds(BI);
+    if(listitem == 2) RecProds(BI, 2);
+    BizFund[BI] += Fee;
+    BizFlagUpdate(BI);
+    return ResetShowingDialog(playerid);
 }
