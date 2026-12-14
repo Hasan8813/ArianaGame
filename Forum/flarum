@@ -1,0 +1,963 @@
+-- --------------------------------------------------------
+-- Host:                         127.0.0.1
+-- Server version:               13.0.2-MariaDB - MariaDB Server
+-- Server OS:                    Win64
+-- HeidiSQL Version:             12.20.0.7320
+-- --------------------------------------------------------
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET NAMES utf8 */;
+/*!50503 SET NAMES utf8mb4 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+
+
+-- Dumping database structure for flarum
+CREATE DATABASE IF NOT EXISTS `flarum` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci */;
+USE `flarum`;
+
+-- Dumping structure for table flarum.access_tokens
+CREATE TABLE IF NOT EXISTS `access_tokens` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `token` varchar(40) NOT NULL,
+  `user_id` int(10) unsigned NOT NULL,
+  `last_activity_at` datetime DEFAULT NULL,
+  `created_at` datetime NOT NULL,
+  `type` varchar(100) NOT NULL,
+  `title` varchar(150) DEFAULT NULL,
+  `last_ip_address` varchar(45) DEFAULT NULL,
+  `last_user_agent` varchar(255) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `access_tokens_token_unique` (`token`),
+  KEY `access_tokens_user_id_foreign` (`user_id`),
+  KEY `access_tokens_type_index` (`type`),
+  CONSTRAINT `access_tokens_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.access_tokens: ~4 rows (approximately)
+INSERT INTO `access_tokens` (`id`, `token`, `user_id`, `last_activity_at`, `created_at`, `type`, `title`, `last_ip_address`, `last_user_agent`) VALUES
+	(9, 'zSGHFuOIQd0MrXcCOk0G1WhcnUXNPNe4PLKrklrZ', 1, '2026-12-14 18:21:26', '2026-12-14 13:58:24', 'session_remember', NULL, '18.221.71.214', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0'),
+	(10, 'zNpax1nlVo2hKI0KSJnBlbdAWoTziPtT57FQqeYq', 1, '2026-12-14 18:17:55', '2026-12-14 14:07:52', 'session', NULL, '2.147.39.252', 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36'),
+	(11, '2lkepIOvPLoBuvU6GYAO2U7wMf8usKx7ozFFnrEn', 3, '2026-12-14 16:16:29', '2026-12-14 16:09:33', 'session_remember', NULL, '2.147.33.16', 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'),
+	(12, '6qfaeRmA6QEkv0gVF58TSNNLF1O3Yk5flSKfYluZ', 3, '2026-12-14 16:09:55', '2026-12-14 16:09:55', 'session', NULL, '2.147.33.16', 'Mozilla/5.0 (Linux; Android 14; Redmi Note 12S Build/UP1A.230905.011) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.7049.79 Mobile Safari/537.36 XiaoMi/MiuiBrowser/14.51.0-gn');
+
+-- Dumping structure for table flarum.api_keys
+CREATE TABLE IF NOT EXISTS `api_keys` (
+  `key` varchar(100) NOT NULL,
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `allowed_ips` varchar(255) DEFAULT NULL,
+  `scopes` varchar(255) DEFAULT NULL,
+  `user_id` int(10) unsigned DEFAULT NULL,
+  `created_at` datetime NOT NULL,
+  `last_activity_at` datetime DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `api_keys_key_unique` (`key`),
+  KEY `api_keys_user_id_foreign` (`user_id`),
+  CONSTRAINT `api_keys_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.api_keys: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.asset_revisions
+CREATE TABLE IF NOT EXISTS `asset_revisions` (
+  `file` varchar(255) NOT NULL,
+  `revision` varchar(32) NOT NULL,
+  PRIMARY KEY (`file`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.asset_revisions: ~43 rows (approximately)
+INSERT INTO `asset_revisions` (`file`, `revision`) VALUES
+	('admin-en.css', 'empty'),
+	('admin-en.js', '9f8d080f'),
+	('admin-fa.css', 'empty'),
+	('admin-fa.js', '085b42e5'),
+	('admin.css', '2c010040'),
+	('admin.js', '8a3bcde5'),
+	('common-en.css', 'empty'),
+	('common-en.js', 'empty'),
+	('common-fa.css', 'empty'),
+	('common-fa.js', 'empty'),
+	('common.css', 'empty'),
+	('common.js', 'empty'),
+	('forum-en.css', 'empty'),
+	('forum-en.js', '926d4fb6'),
+	('forum-fa.css', 'empty'),
+	('forum-fa.js', 'ccae97e0'),
+	('forum.css', 'c431a93a'),
+	('forum.js', '5020312a'),
+	('js\\core\\admin\\components/FailedJobsModal.js', '70ae93be'),
+	('js\\core\\admin\\components/FontAwesomePreviewModal.js', 'fb5eb67d'),
+	('js\\core\\admin\\components/ResetExtensionSettingsModal.js', '70384d56'),
+	('js\\core\\admin\\utils/loadSortable.js', '997eed87'),
+	('js\\core\\common\\components/EditUserModal.js', '2ca1a646'),
+	('js\\core\\common\\components/SearchModal.js', 'bddfb33e'),
+	('js\\core\\forum\\components/Composer.js', '7ef519e4'),
+	('js\\core\\forum\\components/DiscussionComposer.js', '89109dfb'),
+	('js\\core\\forum\\components/DiscussionsUserPage.js', 'd30a0d47'),
+	('js\\core\\forum\\components/EditPostComposer.js', '85bbcf79'),
+	('js\\core\\forum\\components/LogInModal.js', '1a24b9ed'),
+	('js\\core\\forum\\components/NotificationsPage.js', '5d30e61d'),
+	('js\\core\\forum\\components/PostStream.js', 'a018a9ae'),
+	('js\\core\\forum\\components/PostStreamScrubber.js', '514208c1'),
+	('js\\core\\forum\\components/ReplyComposer.js', '27ea0968'),
+	('js\\core\\forum\\components/SettingsPage.js', 'f7089713'),
+	('js\\core\\forum\\components/SignUpModal.js', 'e01a736d'),
+	('js\\core\\forum\\components/UserSecurityPage.js', '02b0b83f'),
+	('js\\flarum-emoji\\forum\\emojiMap.js', 'aab2822c'),
+	('js\\flarum-flags\\forum\\components/FlagPostModal.js', 'f9085e42'),
+	('js\\flarum-messages\\forum\\components/DialogDropdownList.js', 'edde741a'),
+	('js\\flarum-messages\\forum\\components/MessageComposer.js', 'e1dd9b58'),
+	('js\\flarum-messages\\forum\\components/MessagesPage.js', '320120dc'),
+	('js\\flarum-tags\\common\\components/TagSelectionModal.js', '20727d87'),
+	('js\\flarum-tags\\forum\\components/TagDiscussionModal.js', 'f47b815b');
+
+-- Dumping structure for table flarum.dialog_message_mentions_group
+CREATE TABLE IF NOT EXISTS `dialog_message_mentions_group` (
+  `dialog_message_id` int(10) unsigned NOT NULL,
+  `mentions_group_id` int(10) unsigned NOT NULL,
+  `created_at` datetime DEFAULT current_timestamp(),
+  PRIMARY KEY (`dialog_message_id`,`mentions_group_id`),
+  KEY `dialog_message_mentions_group_mentions_group_id_foreign` (`mentions_group_id`),
+  CONSTRAINT `dialog_message_mentions_group_dialog_message_id_foreign` FOREIGN KEY (`dialog_message_id`) REFERENCES `dialog_messages` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `dialog_message_mentions_group_mentions_group_id_foreign` FOREIGN KEY (`mentions_group_id`) REFERENCES `groups` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.dialog_message_mentions_group: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.dialog_message_mentions_post
+CREATE TABLE IF NOT EXISTS `dialog_message_mentions_post` (
+  `dialog_message_id` int(10) unsigned NOT NULL,
+  `mentions_post_id` int(10) unsigned NOT NULL,
+  `created_at` datetime DEFAULT current_timestamp(),
+  PRIMARY KEY (`dialog_message_id`,`mentions_post_id`),
+  KEY `dialog_message_mentions_post_mentions_post_id_foreign` (`mentions_post_id`),
+  CONSTRAINT `dialog_message_mentions_post_dialog_message_id_foreign` FOREIGN KEY (`dialog_message_id`) REFERENCES `dialog_messages` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `dialog_message_mentions_post_mentions_post_id_foreign` FOREIGN KEY (`mentions_post_id`) REFERENCES `posts` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.dialog_message_mentions_post: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.dialog_message_mentions_tag
+CREATE TABLE IF NOT EXISTS `dialog_message_mentions_tag` (
+  `dialog_message_id` int(10) unsigned NOT NULL,
+  `mentions_tag_id` int(10) unsigned NOT NULL,
+  `created_at` datetime DEFAULT current_timestamp(),
+  PRIMARY KEY (`dialog_message_id`,`mentions_tag_id`),
+  KEY `dialog_message_mentions_tag_mentions_tag_id_foreign` (`mentions_tag_id`),
+  CONSTRAINT `dialog_message_mentions_tag_dialog_message_id_foreign` FOREIGN KEY (`dialog_message_id`) REFERENCES `dialog_messages` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `dialog_message_mentions_tag_mentions_tag_id_foreign` FOREIGN KEY (`mentions_tag_id`) REFERENCES `tags` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.dialog_message_mentions_tag: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.dialog_message_mentions_user
+CREATE TABLE IF NOT EXISTS `dialog_message_mentions_user` (
+  `dialog_message_id` int(10) unsigned NOT NULL,
+  `mentions_user_id` int(10) unsigned NOT NULL,
+  `created_at` datetime DEFAULT current_timestamp(),
+  PRIMARY KEY (`dialog_message_id`,`mentions_user_id`),
+  KEY `dialog_message_mentions_user_mentions_user_id_foreign` (`mentions_user_id`),
+  CONSTRAINT `dialog_message_mentions_user_dialog_message_id_foreign` FOREIGN KEY (`dialog_message_id`) REFERENCES `dialog_messages` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `dialog_message_mentions_user_mentions_user_id_foreign` FOREIGN KEY (`mentions_user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.dialog_message_mentions_user: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.dialog_messages
+CREATE TABLE IF NOT EXISTS `dialog_messages` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `dialog_id` int(10) unsigned NOT NULL,
+  `user_id` int(10) unsigned DEFAULT NULL,
+  `content` text NOT NULL,
+  `number` bigint(20) unsigned NOT NULL,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  `ip_address` varchar(45) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `dialog_messages_dialog_id_number_unique` (`dialog_id`,`number`),
+  KEY `dialog_messages_user_id_foreign` (`user_id`),
+  KEY `dialog_messages_created_at_number_index` (`created_at`,`number`),
+  FULLTEXT KEY `dialog_messages_content_fulltext` (`content`),
+  CONSTRAINT `dialog_messages_dialog_id_foreign` FOREIGN KEY (`dialog_id`) REFERENCES `dialogs` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `dialog_messages_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.dialog_messages: ~5 rows (approximately)
+INSERT INTO `dialog_messages` (`id`, `dialog_id`, `user_id`, `content`, `number`, `created_at`, `updated_at`, `ip_address`) VALUES
+	(1, 1, NULL, '<t><p>سلامممممممم</p></t>', 1, '2026-12-14 09:05:16', '2026-12-14 10:18:29', '2.147.234.47'),
+	(2, 2, 1, '<t><p>Hello</p></t>', 1, '2026-12-14 12:41:41', '2026-12-14 12:41:41', '2.147.234.47'),
+	(3, 2, 3, '<t><p>ای کاش رفاقت ژاپنی بود</p></t>', 2, '2026-12-14 12:42:32', '2026-12-14 12:42:32', '2.147.33.16'),
+	(4, 2, 3, '<t><p>t</p></t>', 3, '2026-12-14 12:44:40', '2026-12-14 12:44:40', '2.147.33.16'),
+	(5, 2, 3, '<t><p>tttt</p></t>', 4, '2026-12-14 12:45:52', '2026-12-14 12:45:52', '2.147.33.16');
+
+-- Dumping structure for table flarum.dialog_user
+CREATE TABLE IF NOT EXISTS `dialog_user` (
+  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  `dialog_id` int(10) unsigned NOT NULL,
+  `user_id` int(10) unsigned NOT NULL,
+  `joined_at` datetime NOT NULL,
+  `last_read_message_id` int(10) unsigned NOT NULL DEFAULT 0,
+  `last_read_at` datetime DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `dialog_user_dialog_id_user_id_unique` (`dialog_id`,`user_id`),
+  KEY `dialog_user_user_id_last_read_message_id_index` (`user_id`,`last_read_message_id`),
+  CONSTRAINT `dialog_user_dialog_id_foreign` FOREIGN KEY (`dialog_id`) REFERENCES `dialogs` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `dialog_user_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.dialog_user: ~3 rows (approximately)
+INSERT INTO `dialog_user` (`id`, `dialog_id`, `user_id`, `joined_at`, `last_read_message_id`, `last_read_at`) VALUES
+	(1, 1, 1, '2026-12-14 12:35:16', 1, '2026-12-14 13:41:31'),
+	(3, 2, 3, '2026-12-14 16:11:41', 5, '2026-12-14 16:15:52'),
+	(4, 2, 1, '2026-12-14 16:11:41', 5, '2026-12-14 17:20:33');
+
+-- Dumping structure for table flarum.dialogs
+CREATE TABLE IF NOT EXISTS `dialogs` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `first_message_id` int(10) unsigned DEFAULT NULL,
+  `last_message_id` int(10) unsigned DEFAULT NULL,
+  `last_message_at` datetime DEFAULT NULL,
+  `last_message_user_id` int(10) unsigned DEFAULT NULL,
+  `type` varchar(255) NOT NULL,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  `anyone_can_reply` tinyint(1) NOT NULL DEFAULT 0,
+  PRIMARY KEY (`id`),
+  KEY `dialogs_last_message_user_id_foreign` (`last_message_user_id`),
+  KEY `dialogs_first_message_id_foreign` (`first_message_id`),
+  KEY `dialogs_last_message_id_foreign` (`last_message_id`),
+  KEY `dialogs_created_at_index` (`created_at`),
+  CONSTRAINT `dialogs_first_message_id_foreign` FOREIGN KEY (`first_message_id`) REFERENCES `dialog_messages` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `dialogs_last_message_id_foreign` FOREIGN KEY (`last_message_id`) REFERENCES `dialog_messages` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `dialogs_last_message_user_id_foreign` FOREIGN KEY (`last_message_user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.dialogs: ~2 rows (approximately)
+INSERT INTO `dialogs` (`id`, `first_message_id`, `last_message_id`, `last_message_at`, `last_message_user_id`, `type`, `created_at`, `updated_at`, `anyone_can_reply`) VALUES
+	(1, 1, 1, '2026-12-14 12:35:16', NULL, 'direct', '2026-12-14 09:05:16', '2026-12-14 09:05:16', 0),
+	(2, 2, 5, '2026-12-14 16:15:52', 3, 'direct', '2026-12-14 12:41:41', '2026-12-14 12:45:52', 1);
+
+-- Dumping structure for table flarum.discussion_tag
+CREATE TABLE IF NOT EXISTS `discussion_tag` (
+  `discussion_id` int(10) unsigned NOT NULL,
+  `tag_id` int(10) unsigned NOT NULL,
+  `created_at` timestamp NULL DEFAULT current_timestamp(),
+  PRIMARY KEY (`discussion_id`,`tag_id`),
+  KEY `discussion_tag_tag_id_foreign` (`tag_id`),
+  CONSTRAINT `discussion_tag_discussion_id_foreign` FOREIGN KEY (`discussion_id`) REFERENCES `discussions` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `discussion_tag_tag_id_foreign` FOREIGN KEY (`tag_id`) REFERENCES `tags` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.discussion_tag: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.discussion_user
+CREATE TABLE IF NOT EXISTS `discussion_user` (
+  `user_id` int(10) unsigned NOT NULL,
+  `discussion_id` int(10) unsigned NOT NULL,
+  `last_read_at` datetime DEFAULT NULL,
+  `last_read_post_number` int(10) unsigned DEFAULT NULL,
+  `subscription` enum('follow','ignore') DEFAULT NULL,
+  PRIMARY KEY (`user_id`,`discussion_id`),
+  KEY `discussion_user_discussion_id_foreign` (`discussion_id`),
+  CONSTRAINT `discussion_user_discussion_id_foreign` FOREIGN KEY (`discussion_id`) REFERENCES `discussions` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `discussion_user_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.discussion_user: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.discussions
+CREATE TABLE IF NOT EXISTS `discussions` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `title` varchar(200) NOT NULL,
+  `comment_count` int(11) NOT NULL DEFAULT 1,
+  `participant_count` int(10) unsigned NOT NULL DEFAULT 0,
+  `created_at` datetime NOT NULL,
+  `user_id` int(10) unsigned DEFAULT NULL,
+  `first_post_id` int(10) unsigned DEFAULT NULL,
+  `last_posted_at` datetime DEFAULT NULL,
+  `last_posted_user_id` int(10) unsigned DEFAULT NULL,
+  `last_post_id` int(10) unsigned DEFAULT NULL,
+  `last_post_number` int(10) unsigned DEFAULT NULL,
+  `hidden_at` datetime DEFAULT NULL,
+  `hidden_user_id` int(10) unsigned DEFAULT NULL,
+  `slug` varchar(255) NOT NULL,
+  `is_private` tinyint(1) NOT NULL DEFAULT 0,
+  `is_approved` tinyint(1) NOT NULL DEFAULT 1,
+  `is_sticky` tinyint(1) NOT NULL DEFAULT 0,
+  `is_locked` tinyint(1) NOT NULL DEFAULT 0,
+  PRIMARY KEY (`id`),
+  KEY `discussions_hidden_user_id_foreign` (`hidden_user_id`),
+  KEY `discussions_first_post_id_foreign` (`first_post_id`),
+  KEY `discussions_last_post_id_foreign` (`last_post_id`),
+  KEY `discussions_last_posted_at_index` (`last_posted_at`),
+  KEY `discussions_last_posted_user_id_index` (`last_posted_user_id`),
+  KEY `discussions_created_at_index` (`created_at`),
+  KEY `discussions_user_id_index` (`user_id`),
+  KEY `discussions_comment_count_index` (`comment_count`),
+  KEY `discussions_participant_count_index` (`participant_count`),
+  KEY `discussions_hidden_at_index` (`hidden_at`),
+  KEY `discussions_title_index` (`title`),
+  KEY `discussions_is_sticky_created_at_index` (`is_sticky`,`created_at`),
+  KEY `discussions_is_sticky_last_posted_at_index` (`is_sticky`,`last_posted_at`),
+  KEY `discussions_is_locked_index` (`is_locked`),
+  FULLTEXT KEY `title` (`title`),
+  CONSTRAINT `discussions_first_post_id_foreign` FOREIGN KEY (`first_post_id`) REFERENCES `posts` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `discussions_hidden_user_id_foreign` FOREIGN KEY (`hidden_user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `discussions_last_post_id_foreign` FOREIGN KEY (`last_post_id`) REFERENCES `posts` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `discussions_last_posted_user_id_foreign` FOREIGN KEY (`last_posted_user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `discussions_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.discussions: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.email_tokens
+CREATE TABLE IF NOT EXISTS `email_tokens` (
+  `token` varchar(100) NOT NULL,
+  `email` varchar(254) NOT NULL,
+  `user_id` int(10) unsigned NOT NULL,
+  `created_at` datetime DEFAULT NULL,
+  PRIMARY KEY (`token`),
+  KEY `email_tokens_user_id_foreign` (`user_id`),
+  CONSTRAINT `email_tokens_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.email_tokens: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.flags
+CREATE TABLE IF NOT EXISTS `flags` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `post_id` int(10) unsigned NOT NULL,
+  `type` varchar(255) NOT NULL,
+  `user_id` int(10) unsigned DEFAULT NULL,
+  `reason` varchar(255) DEFAULT NULL,
+  `reason_detail` text DEFAULT NULL,
+  `created_at` datetime NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `flags_post_id_foreign` (`post_id`),
+  KEY `flags_user_id_foreign` (`user_id`),
+  KEY `flags_created_at_index` (`created_at`),
+  CONSTRAINT `flags_post_id_foreign` FOREIGN KEY (`post_id`) REFERENCES `posts` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `flags_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.flags: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.group_permission
+CREATE TABLE IF NOT EXISTS `group_permission` (
+  `group_id` int(10) unsigned NOT NULL,
+  `permission` varchar(100) NOT NULL,
+  `created_at` timestamp NULL DEFAULT current_timestamp(),
+  PRIMARY KEY (`group_id`,`permission`),
+  CONSTRAINT `group_permission_group_id_foreign` FOREIGN KEY (`group_id`) REFERENCES `groups` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.group_permission: ~10 rows (approximately)
+INSERT INTO `group_permission` (`group_id`, `permission`, `created_at`) VALUES
+	(2, 'viewForum', NULL),
+	(3, 'dialog.sendMessage', '2026-12-14 12:34:08'),
+	(3, 'discussion.flagPosts', '2026-12-14 08:35:56'),
+	(3, 'discussion.likePosts', '2026-12-14 08:36:00'),
+	(3, 'discussion.reply', NULL),
+	(3, 'discussion.replyWithoutApproval', '2026-12-14 08:35:57'),
+	(3, 'discussion.startWithoutApproval', '2026-12-14 08:35:57'),
+	(3, 'searchUsers', NULL),
+	(3, 'startDiscussion', NULL),
+	(3, 'user.editAvatar', '2026-12-14 08:35:55');
+
+-- Dumping structure for table flarum.group_user
+CREATE TABLE IF NOT EXISTS `group_user` (
+  `user_id` int(10) unsigned NOT NULL,
+  `group_id` int(10) unsigned NOT NULL,
+  `created_at` timestamp NULL DEFAULT current_timestamp(),
+  PRIMARY KEY (`user_id`,`group_id`),
+  KEY `group_user_group_id_foreign` (`group_id`),
+  CONSTRAINT `group_user_group_id_foreign` FOREIGN KEY (`group_id`) REFERENCES `groups` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `group_user_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.group_user: ~2 rows (approximately)
+INSERT INTO `group_user` (`user_id`, `group_id`, `created_at`) VALUES
+	(1, 1, '2026-12-14 08:35:56'),
+	(1, 8, '2026-12-14 14:07:13');
+
+-- Dumping structure for table flarum.groups
+CREATE TABLE IF NOT EXISTS `groups` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `name_singular` varchar(100) NOT NULL,
+  `name_plural` varchar(100) NOT NULL,
+  `color` varchar(20) DEFAULT NULL,
+  `icon` varchar(100) DEFAULT NULL,
+  `is_hidden` tinyint(1) NOT NULL DEFAULT 0,
+  `position` int(11) DEFAULT NULL,
+  `created_at` timestamp NULL DEFAULT current_timestamp(),
+  `updated_at` timestamp NULL DEFAULT NULL ON UPDATE current_timestamp(),
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.groups: ~4 rows (approximately)
+INSERT INTO `groups` (`id`, `name_singular`, `name_plural`, `color`, `icon`, `is_hidden`, `position`, `created_at`, `updated_at`) VALUES
+	(1, 'مؤسس', 'مؤسس', '#B72A2A', 'fas fa-shield-halved', 0, 0, NULL, '2026-12-14 13:40:31'),
+	(2, 'Guest', 'Guests', NULL, NULL, 0, 1, NULL, '2026-12-14 08:35:55'),
+	(3, 'Member', 'Members', NULL, NULL, 0, 2, NULL, '2026-12-14 08:35:55'),
+	(8, 'توسعه‌دهنده', 'توسعه‌دهندگان', '#bf00e6', 'fas fa-laptop-code', 0, NULL, '2026-12-14 14:00:44', '2026-12-14 14:08:55');
+
+-- Dumping structure for table flarum.login_providers
+CREATE TABLE IF NOT EXISTS `login_providers` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `user_id` int(10) unsigned NOT NULL,
+  `provider` varchar(100) NOT NULL,
+  `identifier` varchar(100) NOT NULL,
+  `created_at` datetime DEFAULT NULL,
+  `last_login_at` datetime DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `login_providers_provider_identifier_unique` (`provider`,`identifier`),
+  KEY `login_providers_user_id_foreign` (`user_id`),
+  CONSTRAINT `login_providers_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.login_providers: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.migrations
+CREATE TABLE IF NOT EXISTS `migrations` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `migration` varchar(255) NOT NULL,
+  `extension` varchar(255) DEFAULT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=177 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.migrations: ~171 rows (approximately)
+INSERT INTO `migrations` (`id`, `migration`, `extension`) VALUES
+	(1, '2015_02_24_000000_create_access_tokens_table', NULL),
+	(2, '2015_02_24_000000_create_api_keys_table', NULL),
+	(3, '2015_02_24_000000_create_config_table', NULL),
+	(4, '2015_02_24_000000_create_discussions_table', NULL),
+	(5, '2015_02_24_000000_create_email_tokens_table', NULL),
+	(6, '2015_02_24_000000_create_groups_table', NULL),
+	(7, '2015_02_24_000000_create_notifications_table', NULL),
+	(8, '2015_02_24_000000_create_password_tokens_table', NULL),
+	(9, '2015_02_24_000000_create_permissions_table', NULL),
+	(10, '2015_02_24_000000_create_posts_table', NULL),
+	(11, '2015_02_24_000000_create_users_discussions_table', NULL),
+	(12, '2015_02_24_000000_create_users_groups_table', NULL),
+	(13, '2015_02_24_000000_create_users_table', NULL),
+	(14, '2015_09_15_000000_create_auth_tokens_table', NULL),
+	(15, '2015_09_20_224327_add_hide_to_discussions', NULL),
+	(16, '2015_09_22_030432_rename_notification_read_time', NULL),
+	(17, '2015_10_07_130531_rename_config_to_settings', NULL),
+	(18, '2015_10_24_194000_add_ip_address_to_posts', NULL),
+	(19, '2015_12_05_042721_change_access_tokens_columns', NULL),
+	(20, '2015_12_17_194247_change_settings_value_column_to_text', NULL),
+	(21, '2016_02_04_095452_add_slug_to_discussions', NULL),
+	(22, '2017_04_07_114138_add_is_private_to_discussions', NULL),
+	(23, '2017_04_07_114138_add_is_private_to_posts', NULL),
+	(24, '2018_01_11_093900_change_access_tokens_columns', NULL),
+	(25, '2018_01_11_094000_change_access_tokens_add_foreign_keys', NULL),
+	(26, '2018_01_11_095000_change_api_keys_columns', NULL),
+	(27, '2018_01_11_101800_rename_auth_tokens_to_registration_tokens', NULL),
+	(28, '2018_01_11_102000_change_registration_tokens_rename_id_to_token', NULL),
+	(29, '2018_01_11_102100_change_registration_tokens_created_at_to_datetime', NULL),
+	(30, '2018_01_11_120604_change_posts_table_to_innodb', NULL),
+	(31, '2018_01_11_155200_change_discussions_rename_columns', NULL),
+	(32, '2018_01_11_155300_change_discussions_add_foreign_keys', NULL),
+	(33, '2018_01_15_071700_rename_users_discussions_to_discussion_user', NULL),
+	(34, '2018_01_15_071800_change_discussion_user_rename_columns', NULL),
+	(35, '2018_01_15_071900_change_discussion_user_add_foreign_keys', NULL),
+	(36, '2018_01_15_072600_change_email_tokens_rename_id_to_token', NULL),
+	(37, '2018_01_15_072700_change_email_tokens_add_foreign_keys', NULL),
+	(38, '2018_01_15_072800_change_email_tokens_created_at_to_datetime', NULL),
+	(39, '2018_01_18_130400_rename_permissions_to_group_permission', NULL),
+	(40, '2018_01_18_130500_change_group_permission_add_foreign_keys', NULL),
+	(41, '2018_01_18_130600_rename_users_groups_to_group_user', NULL),
+	(42, '2018_01_18_130700_change_group_user_add_foreign_keys', NULL),
+	(43, '2018_01_18_133000_change_notifications_columns', NULL),
+	(44, '2018_01_18_133100_change_notifications_add_foreign_keys', NULL),
+	(45, '2018_01_18_134400_change_password_tokens_rename_id_to_token', NULL),
+	(46, '2018_01_18_134500_change_password_tokens_add_foreign_keys', NULL),
+	(47, '2018_01_18_134600_change_password_tokens_created_at_to_datetime', NULL),
+	(48, '2018_01_18_135000_change_posts_rename_columns', NULL),
+	(49, '2018_01_18_135100_change_posts_add_foreign_keys', NULL),
+	(50, '2018_01_30_112238_add_fulltext_index_to_discussions_title', NULL),
+	(51, '2018_01_30_220100_create_post_user_table', NULL),
+	(52, '2018_01_30_222900_change_users_rename_columns', NULL),
+	(55, '2018_09_15_041340_add_users_indicies', NULL),
+	(56, '2018_09_15_041828_add_discussions_indicies', NULL),
+	(57, '2018_09_15_043337_add_notifications_indices', NULL),
+	(58, '2018_09_15_043621_add_posts_indices', NULL),
+	(59, '2018_09_22_004100_change_registration_tokens_columns', NULL),
+	(60, '2018_09_22_004200_create_login_providers_table', NULL),
+	(61, '2018_10_08_144700_add_shim_prefix_to_group_icons', NULL),
+	(62, '2019_10_12_195349_change_posts_add_discussion_foreign_key', NULL),
+	(63, '2020_03_19_134512_change_discussions_default_comment_count', NULL),
+	(64, '2020_04_21_130500_change_permission_groups_add_is_hidden', NULL),
+	(65, '2021_03_02_040000_change_access_tokens_add_type', NULL),
+	(66, '2021_03_02_040500_change_access_tokens_add_id', NULL),
+	(67, '2021_03_02_041000_change_access_tokens_add_title_ip_agent', NULL),
+	(68, '2021_04_18_040500_change_migrations_add_id_primary_key', NULL),
+	(69, '2021_04_18_145100_change_posts_content_column_to_mediumtext', NULL),
+	(70, '2018_07_21_000000_seed_default_groups', NULL),
+	(71, '2018_07_21_000100_seed_default_group_permissions', NULL),
+	(72, '2021_05_10_000000_rename_permissions', NULL),
+	(73, '2022_05_20_000000_add_timestamps_to_groups_table', NULL),
+	(74, '2022_05_20_000001_add_created_at_to_group_user_table', NULL),
+	(75, '2022_05_20_000002_add_created_at_to_group_permission_table', NULL),
+	(76, '2022_07_14_000000_add_type_index_to_posts', NULL),
+	(77, '2022_07_14_000001_add_type_created_at_composite_index_to_posts', NULL),
+	(78, '2022_08_06_000000_change_access_tokens_last_activity_at_to_nullable', NULL),
+	(79, '2023_08_19_000000_create_unsubscribe_tokens_table', NULL),
+	(80, '2023_10_23_000000_drop_post_number_index_column_from_discussions_table', NULL),
+	(81, '2024_05_05_000000_add_sqlite_keys', NULL),
+	(82, '2024_05_05_000001_convert_preferences_to_json_in_users', NULL),
+	(83, '2024_05_07_000001_convert_data_to_json_in_notifications', NULL),
+	(84, '2024_06_07_000000_change_to_theme_mode_setting_and_preference', NULL),
+	(85, '2024_11_18_000000_increase_email_field_length_of_users', NULL),
+	(86, '2024_11_22_000000_increase_email_field_length_in_email_tokens', NULL),
+	(87, '2025_10_11_000000_create_queue_jobs', NULL),
+	(88, '2025_10_11_000001_create_queue_failed_jobs', NULL),
+	(89, '2026_01_24_000000_add_position_to_groups_table', NULL),
+	(90, '2026_03_25_000000_add_notifications_composite_index', NULL),
+	(91, '2026_05_07_000000_add_avatar_variant_flags_to_users', NULL),
+	(92, '2026_08_12_000000_add_title_index_to_discussions', NULL),
+	(93, '2026_08_30_000000_add_edit_avatar_permission', NULL),
+	(94, '2026_09_09_000000_create_asset_revisions_table', NULL),
+	(95, '2015_09_02_000000_add_flags_read_time_to_users_table', 'flarum-flags'),
+	(96, '2015_09_02_000000_create_flags_table', 'flarum-flags'),
+	(97, '2017_07_22_000000_add_default_permissions', 'flarum-flags'),
+	(98, '2018_06_27_101500_change_flags_rename_time_to_created_at', 'flarum-flags'),
+	(99, '2018_06_27_101600_change_flags_add_foreign_keys', 'flarum-flags'),
+	(100, '2018_06_27_105100_change_users_rename_flags_read_time_to_read_flags_at', 'flarum-flags'),
+	(101, '2018_09_15_043621_add_flags_indices', 'flarum-flags'),
+	(102, '2019_10_22_000000_change_reason_text_col_type', 'flarum-flags'),
+	(103, '2015_09_21_011527_add_is_approved_to_discussions', 'flarum-approval'),
+	(104, '2015_09_21_011706_add_is_approved_to_posts', 'flarum-approval'),
+	(105, '2017_07_22_000000_add_default_permissions', 'flarum-approval'),
+	(106, '2015_02_24_000000_create_discussions_tags_table', 'flarum-tags'),
+	(107, '2015_02_24_000000_create_tags_table', 'flarum-tags'),
+	(108, '2015_02_24_000000_create_users_tags_table', 'flarum-tags'),
+	(109, '2015_02_24_000000_set_default_settings', 'flarum-tags'),
+	(110, '2015_10_19_061223_make_slug_unique', 'flarum-tags'),
+	(111, '2017_07_22_000000_add_default_permissions', 'flarum-tags'),
+	(112, '2018_06_27_085200_change_tags_columns', 'flarum-tags'),
+	(113, '2018_06_27_085300_change_tags_add_foreign_keys', 'flarum-tags'),
+	(114, '2018_06_27_090400_rename_users_tags_to_tag_user', 'flarum-tags'),
+	(115, '2018_06_27_100100_change_tag_user_rename_read_time_to_marked_as_read_at', 'flarum-tags'),
+	(116, '2018_06_27_100200_change_tag_user_add_foreign_keys', 'flarum-tags'),
+	(117, '2018_06_27_103000_rename_discussions_tags_to_discussion_tag', 'flarum-tags'),
+	(118, '2018_06_27_103100_add_discussion_tag_foreign_keys', 'flarum-tags'),
+	(119, '2019_04_21_000000_add_icon_to_tags_table', 'flarum-tags'),
+	(120, '2022_05_20_000003_add_timestamps_to_tags_table', 'flarum-tags'),
+	(121, '2022_05_20_000004_add_created_at_to_discussion_tag_table', 'flarum-tags'),
+	(122, '2023_03_01_000000_create_post_mentions_tag_table', 'flarum-tags'),
+	(123, '2024_02_23_000000_add_is_primary_column_to_tags', 'flarum-tags'),
+	(124, '2026_04_07_000000_drop_legacy_background_columns_from_tags', 'flarum-tags'),
+	(125, '2015_05_11_000000_add_suspended_until_to_users_table', 'flarum-suspend'),
+	(126, '2015_09_14_000000_rename_suspended_until_column', 'flarum-suspend'),
+	(127, '2017_07_22_000000_add_default_permissions', 'flarum-suspend'),
+	(128, '2018_06_27_111400_change_users_rename_suspend_until_to_suspended_until', 'flarum-suspend'),
+	(129, '2021_10_27_000000_add_suspend_reason_and_message', 'flarum-suspend'),
+	(130, '2015_05_11_000000_add_subscription_to_users_discussions_table', 'flarum-subscriptions'),
+	(131, '2015_02_24_000000_add_sticky_to_discussions', 'flarum-sticky'),
+	(132, '2017_07_22_000000_add_default_permissions', 'flarum-sticky'),
+	(133, '2018_09_15_043621_add_discussions_indices', 'flarum-sticky'),
+	(134, '2021_01_13_000000_add_discussion_last_posted_at_indices', 'flarum-sticky'),
+	(135, '2015_05_11_000000_create_mentions_posts_table', 'flarum-mentions'),
+	(136, '2015_05_11_000000_create_mentions_users_table', 'flarum-mentions'),
+	(137, '2018_06_27_102000_rename_mentions_posts_to_post_mentions_post', 'flarum-mentions'),
+	(138, '2018_06_27_102100_rename_mentions_users_to_post_mentions_user', 'flarum-mentions'),
+	(139, '2018_06_27_102200_change_post_mentions_post_rename_mentions_id_to_mentions_post_id', 'flarum-mentions'),
+	(140, '2018_06_27_102300_change_post_mentions_post_add_foreign_keys', 'flarum-mentions'),
+	(141, '2018_06_27_102400_change_post_mentions_user_rename_mentions_id_to_mentions_user_id', 'flarum-mentions'),
+	(142, '2018_06_27_102500_change_post_mentions_user_add_foreign_keys', 'flarum-mentions'),
+	(143, '2021_04_19_000000_set_default_settings', 'flarum-mentions'),
+	(144, '2022_05_20_000005_add_created_at_to_post_mentions_post_table', 'flarum-mentions'),
+	(145, '2022_05_20_000006_add_created_at_to_post_mentions_user_table', 'flarum-mentions'),
+	(146, '2022_10_21_000000_create_post_mentions_group_table', 'flarum-mentions'),
+	(147, '2021_03_25_000000_default_settings', 'flarum-markdown'),
+	(148, '2015_02_24_000000_add_locked_to_discussions', 'flarum-lock'),
+	(149, '2017_07_22_000000_add_default_permissions', 'flarum-lock'),
+	(150, '2018_09_15_043621_add_discussions_indices', 'flarum-lock'),
+	(151, '2015_05_11_000000_create_posts_likes_table', 'flarum-likes'),
+	(152, '2015_09_04_000000_add_default_like_permissions', 'flarum-likes'),
+	(153, '2018_06_27_100600_rename_posts_likes_to_post_likes', 'flarum-likes'),
+	(154, '2018_06_27_100700_change_post_likes_add_foreign_keys', 'flarum-likes'),
+	(155, '2021_05_10_094200_add_created_at_to_post_likes_table', 'flarum-likes'),
+	(156, '2018_09_29_060444_replace_emoji_shorcuts_with_unicode', 'flarum-emoji'),
+	(157, '2026_03_22_000000_remove_old_emoji_cdn_setting', 'flarum-emoji'),
+	(158, '2024_09_01_000000_create_dialogs_table', 'flarum-messages'),
+	(159, '2024_09_01_000001_create_dialog_messages_table', 'flarum-messages'),
+	(160, '2024_09_01_000002_create_dialog_user_table', 'flarum-messages'),
+	(161, '2024_09_01_000003_add_dialog_message_foreign_keys_to_dialogs', 'flarum-messages'),
+	(162, '2024_09_03_000000_seed_permissions', 'flarum-messages'),
+	(163, '2024_10_19_000000_create_dialog_message_mentions_user_table', 'flarum-messages'),
+	(164, '2024_10_19_000001_create_dialog_message_mentions_post_table', 'flarum-messages'),
+	(165, '2024_10_19_000002_create_dialog_message_mentions_group_table', 'flarum-messages'),
+	(166, '2024_10_19_000002_create_dialog_message_mentions_tag_table', 'flarum-messages'),
+	(167, '2025_01_31_000000_add_number_to_dialog_messages', 'flarum-messages'),
+	(168, '2026_10_05_000000_add_ip_address_to_dialog_messages', 'flarum-messages'),
+	(169, '2026_10_05_000001_add_integrity_constraints', 'flarum-messages'),
+	(170, '2026_10_07_000000_add_fulltext_index_to_dialog_messages', 'flarum-messages'),
+	(171, '2026_10_07_000001_add_created_at_indexes', 'flarum-messages'),
+	(172, '2026_10_07_000002_add_anyone_can_reply_to_dialogs', 'flarum-messages'),
+	(173, '2026_10_07_000003_open_existing_staff_conversations', 'flarum-messages');
+
+-- Dumping structure for table flarum.notifications
+CREATE TABLE IF NOT EXISTS `notifications` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `user_id` int(10) unsigned NOT NULL,
+  `from_user_id` int(10) unsigned DEFAULT NULL,
+  `type` varchar(100) NOT NULL,
+  `subject_id` int(10) unsigned DEFAULT NULL,
+  `created_at` datetime NOT NULL,
+  `is_deleted` tinyint(1) NOT NULL DEFAULT 0,
+  `read_at` datetime DEFAULT NULL,
+  `data` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_bin DEFAULT NULL CHECK (json_valid(`data`)),
+  PRIMARY KEY (`id`),
+  KEY `notifications_from_user_id_foreign` (`from_user_id`),
+  KEY `notifications_user_id_index` (`user_id`),
+  KEY `notifications_user_unread_type_index` (`user_id`,`is_deleted`,`read_at`,`type`),
+  CONSTRAINT `notifications_from_user_id_foreign` FOREIGN KEY (`from_user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `notifications_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.notifications: ~2 rows (approximately)
+INSERT INTO `notifications` (`id`, `user_id`, `from_user_id`, `type`, `subject_id`, `created_at`, `is_deleted`, `read_at`, `data`) VALUES
+	(4, 3, NULL, 'userSuspended', 3, '2026-12-14 16:14:56', 0, '2026-12-14 16:17:20', '"2026-12-14T16:14:56.026271Z"'),
+	(5, 3, NULL, 'userSuspended', 3, '2026-12-14 16:16:44', 0, '2026-12-14 16:17:20', '"2026-12-14T16:16:44.905220Z"');
+
+-- Dumping structure for table flarum.password_tokens
+CREATE TABLE IF NOT EXISTS `password_tokens` (
+  `token` varchar(100) NOT NULL,
+  `user_id` int(10) unsigned NOT NULL,
+  `created_at` datetime DEFAULT NULL,
+  PRIMARY KEY (`token`),
+  KEY `password_tokens_user_id_foreign` (`user_id`),
+  CONSTRAINT `password_tokens_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.password_tokens: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.post_likes
+CREATE TABLE IF NOT EXISTS `post_likes` (
+  `post_id` int(10) unsigned NOT NULL,
+  `user_id` int(10) unsigned NOT NULL,
+  `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
+  PRIMARY KEY (`post_id`,`user_id`),
+  KEY `post_likes_user_id_foreign` (`user_id`),
+  CONSTRAINT `post_likes_post_id_foreign` FOREIGN KEY (`post_id`) REFERENCES `posts` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `post_likes_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.post_likes: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.post_mentions_group
+CREATE TABLE IF NOT EXISTS `post_mentions_group` (
+  `post_id` int(10) unsigned NOT NULL,
+  `mentions_group_id` int(10) unsigned NOT NULL,
+  `created_at` datetime DEFAULT current_timestamp(),
+  PRIMARY KEY (`post_id`,`mentions_group_id`),
+  KEY `post_mentions_group_mentions_group_id_foreign` (`mentions_group_id`),
+  CONSTRAINT `post_mentions_group_mentions_group_id_foreign` FOREIGN KEY (`mentions_group_id`) REFERENCES `groups` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `post_mentions_group_post_id_foreign` FOREIGN KEY (`post_id`) REFERENCES `posts` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.post_mentions_group: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.post_mentions_post
+CREATE TABLE IF NOT EXISTS `post_mentions_post` (
+  `post_id` int(10) unsigned NOT NULL,
+  `mentions_post_id` int(10) unsigned NOT NULL,
+  `created_at` timestamp NULL DEFAULT current_timestamp(),
+  PRIMARY KEY (`post_id`,`mentions_post_id`),
+  KEY `post_mentions_post_mentions_post_id_foreign` (`mentions_post_id`),
+  CONSTRAINT `post_mentions_post_mentions_post_id_foreign` FOREIGN KEY (`mentions_post_id`) REFERENCES `posts` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `post_mentions_post_post_id_foreign` FOREIGN KEY (`post_id`) REFERENCES `posts` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.post_mentions_post: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.post_mentions_tag
+CREATE TABLE IF NOT EXISTS `post_mentions_tag` (
+  `post_id` int(10) unsigned NOT NULL,
+  `mentions_tag_id` int(10) unsigned NOT NULL,
+  `created_at` datetime DEFAULT current_timestamp(),
+  PRIMARY KEY (`post_id`,`mentions_tag_id`),
+  KEY `post_mentions_tag_mentions_tag_id_foreign` (`mentions_tag_id`),
+  CONSTRAINT `post_mentions_tag_mentions_tag_id_foreign` FOREIGN KEY (`mentions_tag_id`) REFERENCES `tags` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `post_mentions_tag_post_id_foreign` FOREIGN KEY (`post_id`) REFERENCES `posts` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.post_mentions_tag: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.post_mentions_user
+CREATE TABLE IF NOT EXISTS `post_mentions_user` (
+  `post_id` int(10) unsigned NOT NULL,
+  `mentions_user_id` int(10) unsigned NOT NULL,
+  `created_at` timestamp NULL DEFAULT current_timestamp(),
+  PRIMARY KEY (`post_id`,`mentions_user_id`),
+  KEY `post_mentions_user_mentions_user_id_foreign` (`mentions_user_id`),
+  CONSTRAINT `post_mentions_user_mentions_user_id_foreign` FOREIGN KEY (`mentions_user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `post_mentions_user_post_id_foreign` FOREIGN KEY (`post_id`) REFERENCES `posts` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.post_mentions_user: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.post_user
+CREATE TABLE IF NOT EXISTS `post_user` (
+  `post_id` int(10) unsigned NOT NULL,
+  `user_id` int(10) unsigned NOT NULL,
+  PRIMARY KEY (`post_id`,`user_id`),
+  KEY `post_user_user_id_foreign` (`user_id`),
+  CONSTRAINT `post_user_post_id_foreign` FOREIGN KEY (`post_id`) REFERENCES `posts` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `post_user_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.post_user: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.posts
+CREATE TABLE IF NOT EXISTS `posts` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `discussion_id` int(10) unsigned NOT NULL,
+  `number` int(10) unsigned DEFAULT NULL,
+  `created_at` datetime NOT NULL,
+  `user_id` int(10) unsigned DEFAULT NULL,
+  `type` varchar(100) DEFAULT NULL,
+  `content` mediumtext DEFAULT NULL COMMENT ' ',
+  `edited_at` datetime DEFAULT NULL,
+  `edited_user_id` int(10) unsigned DEFAULT NULL,
+  `hidden_at` datetime DEFAULT NULL,
+  `hidden_user_id` int(10) unsigned DEFAULT NULL,
+  `ip_address` varchar(45) DEFAULT NULL,
+  `is_private` tinyint(1) NOT NULL DEFAULT 0,
+  `is_approved` tinyint(1) NOT NULL DEFAULT 1,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `posts_discussion_id_number_unique` (`discussion_id`,`number`),
+  KEY `posts_edited_user_id_foreign` (`edited_user_id`),
+  KEY `posts_hidden_user_id_foreign` (`hidden_user_id`),
+  KEY `posts_discussion_id_number_index` (`discussion_id`,`number`),
+  KEY `posts_discussion_id_created_at_index` (`discussion_id`,`created_at`),
+  KEY `posts_user_id_created_at_index` (`user_id`,`created_at`),
+  KEY `posts_type_index` (`type`),
+  KEY `posts_type_created_at_index` (`type`,`created_at`),
+  FULLTEXT KEY `content` (`content`),
+  CONSTRAINT `posts_discussion_id_foreign` FOREIGN KEY (`discussion_id`) REFERENCES `discussions` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `posts_edited_user_id_foreign` FOREIGN KEY (`edited_user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `posts_hidden_user_id_foreign` FOREIGN KEY (`hidden_user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `posts_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL
+) ENGINE=InnoDB AUTO_INCREMENT=10 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.posts: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.queue_failed_jobs
+CREATE TABLE IF NOT EXISTS `queue_failed_jobs` (
+  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  `uuid` varchar(255) NOT NULL,
+  `connection` text DEFAULT NULL,
+  `queue` text NOT NULL,
+  `payload` longtext NOT NULL,
+  `exception` longtext NOT NULL,
+  `failed_at` timestamp NOT NULL DEFAULT current_timestamp(),
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `queue_failed_jobs_uuid_unique` (`uuid`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.queue_failed_jobs: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.queue_jobs
+CREATE TABLE IF NOT EXISTS `queue_jobs` (
+  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  `queue` varchar(255) NOT NULL,
+  `payload` longtext NOT NULL,
+  `attempts` tinyint(3) unsigned NOT NULL,
+  `reserved_at` int(10) unsigned DEFAULT NULL,
+  `available_at` int(10) unsigned NOT NULL,
+  `created_at` int(10) unsigned NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `queue_jobs_queue_index` (`queue`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.queue_jobs: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.registration_tokens
+CREATE TABLE IF NOT EXISTS `registration_tokens` (
+  `token` varchar(100) NOT NULL,
+  `payload` text DEFAULT NULL,
+  `created_at` datetime DEFAULT NULL,
+  `provider` varchar(255) NOT NULL,
+  `identifier` varchar(255) NOT NULL,
+  `user_attributes` text DEFAULT NULL,
+  PRIMARY KEY (`token`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.registration_tokens: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.settings
+CREATE TABLE IF NOT EXISTS `settings` (
+  `key` varchar(100) NOT NULL,
+  `value` text DEFAULT NULL,
+  PRIMARY KEY (`key`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.settings: ~45 rows (approximately)
+INSERT INTO `settings` (`key`, `value`) VALUES
+	('allow_hide_own_posts', 'reply'),
+	('allow_post_editing', 'reply'),
+	('allow_renaming', '10'),
+	('allow_sign_up', '1'),
+	('allow_user_color_scheme', '0'),
+	('avatar_driver', 'default'),
+	('color_scheme', 'dark-hc'),
+	('custom_header', ''),
+	('custom_less', '/*Founder*/\n.fa-shield-halved,\n.fa-shield {\n  position: relative;\n  display: inline-block;\n  vertical-align: middle;\n  background: linear-gradient(\n    135deg,\n    #3b2a14 0%,\n    #a87620 25%,\n    #ffe9a8 48%,\n    #c98b1e 68%,\n    #4a3315 100%\n  );\n  background-size: 250% auto;\n  -webkit-background-clip: text;\n  background-clip: text;\n  color: transparent;\n  -webkit-text-fill-color: transparent;\n  animation: founderShieldMetal 5s ease-in-out infinite;\n  filter:\n    drop-shadow(0 0 2px rgba(255, 140, 20, 0.35))\n    drop-shadow(0 0 7px rgba(90, 30, 0, 0.6));\n}\n.fa-shield-halved::after,\n.fa-shield::after {\n  content: "";\n  position: absolute;\n  inset: -9px -8px;\n  pointer-events: none;\n  background-image:\n    radial-gradient(circle 1.2px at 22% 86%, rgba(255, 205, 90, 0.95) 0%, transparent 100%),\n    radial-gradient(circle 1px at 78% 90%, rgba(255, 90, 15, 0.9) 0%, transparent 100%),\n    radial-gradient(circle 1px at 54% 78%, rgba(255, 232, 150, 0.85) 0%, transparent 100%),\n    radial-gradient(circle 0.8px at 36% 68%, rgba(255, 55, 0, 0.75) 0%, transparent 100%),\n    radial-gradient(circle 0.8px at 70% 64%, rgba(255, 175, 50, 0.7) 0%, transparent 100%);\n  background-repeat: no-repeat;\n  opacity: 0;\n  animation: founderShieldEmbers 3.4s ease-out infinite;\n}\n@keyframes founderShieldMetal {\n  0%, 100% {\n    background-position: 0% center;\n    filter:\n      drop-shadow(0 0 2px rgba(255, 140, 20, 0.3))\n      drop-shadow(0 0 6px rgba(90, 25, 0, 0.55));\n  }\n  50% {\n    background-position: 100% center;\n    filter:\n      drop-shadow(0 0 4px rgba(255, 190, 70, 0.55))\n      drop-shadow(0 0 10px rgba(170, 55, 0, 0.55));\n  }\n}\n@keyframes founderShieldEmbers {\n  0% {\n    opacity: 0;\n    transform: translateY(5px) scale(0.85);\n  }\n  25% {\n    opacity: 0.9;\n  }\n  75% {\n    opacity: 0.45;\n  }\n  100% {\n    opacity: 0;\n    transform: translateY(-9px) scale(1.05);\n  }\n}\n/*Senior Developer*/\n.fa-laptop-code {\n  position: relative;\n  display: inline-block;\n  vertical-align: middle;\n  background: linear-gradient(\n    125deg,\n    #08324a 0%,\n    #1e88e5 25%,\n    #b8f2ff 48%,\n    #00b4d8 70%,\n    #06263a 100%\n  );\n  background-size: 250% auto;\n  -webkit-background-clip: text;\n  background-clip: text;\n  color: transparent;\n  -webkit-text-fill-color: transparent;\n  animation: seniorDevPulse 4.8s ease-in-out infinite;\n  filter:\n    drop-shadow(0 0 2px rgba(0, 190, 255, 0.35))\n    drop-shadow(0 0 6px rgba(0, 90, 160, 0.45));\n}\n.fa-laptop-code::after {\n  content: "";\n  position: absolute;\n  left: 10%;\n  right: 10%;\n  bottom: -3px;\n  height: 1.5px;\n  border-radius: 50%;\n  background: linear-gradient(90deg, transparent, #4de8ff, transparent);\n  opacity: 0.55;\n  animation: seniorDevScan 3.2s ease-in-out infinite;\n  pointer-events: none;\n}\n@keyframes seniorDevPulse {\n  0%, 100% {\n    background-position: 0% center;\n    filter:\n      drop-shadow(0 0 2px rgba(0, 190, 255, 0.3))\n      drop-shadow(0 0 5px rgba(0, 80, 140, 0.4));\n  }\n  50% {\n    background-position: 100% center;\n    filter:\n      drop-shadow(0 0 4px rgba(100, 220, 255, 0.65))\n      drop-shadow(0 0 10px rgba(0, 160, 255, 0.5));\n  }\n}\n@keyframes seniorDevScan {\n  0%, 100% {\n    transform: scaleX(0.6);\n    opacity: 0.25;\n  }\n  50% {\n    transform: scaleX(1);\n    opacity: 0.85;\n  }\n}\n/*color user name*/\n@keyframes founder-shine {\n  0%   { background-position: 200% center; }\n  100% { background-position: -200% center; }\n}\na[href$="/u/Mohamad"] .username,\n.UserCard-identity a[href$="/u/Mohamad"] .username,\n.PostUser-name a[href$="/u/Mohamad"] .username {\n  background: linear-gradient(90deg,\n    #9b0000 0%, #ff1a1a 35%, #ffffff 50%, #ff1a1a 65%, #9b0000 100%);\n  background-size: 200% auto;\n  -webkit-background-clip: text;\n  background-clip: text;\n  -webkit-text-fill-color: transparent;\n  color: transparent;\n  font-weight: 800;\n  filter: drop-shadow(0 0 4px rgba(255, 0, 0, 0.65));\n  animation: founder-shine 3s linear infinite;\n}\n.UserCard-lastSeen,\n.PostUser-lastSeen,\n.Avatar-online,\n.online-users,\n.Badge--online {\n  display: none !important;\n}'),
+	('default_locale', 'fa'),
+	('default_route', '/all'),
+	('display_name_driver', 'username'),
+	('extensions_enabled', '["flarum-flags","flarum-tags","flarum-approval","flarum-statistics","flarum-mentions","flarum-suspend","flarum-subscriptions","flarum-sticky","flarum-messages","flarum-markdown","flarum-lock","flarum-likes","flarum-lang-persian","flarum-emoji","flarum-bbcode"]'),
+	('flarum-core.notify_admins_on_abandoned', ''),
+	('flarum-markdown.mdarea', '1'),
+	('flarum-mentions.allow_username_format', '1'),
+	('flarum-tags.max_primary_tags', '1'),
+	('flarum-tags.max_secondary_tags', '3'),
+	('flarum-tags.min_primary_tags', '4'),
+	('flarum-tags.min_secondary_tags', '0'),
+	('fontawesome_cdn_url', ''),
+	('fontawesome_kit_url', ''),
+	('fontawesome_source', 'local'),
+	('forum_description', 'آریانا گیم بهترین و اختصاصی ترین سرور ایران'),
+	('forum_title', 'انجمن آریانا گیم'),
+	('locale_revision', '1797272237.239'),
+	('logo_email_copy_path', NULL),
+	('logo_email_copy_size', NULL),
+	('logo_path', NULL),
+	('mail_driver', 'smtp'),
+	('mail_encryption', 'ssl'),
+	('mail_format', 'multipart'),
+	('mail_from', 'noreply@127.0.0.1'),
+	('mail_host', 'smtp.gmail.com'),
+	('mail_password', 'larvzqylwrwmvdyx'),
+	('mail_port', '465'),
+	('mail_smtp_verify_peer', '1'),
+	('mail_username', 'arianagamerpg@gmail.com'),
+	('slug_driver_Flarum\\User\\User', 'default'),
+	('theme_colored_header', '1'),
+	('theme_primary_color', '#c2c2c2'),
+	('theme_secondary_color', '#db00ac'),
+	('version', '2.0.2'),
+	('welcome_message', 'ورود شما به انجمن را خوشامد میگوییم!'),
+	('welcome_title', 'انجمن آریانا گیم');
+
+-- Dumping structure for table flarum.tag_user
+CREATE TABLE IF NOT EXISTS `tag_user` (
+  `user_id` int(10) unsigned NOT NULL,
+  `tag_id` int(10) unsigned NOT NULL,
+  `marked_as_read_at` datetime DEFAULT NULL,
+  `is_hidden` tinyint(1) NOT NULL DEFAULT 0,
+  PRIMARY KEY (`user_id`,`tag_id`),
+  KEY `tag_user_tag_id_foreign` (`tag_id`),
+  CONSTRAINT `tag_user_tag_id_foreign` FOREIGN KEY (`tag_id`) REFERENCES `tags` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `tag_user_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.tag_user: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.tags
+CREATE TABLE IF NOT EXISTS `tags` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `name` varchar(100) NOT NULL,
+  `slug` varchar(100) NOT NULL,
+  `description` text DEFAULT NULL,
+  `color` varchar(50) DEFAULT NULL,
+  `is_primary` tinyint(1) NOT NULL DEFAULT 0,
+  `position` int(11) DEFAULT NULL,
+  `parent_id` int(10) unsigned DEFAULT NULL,
+  `default_sort` varchar(50) DEFAULT NULL,
+  `is_restricted` tinyint(1) NOT NULL DEFAULT 0,
+  `is_hidden` tinyint(1) NOT NULL DEFAULT 0,
+  `discussion_count` int(10) unsigned NOT NULL DEFAULT 0,
+  `last_posted_at` datetime DEFAULT NULL,
+  `last_posted_discussion_id` int(10) unsigned DEFAULT NULL,
+  `last_posted_user_id` int(10) unsigned DEFAULT NULL,
+  `icon` varchar(100) DEFAULT NULL,
+  `created_at` timestamp NULL DEFAULT current_timestamp(),
+  `updated_at` timestamp NULL DEFAULT current_timestamp() ON UPDATE current_timestamp(),
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `tags_slug_unique` (`slug`),
+  KEY `tags_parent_id_foreign` (`parent_id`),
+  KEY `tags_last_posted_user_id_foreign` (`last_posted_user_id`),
+  KEY `tags_last_posted_discussion_id_foreign` (`last_posted_discussion_id`),
+  CONSTRAINT `tags_last_posted_discussion_id_foreign` FOREIGN KEY (`last_posted_discussion_id`) REFERENCES `discussions` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `tags_last_posted_user_id_foreign` FOREIGN KEY (`last_posted_user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL,
+  CONSTRAINT `tags_parent_id_foreign` FOREIGN KEY (`parent_id`) REFERENCES `tags` (`id`) ON DELETE SET NULL
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.tags: ~0 rows (approximately)
+
+-- Dumping structure for table flarum.unsubscribe_tokens
+CREATE TABLE IF NOT EXISTS `unsubscribe_tokens` (
+  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  `user_id` int(10) unsigned NOT NULL,
+  `email_type` varchar(255) NOT NULL,
+  `token` varchar(100) NOT NULL,
+  `unsubscribed_at` timestamp NULL DEFAULT NULL,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `unsubscribe_tokens_token_unique` (`token`),
+  KEY `unsubscribe_tokens_user_id_index` (`user_id`),
+  KEY `unsubscribe_tokens_email_type_index` (`email_type`),
+  KEY `unsubscribe_tokens_token_index` (`token`),
+  KEY `unsubscribe_tokens_user_id_email_type_index` (`user_id`,`email_type`),
+  CONSTRAINT `unsubscribe_tokens_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.unsubscribe_tokens: ~7 rows (approximately)
+INSERT INTO `unsubscribe_tokens` (`id`, `user_id`, `email_type`, `token`, `unsubscribed_at`, `created_at`, `updated_at`) VALUES
+	(1, 1, 'messageReceived', 'ekDNVxIEIeqDMODTRn09yX5hhjLOswWiwSR10SYO1KMycuOIgGJDZRejMlyE', NULL, '2026-12-14 09:05:16', NULL),
+	(2, 3, 'messageReceived', 'YX92Qy2kY5VVEjbzVerUYgrn6B387HnHdeHrwRzpCBLWVzdD2RxcmzBx5FPi', NULL, '2026-12-14 12:41:41', NULL),
+	(3, 1, 'messageReceived', 'hva8wFVV7SwhVbe8yhLslgPelonWRnyS7oVQGG2gsxuK6dkxvwJMgm4EX47W', NULL, '2026-12-14 12:42:32', NULL),
+	(4, 3, 'userSuspended', 'J0ZrdYVEaLO2rNomSnrK4IU9jWXKalO47dBhr2x1Sqea15xS1w92qLMjmzvX', NULL, '2026-12-14 12:43:58', NULL),
+	(5, 1, 'messageReceived', 'RZd0BaOGF8gvhEvUEkX0vr4n1mZfFjh3eXnL8Z5Wz6JBHg5VWaA84i8f4YYj', NULL, '2026-12-14 12:44:40', NULL),
+	(6, 3, 'userSuspended', 'jEmHUsOr7RyVnEFco7sMHmJO2c9LR4obIuW9XcqusuI5rImXcV0hkFFFG9Po', NULL, '2026-12-14 12:44:56', NULL),
+	(7, 3, 'userSuspended', 'i3rhlu2dfRhnvozHfNbJZgH9c3NUWjY5fTTaUuMvLicOA4jjPCMc4gG2qxxk', NULL, '2026-12-14 12:46:44', NULL);
+
+-- Dumping structure for table flarum.users
+CREATE TABLE IF NOT EXISTS `users` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `username` varchar(100) NOT NULL,
+  `email` varchar(254) NOT NULL,
+  `is_email_confirmed` tinyint(1) NOT NULL DEFAULT 0,
+  `password` varchar(100) NOT NULL,
+  `avatar_url` varchar(100) DEFAULT NULL,
+  `has_avatar_2x` tinyint(1) NOT NULL DEFAULT 0,
+  `has_avatar_3x` tinyint(1) NOT NULL DEFAULT 0,
+  `joined_at` datetime DEFAULT NULL,
+  `last_seen_at` datetime DEFAULT NULL,
+  `marked_all_as_read_at` datetime DEFAULT NULL,
+  `read_notifications_at` datetime DEFAULT NULL,
+  `discussion_count` int(10) unsigned NOT NULL DEFAULT 0,
+  `comment_count` int(10) unsigned NOT NULL DEFAULT 0,
+  `preferences` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_bin DEFAULT NULL CHECK (json_valid(`preferences`)),
+  `read_flags_at` datetime DEFAULT NULL,
+  `suspended_until` datetime DEFAULT NULL,
+  `suspend_reason` text DEFAULT NULL,
+  `suspend_message` text DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `users_username_unique` (`username`),
+  UNIQUE KEY `users_email_unique` (`email`),
+  KEY `users_joined_at_index` (`joined_at`),
+  KEY `users_last_seen_at_index` (`last_seen_at`),
+  KEY `users_discussion_count_index` (`discussion_count`),
+  KEY `users_comment_count_index` (`comment_count`)
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Dumping data for table flarum.users: ~2 rows (approximately)
+INSERT INTO `users` (`id`, `username`, `email`, `is_email_confirmed`, `password`, `avatar_url`, `has_avatar_2x`, `has_avatar_3x`, `joined_at`, `last_seen_at`, `marked_all_as_read_at`, `read_notifications_at`, `discussion_count`, `comment_count`, `preferences`, `read_flags_at`, `suspended_until`, `suspend_reason`, `suspend_message`) VALUES
+	(1, 'Mohamad', 'arianagameserver@gmail.com', 1, '$2y$12$8pg/5A0CPZWhLZ7/uVUyA.qFbXaN76SP3d6wvGZbFV9nNfbw//30C', 'dF4cPWFYDBoX1oTI.webp', 1, 1, '2026-12-14 08:35:56', '2026-12-14 18:21:26', '2026-12-14 12:25:44', '2026-12-14 17:54:24', 1, 0, '{"followAfterReply":false,"followAfterCreate":false,"flarum-subscriptions.notify_for_all_posts":false,"notify_discussionRenamed_alert":true,"notify_postMentioned_alert":true,"notify_postMentioned_email":false,"notify_userMentioned_alert":true,"notify_userMentioned_email":false,"notify_groupMentioned_alert":true,"notify_groupMentioned_email":false,"notify_userSuspended_alert":true,"notify_userSuspended_email":true,"notify_userUnsuspended_alert":true,"notify_userUnsuspended_email":true,"notify_newPost_alert":true,"notify_newPost_email":true,"notify_messageReceived_email":true,"notify_discussionLocked_alert":true,"notify_postLiked_alert":false,"discloseOnline":true,"indexProfile":true,"locale":null,"colorScheme":"auto","hapticFeedback":true}', NULL, NULL, NULL, NULL),
+	(3, 'Hossein', 'mahdi98276@gmail.com', 1, '$2y$12$L1sGSb8MVsQA0T7Uxjujzeax1awt5xPF8RQSn7.2ETesOy7ttOAEm', NULL, 0, 0, '2026-12-14 16:09:31', '2026-12-14 16:15:35', NULL, '2026-12-14 16:17:17', 0, 0, NULL, NULL, '2038-01-01 00:00:00', 'الکی', 'توف تو روت');
+
+/*!40103 SET TIME_ZONE=IFNULL(@OLD_TIME_ZONE, 'system') */;
+/*!40101 SET SQL_MODE=IFNULL(@OLD_SQL_MODE, '') */;
+/*!40014 SET FOREIGN_KEY_CHECKS=IFNULL(@OLD_FOREIGN_KEY_CHECKS, 1) */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40111 SET SQL_NOTES=IFNULL(@OLD_SQL_NOTES, 1) */;

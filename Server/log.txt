@@ -367469,3 +367469,645 @@ Loaded 25 component(s) from C:\Users\Administrator\Desktop\ArianaGame\Server\com
 [2026-12-13T12:26:11+0330] [Info] [part] Vexer has left the server (0:0)
 [2026-12-13T12:26:37+0330] [Info] [connection] incoming connection: 2.147.30.52:55257 id: 0
 [2026-12-13T12:26:37+0330] [Info] [join] Mohamad has joined the server (0:2.147.30.52)
+[2026-12-13T12:30:11+0330] [Info] [part] Mohamad has left the server (0:0)
+[2026-12-13T13:52:52+0330] [Info] [connection] incoming connection: 2.147.150.121:8479 id: 0
+[2026-12-13T13:52:52+0330] [Info] [join] Persian has joined the server (0:2.147.150.121)
+[2026-12-13T13:58:18+0330] [Info] [Nex-AC debug] AC veh health: 962.445190, veh health: 1000.000000, veh: 1, playerid: 0
+[2026-12-13T13:58:18+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 011
+[2026-12-13T13:58:45+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482790, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:45+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:45+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483709, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:45+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:45+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483901, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:45+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:45+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484048, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:45+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:45+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484067, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483999, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483817, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483468, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483072, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482769, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482385, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482191, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482073, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.481982, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.481874, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.481689, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.481616, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.481500, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.481718, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.481997, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482560, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483046, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483428, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:46+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483804, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484038, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484203, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484323, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484388, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484505, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484481, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484443, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484202, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483809, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483438, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483210, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482939, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482687, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482435, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482275, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482432, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482829, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483530, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484111, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484609, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:47+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:48+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484969, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:48+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:48+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.485275, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:48+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:48+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.485488, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:48+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:48+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.485613, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:48+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:48+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.485609, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:48+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:48+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.485160, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:48+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483584, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483045, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482754, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482618, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482541, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482893, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483139, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:49+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482937, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482778, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482718, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482686, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482647, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482666, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482615, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482592, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482577, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482554, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482539, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482473, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482457, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482424, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482540, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482663, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482614, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482614, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482560, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482460, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482448, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:50+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482400, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482421, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482480, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482502, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482518, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482529, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482555, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482569, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482605, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482631, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482633, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482627, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482627, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482633, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482710, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482774, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482899, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:51+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483093, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483083, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483091, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483084, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483081, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483077, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483081, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483078, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483019, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482724, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482459, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:52+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482691, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482823, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482909, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482943, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482954, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482963, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483019, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483050, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482880, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482678, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482673, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482968, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483246, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483235, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483234, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483288, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483063, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482888, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482763, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482688, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482751, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:53+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482693, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482606, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482611, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482591, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482542, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482541, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482539, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482549, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:54+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:56+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482529, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:56+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:56+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482529, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:56+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:56+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482529, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:56+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:56+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482521, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:56+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482497, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482359, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482390, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482341, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482203, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482327, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482477, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482549, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482577, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482721, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482786, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482763, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:58:57+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:00+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484128, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:00+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484095, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484068, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484099, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484194, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484228, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484387, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484483, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484466, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484522, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484648, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:01+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483283, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484539, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.485937, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488142, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.490310, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.491759, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.492520, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.492816, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.492863, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.492880, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.492883, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.492886, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.492885, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.492921, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.492393, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.491776, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.490888, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.490331, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.489698, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:09+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.489197, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488673, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488176, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.487813, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.487481, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.487130, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486992, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486880, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486897, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486785, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486746, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486726, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486723, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486722, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486722, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486722, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486722, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486723, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486722, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486723, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:10+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486722, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486722, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486722, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486687, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486618, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486709, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.487146, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.487719, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488101, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488418, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488648, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488817, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488813, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.489172, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.489216, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488975, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488880, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488667, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488294, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.487771, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:11+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.487206, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486740, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486208, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486138, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486190, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486123, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486229, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486137, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486123, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486152, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486225, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486172, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486120, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.485929, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.485522, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.485222, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484967, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484706, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484426, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484298, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:12+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484330, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484350, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484305, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484260, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484265, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484230, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483752, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483199, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483119, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482986, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482844, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482776, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482740, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482665, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482501, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482454, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482463, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482479, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482512, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482525, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:13+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482553, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482542, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482552, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482552, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482552, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482552, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482580, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482667, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482803, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.482877, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483061, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483481, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484848, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.486018, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.487019, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.487657, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.489156, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488825, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.489063, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488937, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:14+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:15+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488368, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:15+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:15+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488284, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:15+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:15+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488271, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:15+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:15+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488233, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:15+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:15+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.488242, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:15+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.483238, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.484050, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.485453, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.487938, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.491737, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.496198, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.496540, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.495119, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:23+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494659, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494594, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494598, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494662, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494666, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494668, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494669, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494534, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494497, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494539, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494525, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494649, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494565, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC debug] Hittype: 2, weaponid: 38, pZ: 10.820312, oZ: 11.494008, fX, fY, fZ: 0.000000, 0.000000, 0.000000
+[2026-12-13T13:59:24+0330] [Info] [Nex-AC] ID 0 Mashkook Mibashad. Dalil: 029 (1)
+[2026-12-13T13:59:29+0330] [Info] Persian<# 0 - 2.147.150.121> has been kicked.
+[2026-12-13T13:59:29+0330] [Info] [part] Persian has left the server (0:2)
+[2026-12-13T13:59:32+0330] [Info] [Pawn.RakNet] plugin unloaded
+[2026-12-13T13:59:32+0330] [Info] [Pawn.CMD] plugin unloaded
+[2026-12-13T13:59:32+0330] [Info]  
+[2026-12-13T13:59:32+0330] [Info] --------------------------------------
+[2026-12-13T13:59:32+0330] [Info]  Amare Anticheat Nex-AC
+[2026-12-13T13:59:32+0330] [Info]  Detected and prevented:
+[2026-12-13T13:59:32+0330] [Info]   309 Talash Baraye  Cheat
+[2026-12-13T13:59:32+0330] [Info]   0 Talash Baraye  Hack
+[2026-12-13T13:59:32+0330] [Info]   0 Talash Baraye Crash
+[2026-12-13T13:59:32+0330] [Info]   0 Talash Baraye Flood
+[2026-12-13T13:59:32+0330] [Info]   0 Talash Baraye Hamle
+[2026-12-13T13:59:32+0330] [Info]  309 Cheater Tashkhis Dade Va Mojazat Shod
+[2026-12-13T13:59:32+0330] [Info] --------------------------------------
+
+[2026-12-13T13:59:32+0330] [Info] 
+
+*** Streamer Plugin v2.9.6 by Incognito unloaded ***
+
+[2026-12-13T13:59:32+0330] [Info] plugin.mysql: Unloading plugin...
