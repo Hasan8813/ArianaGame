@@ -179,7 +179,7 @@ export default class CoverDecorationsPanel extends Component {
         <div className="PointSystemAdmin-coverCard-preview">{url && <img src={url} alt={name} />}</div>
         <div className="PointSystemAdmin-coverCard-meta">
           <strong>{name}</strong>
-          <small>{price} pts</small>
+          <small>{price} امتیاز</small>
           {!listed && <span className="PointSystemAdmin-tag">{app.translator.trans('ramon-point-system.admin.availability.unlisted_tag')}</span>}
           {maxClaims != null && (
             <span className="PointSystemAdmin-tag">

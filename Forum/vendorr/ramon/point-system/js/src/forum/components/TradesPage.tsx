@@ -141,7 +141,7 @@ export default class TradesPage extends Page {
           <div className="PointSystemTradesPage-row-side">
             <span className="muted">{t('your_side')}</span>
             <span>
-              {yourPoints > 0 ? `${Number(yourPoints).toLocaleString()} pts` : ''}{' '}
+              {yourPoints > 0 ? `${Number(yourPoints).toLocaleString()} امتیاز` : ''}{' '}
               {yourItems.length > 0 ? `+ ${yourItems.length} ${t('items_short')}` : ''}
               {yourPoints === 0 && yourItems.length === 0 ? <em>—</em> : ''}
             </span>
@@ -150,7 +150,7 @@ export default class TradesPage extends Page {
           <div className="PointSystemTradesPage-row-side">
             <span className="muted">{t('their_side')}</span>
             <span>
-              {theirPoints > 0 ? `${Number(theirPoints).toLocaleString()} pts` : ''}{' '}
+              {theirPoints > 0 ? `${Number(theirPoints).toLocaleString()} امتیاز` : ''}{' '}
               {theirItems.length > 0 ? `+ ${theirItems.length} ${t('items_short')}` : ''}
               {theirPoints === 0 && theirItems.length === 0 ? <em>—</em> : ''}
             </span>

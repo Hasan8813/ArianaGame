@@ -30,10 +30,10 @@ export default class TierClaimedNotification extends Notification {
 
   excerpt() {
     const data = this.attrs.notification.content() || {};
-    const pts = Number(data?.pointsRequired || 0);
-    return pts > 0
+    const امتیاز = Number(data?.pointsRequired || 0);
+    return امتیاز > 0
       ? app.translator.trans('ramon-point-system.forum.notifications.tier_excerpt', {
-          points: pts.toLocaleString(),
+          points: امتیاز.toLocaleString(),
         })
       : null;
   }

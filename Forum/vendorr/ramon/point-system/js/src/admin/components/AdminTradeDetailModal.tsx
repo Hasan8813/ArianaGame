@@ -124,7 +124,7 @@ export default class AdminTradeDetailModal extends Modal {
         </div>
         <div className="AdminTradeDetailModal-party-offer">
           <div className="AdminTradeDetailModal-party-points">
-            <i className="fas fa-coins" /> {Number(points || 0).toLocaleString()} pts
+            <i className="fas fa-coins" /> {Number(points || 0).toLocaleString()} امتیاز
           </div>
           {items.length === 0 ? (
             <p className="muted">{t('no_items')}</p>

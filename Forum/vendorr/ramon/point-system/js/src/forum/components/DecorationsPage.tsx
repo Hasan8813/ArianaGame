@@ -714,7 +714,7 @@ export default class DecorationsPage extends Page {
             )}
             <div className="PointSystemDecorations-previewHero-stats">
               <span className="PointSystemProfilePill">
-                <i className={currencyIcon} aria-hidden="true" /> {balance.toLocaleString()} pts
+                <i className={currencyIcon} aria-hidden="true" /> {balance.toLocaleString()} امتیاز
               </span>
             </div>
           </div>

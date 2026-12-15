@@ -151,7 +151,7 @@ export default class TitleDecorationsPanel extends Component {
                     <div>
                       <strong>{it.attribute('name')}</strong>
                     </div>
-                    <div className="helpText">{(it.attribute('price') || 0) + ' pts'}</div>
+                    <div className="helpText">{(it.attribute('price') || 0) + ' امتیاز'}</div>
                   </div>
                   <div className="PointSystemAdmin-card-actions">
                     <Button className="Button" onclick={() => this.toggle(it)}>

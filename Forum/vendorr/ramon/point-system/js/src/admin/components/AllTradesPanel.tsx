@@ -182,7 +182,7 @@ export default class AllTradesPanel extends Component {
         <td className="PointSystemAdmin-tradeOffer">
           <div>
             <span className="muted">{t('initiator_offer')}:</span>{' '}
-            {tr.initiatorPoints > 0 ? `${Number(tr.initiatorPoints).toLocaleString()} pts` : '—'}
+            {tr.initiatorPoints > 0 ? `${Number(tr.initiatorPoints).toLocaleString()} امتیاز` : '—'}
             {initiatorItems.length > 0 && (
               <span className="PointSystemAdmin-tag" style="margin-left:6px">
                 {initiatorItems.length} {t('items_short')}
@@ -191,7 +191,7 @@ export default class AllTradesPanel extends Component {
           </div>
           <div>
             <span className="muted">{t('recipient_offer')}:</span>{' '}
-            {tr.recipientPoints > 0 ? `${Number(tr.recipientPoints).toLocaleString()} pts` : '—'}
+            {tr.recipientPoints > 0 ? `${Number(tr.recipientPoints).toLocaleString()} امتیاز` : '—'}
             {recipientItems.length > 0 && (
               <span className="PointSystemAdmin-tag" style="margin-left:6px">
                 {recipientItems.length} {t('items_short')}

@@ -322,7 +322,7 @@ function pointsBadge(user: User): Mithril.Children {
   const balance = Number(user.attribute?.('pointBalance') ?? 0);
   const icon = (app.forum.attribute('pointSystem.currency_icon') as string) || 'fas fa-coins';
   return (
-    <span className="PointSystemPostBadge" title={balance.toLocaleString() + ' pts'}>
+    <span className="PointSystemPostBadge" title={balance.toLocaleString() + ' امتیاز'}>
       <i className={icon} aria-hidden="true" /> {balance.toLocaleString()}
     </span>
   );
@@ -791,7 +791,7 @@ function registerAvocadoProfileHooks(): void {
     iconEl.className = safeIcon;
     iconEl.setAttribute('aria-hidden', 'true');
     pill.appendChild(iconEl);
-    pill.appendChild(document.createTextNode(' ' + balance.toLocaleString() + ' pts'));
+    pill.appendChild(document.createTextNode(' ' + balance.toLocaleString() + ' امتیاز'));
     statsEl.appendChild(pill);
   };
 

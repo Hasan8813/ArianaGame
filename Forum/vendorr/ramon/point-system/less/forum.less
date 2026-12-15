@@ -317,6 +317,29 @@ body.ps-hide-badges-with-deco {
   // later sibling of our wrap, so it naturally renders above the frame.
 }
 
+
+/*
+ * Mobile avatar-frame alignment:
+ * On narrow screens the default 132% overlay can extend into the username
+ * column (especially with asymmetric frames). Keep the overlay inside the
+ * avatar's original square on phones; the avatar image itself is unchanged.
+ */
+@media @phone {
+  .ps-avatar-deco-wrap > .ps-avatar-deco {
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .AvocadoHome-replyCard-avatar .ps-avatar-deco-wrap > .ps-avatar-deco {
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+}
+
 // ─── Section nav (Shop + Decorations) ────────────────────────────────────────
 // Uses Flarum core's `.sideNav` infrastructure so we inherit the bottom-sheet
 // dropdown behaviour on `@phone` (defined in core/less/common/Dropdown.less)

@@ -190,7 +190,7 @@ export default class NameDecorationsPanel extends Component {
         <div className="PointSystemAdmin-decoCard-meta">
           <strong>{name}</strong>
           <small>
-            {app.translator.trans('ramon-point-system.admin.name.preset')}: {preset || '—'} · {price} pts
+            {app.translator.trans('ramon-point-system.admin.name.preset')}: {preset || '—'} · {price} امتیاز
           </small>
         </div>
         <div className="PointSystemAdmin-decoCard-actions">
