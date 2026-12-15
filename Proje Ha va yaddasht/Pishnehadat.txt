@@ -1,1 +1,0 @@
-1. Ezafe kardane ye rcon command baraye restart imene server va ezafeye update hameye biz ha ghabl az restart ba callbacke UpdateAllBizToDataBase();
