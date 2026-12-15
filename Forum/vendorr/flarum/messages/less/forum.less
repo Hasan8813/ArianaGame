@@ -1,0 +1,365 @@
+.MessagesPage {
+  padding-bottom: 0;
+}
+
+.MessagesPage-content {
+  --messages-page-gap: 32px;
+  display: flex;
+  gap: var(--messages-page-gap);
+
+  .Avatar {
+    --size: 40px;
+  }
+}
+
+.MessagesPage-sidebar {
+  flex-shrink: 0;
+  width: 100%;
+
+  .MessagesPage-content--onDialog & {
+    // margin-inline-start: calc(~"0px - 100% - var(--messages-page-gap)");
+    display: none;
+  }
+
+  @media @tablet-up {
+    width: 280px;
+
+    .MessagesPage-content--onDialog & {
+      // margin-inline-start: 0;
+      display: block;
+    }
+  }
+}
+
+.DialogSection {
+  flex-grow: 1;
+  min-width: 0;
+
+  @media @tablet-up {
+    padding-inline-start: 32px;
+  }
+
+  &-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--control-bg);
+
+    a {
+      color: var(--text-color);
+    }
+
+    &-actions {
+      margin-inline-start: auto;
+    }
+
+    &-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+  }
+}
+
+.MessageComposer-recipients {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--control-color);
+
+  .Avatar {
+    --size: 24px;
+  }
+
+  &-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 4px;
+  }
+}
+
+.DialogList-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  .Avatar {
+    --size: 42px;
+  }
+
+  .DialogDropdownList & {
+    gap: 0
+  }
+}
+
+.DialogListItem {
+  .CompactActions();
+  position: relative;
+
+  // Over the end of the title row, which leaves room for it.
+  &-actions {
+    position: absolute;
+    top: 10px;
+    inset-inline-end: 12px;
+  }
+
+  &--actions &-title {
+    padding-inline-end: 24px;
+  }
+
+  &-button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 10px 12px;
+    border-radius: var(--border-radius);
+
+    &:hover, &.active {
+      text-decoration: none;
+      background-color: var(--control-bg);
+
+      .DialogListItem-lastMessage {
+        color: var(--control-color);
+      }
+    }
+
+    .DialogDropdownList & {
+      border-radius: 0;
+    }
+  }
+
+  &-title {
+    font-weight: 500;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    white-space: nowrap;
+    align-items: center;
+
+    .username {
+      max-width: 56%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+
+  &-content {
+    overflow: hidden;
+    flex-grow: 1;
+  }
+
+  &-avatar {
+    flex-shrink: 0;
+    position: relative;
+
+    .Bubble {
+      top: -4px;
+      inset-inline-end: -4px;
+      inset-inline-start: unset;
+      height: 18px;
+      min-width: 18px;
+    }
+  }
+
+  &-lastMessage {
+    color: var(--muted-more-color);
+    font-size: 0.8rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  &--unread &-button:not(:hover) {
+    background-color: var(--control-body-bg-mix);
+  }
+
+  &--unread &-title {
+    font-weight: bold;
+  }
+
+  &--unread &-lastMessage {
+    color: var(--control-color);
+  }
+
+  time {
+    font-size: 11px;
+    line-height: 19px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--control-color);
+  }
+
+  .DialogDropdownList &-title {
+    justify-content: flex-start;
+    gap: 10px;
+  }
+}
+
+.Message {
+  padding-inline-end: 0;
+
+  .PostUser-badges {
+    margin-inline-start: -72px;
+  }
+}
+
+.MessageStream {
+  --avatar-column-width: 55px;
+  padding-inline-end: 0.5rem;
+  margin-inline-start: -32px;
+  padding-inline-start: 32px;
+  padding-bottom: 1px;
+  mask-image: linear-gradient(180deg, transparent 0%, var(--body-bg) 3%, var(--body-bg) 97%, transparent 100%);
+}
+
+.MessageStream, .DialogList {
+  --additional-gap: 52px;
+  max-height: calc(100vh - var(--header-height) - 140px - var(--additional-gap));
+  // The viewport as it is, under a phone browser's bars.
+  max-height: calc(100dvh - var(--header-height) - 140px - var(--additional-gap));
+  overflow: auto;
+
+  @media @tablet-up {
+    --additional-gap: 235px;
+  }
+}
+
+.MessageStream .ReplyPlaceholder {
+  margin-bottom: 24px;
+}
+
+.DialogSection-header-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.DialogSection-header-info-title {
+  display: flex;
+  flex-direction: column;
+}
+
+.DialogSection-header-info-helperText {
+  font-size: 0.8rem;
+  font-weight: normal;
+  color: var(--control-color);
+}
+
+.DialogSection-back {
+  display: flex;
+
+  @media @tablet-up {
+    display: none;
+  }
+}
+
+.DialogList-loadMore {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.DetailsModal-infoGroups {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.DetailsModal-info {
+  &-title {
+    text-transform: uppercase;
+    font-weight: bold;
+    color: var(--muted-more-color);
+    margin-bottom: 8px;
+  }
+
+  &-content {
+    color: var(--control-color);
+  }
+}
+
+.DetailsModal-recipient {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  .Avatar {
+    --size: 38px;
+  }
+
+  a {
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: bold;
+  }
+}
+
+.DetailsModal-recipients-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+// A private message in the global search results, laid out like a user result.
+// Under .Dropdown-menu, to outrank its `> li > a` item styles.
+.Dropdown-menu > .MessageSearchResult {
+  margin: 0 -16px;
+
+  > a {
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 15px;
+    border-radius: 0;
+  }
+
+  .Avatar {
+    --size: 36px;
+    flex-shrink: 0;
+  }
+}
+
+.MessageSearchResult {
+  &-text {
+    flex-grow: 1;
+    min-width: 0;
+  }
+
+  &-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    font-weight: bold;
+
+    time {
+      flex-shrink: 0;
+      font-weight: normal;
+      font-size: 12px;
+      color: var(--muted-color);
+    }
+  }
+
+  // Kept to one line, cut short when a name is too long for it.
+  &-conversation {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  // Dropdown items don't wrap; the excerpt does, as a post's does.
+  &-excerpt {
+    margin-top: 2px;
+    white-space: normal;
+    word-break: break-word;
+    font-size: 12px;
+    line-height: 1.5em;
+    color: var(--muted-color);
+  }
+}
