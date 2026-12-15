@@ -37,13 +37,13 @@ CREATE TABLE IF NOT EXISTS `access_tokens` (
   CONSTRAINT `access_tokens_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB AUTO_INCREMENT=21 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Dumping data for table flarum.access_tokens: ~5 rows (approximately)
+-- Dumping data for table flarum.access_tokens: ~4 rows (approximately)
 INSERT INTO `access_tokens` (`id`, `token`, `user_id`, `last_activity_at`, `created_at`, `type`, `title`, `last_ip_address`, `last_user_agent`) VALUES
 	(9, 'zSGHFuOIQd0MrXcCOk0G1WhcnUXNPNe4PLKrklrZ', 1, '2026-12-14 18:21:26', '2026-12-14 13:58:24', 'session_remember', NULL, '18.221.71.214', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0'),
 	(11, '2lkepIOvPLoBuvU6GYAO2U7wMf8usKx7ozFFnrEn', 3, '2026-12-14 16:16:29', '2026-12-14 16:09:33', 'session_remember', NULL, '2.147.33.16', 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'),
 	(16, 'YLA1K7povDBsen4UO1t6YTpLwNnGxyIw27Tq2BXa', 1, '2026-12-15 15:40:54', '2026-12-15 13:26:08', 'session', NULL, '52.14.30.5', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0'),
 	(19, '9phwaLr2tafO1ZrBK9MSkdTxdAzYtCxwzgXxToRC', 4, '2026-12-15 14:53:28', '2026-12-15 14:53:28', 'session', NULL, '2.147.56.246', 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36 EdgA/157.0.0.0'),
-	(20, 'tlSeX7lcxEZX6mESbeuCAIwW01DMi8xSMirQXzLD', 1, '2026-12-15 15:39:38', '2026-12-15 15:31:16', 'session', NULL, '2.147.56.246', 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36');
+	(20, 'tlSeX7lcxEZX6mESbeuCAIwW01DMi8xSMirQXzLD', 1, '2026-12-15 17:03:55', '2026-12-15 15:31:16', 'session', NULL, '2.147.56.246', 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36');
 
 -- Dumping structure for table flarum.api_keys
 CREATE TABLE IF NOT EXISTS `api_keys` (
@@ -1029,7 +1029,7 @@ CREATE TABLE IF NOT EXISTS `canela_user_visits` (
   CONSTRAINT `canela_user_visits_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Dumping data for table flarum.canela_user_visits: ~1 rows (approximately)
+-- Dumping data for table flarum.canela_user_visits: ~0 rows (approximately)
 INSERT INTO `canela_user_visits` (`id`, `user_id`, `visited_at`, `posts_read`, `time_read`, `mobile`) VALUES
 	(1, 1, '2026-12-15', 0, 0, 0);
 
@@ -1104,7 +1104,7 @@ CREATE TABLE IF NOT EXISTS `dialog_messages` (
   CONSTRAINT `dialog_messages_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Dumping data for table flarum.dialog_messages: ~4 rows (approximately)
+-- Dumping data for table flarum.dialog_messages: ~5 rows (approximately)
 INSERT INTO `dialog_messages` (`id`, `dialog_id`, `user_id`, `content`, `number`, `created_at`, `updated_at`, `ip_address`) VALUES
 	(1, 1, NULL, '<t><p>سلامممممممم</p></t>', 1, '2026-12-14 09:05:16', '2026-12-14 10:18:29', '2.147.234.47'),
 	(3, 2, 3, '<t><p>ای کاش رفاقت ژاپنی بود</p></t>', 2, '2026-12-14 12:42:32', '2026-12-14 12:42:32', '2.147.33.16'),
@@ -1193,7 +1193,7 @@ CREATE TABLE IF NOT EXISTS `discussion_user` (
   CONSTRAINT `discussion_user_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Dumping data for table flarum.discussion_user: ~1 rows (approximately)
+-- Dumping data for table flarum.discussion_user: ~0 rows (approximately)
 INSERT INTO `discussion_user` (`user_id`, `discussion_id`, `last_read_at`, `last_read_post_number`, `subscription`, `canela_marked_unread_at`) VALUES
 	(1, 13, '2026-12-15 15:40:09', 1, NULL, NULL);
 
@@ -1290,7 +1290,7 @@ CREATE TABLE IF NOT EXISTS `group_permission` (
   CONSTRAINT `group_permission_group_id_foreign` FOREIGN KEY (`group_id`) REFERENCES `groups` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Dumping data for table flarum.group_permission: ~20 rows (approximately)
+-- Dumping data for table flarum.group_permission: ~19 rows (approximately)
 INSERT INTO `group_permission` (`group_id`, `permission`, `created_at`) VALUES
 	(2, 'ernestdefoe-lobby.viewOnline', '2026-12-15 07:54:11'),
 	(2, 'user.viewCustomPage', '2026-12-15 14:07:24'),
@@ -1375,7 +1375,7 @@ CREATE TABLE IF NOT EXISTS `migrations` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=286 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Dumping data for table flarum.migrations: ~254 rows (approximately)
+-- Dumping data for table flarum.migrations: ~242 rows (approximately)
 INSERT INTO `migrations` (`id`, `migration`, `extension`) VALUES
 	(1, '2015_02_24_000000_create_access_tokens_table', NULL),
 	(2, '2015_02_24_000000_create_api_keys_table', NULL),
@@ -1943,7 +1943,7 @@ CREATE TABLE IF NOT EXISTS `point_system_user_points` (
   CONSTRAINT `point_system_user_points_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Dumping data for table flarum.point_system_user_points: ~1 rows (approximately)
+-- Dumping data for table flarum.point_system_user_points: ~0 rows (approximately)
 INSERT INTO `point_system_user_points` (`id`, `user_id`, `balance`, `lifetime`, `current_avatar_decoration_id`, `current_name_decoration_id`, `current_cover_decoration_id`, `current_title_decoration_id`, `current_post_hl_decoration_id`, `last_daily_bonus_at`, `created_at`, `updated_at`) VALUES
 	(1, 1, 2000, 2000, NULL, NULL, NULL, NULL, NULL, '2026-12-15 12:01:16', NULL, NULL);
 
@@ -2112,7 +2112,7 @@ CREATE TABLE IF NOT EXISTS `settings` (
   PRIMARY KEY (`key`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Dumping data for table flarum.settings: ~96 rows (approximately)
+-- Dumping data for table flarum.settings: ~93 rows (approximately)
 INSERT INTO `settings` (`key`, `value`) VALUES
 	('allow_hide_own_posts', 'reply'),
 	('allow_post_editing', 'reply'),
@@ -2287,7 +2287,7 @@ CREATE TABLE IF NOT EXISTS `unsubscribe_tokens` (
   CONSTRAINT `unsubscribe_tokens_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Dumping data for table flarum.unsubscribe_tokens: ~7 rows (approximately)
+-- Dumping data for table flarum.unsubscribe_tokens: ~6 rows (approximately)
 INSERT INTO `unsubscribe_tokens` (`id`, `user_id`, `email_type`, `token`, `unsubscribed_at`, `created_at`, `updated_at`) VALUES
 	(1, 1, 'messageReceived', 'ekDNVxIEIeqDMODTRn09yX5hhjLOswWiwSR10SYO1KMycuOIgGJDZRejMlyE', NULL, '2026-12-14 09:05:16', NULL),
 	(2, 3, 'messageReceived', 'YX92Qy2kY5VVEjbzVerUYgrn6B387HnHdeHrwRzpCBLWVzdD2RxcmzBx5FPi', NULL, '2026-12-14 12:41:41', NULL),
@@ -2344,7 +2344,7 @@ CREATE TABLE IF NOT EXISTS `users` (
 
 -- Dumping data for table flarum.users: ~3 rows (approximately)
 INSERT INTO `users` (`id`, `username`, `email`, `is_email_confirmed`, `password`, `avatar_url`, `has_avatar_2x`, `has_avatar_3x`, `joined_at`, `last_seen_at`, `marked_all_as_read_at`, `read_notifications_at`, `discussion_count`, `comment_count`, `preferences`, `read_flags_at`, `suspended_until`, `suspend_reason`, `suspend_message`, `canela_bio`, `canela_location`, `canela_website`, `canela_title`, `canela_status_emoji`, `canela_status_text`, `canela_status_until`, `canela_cover_url`, `canela_card_bg_url`, `canela_birthday`, `canela_trust_level`, `canela_trust_level_locked`, `canela_trust_level_at`) VALUES
-	(1, 'Mohamad', 'arianagameserver@gmail.com', 1, '$2y$12$8pg/5A0CPZWhLZ7/uVUyA.qFbXaN76SP3d6wvGZbFV9nNfbw//30C', 'dF4cPWFYDBoX1oTI.webp', 1, 1, '2026-12-14 08:35:56', '2026-12-15 15:39:14', '2026-12-15 07:48:13', '2026-12-15 13:17:05', 1, 1, '{"followAfterReply":false,"followAfterCreate":false,"flarum-subscriptions.notify_for_all_posts":false,"duskSky":"night","notify_discussionRenamed_alert":true,"notify_postMentioned_alert":true,"notify_postMentioned_email":false,"notify_userMentioned_alert":true,"notify_userMentioned_email":false,"notify_groupMentioned_alert":true,"notify_groupMentioned_email":false,"notify_userSuspended_alert":true,"notify_userSuspended_email":true,"notify_userUnsuspended_alert":true,"notify_userUnsuspended_email":true,"notify_newPost_alert":true,"notify_newPost_email":true,"notify_messageReceived_email":true,"notify_discussionLocked_alert":true,"notify_postLiked_alert":false,"discloseOnline":true,"indexProfile":true,"locale":null,"colorScheme":"auto","hapticFeedback":true}', '2026-12-15 14:56:17', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 0, 0, NULL),
+	(1, 'Mohamad', 'arianagameserver@gmail.com', 1, '$2y$12$8pg/5A0CPZWhLZ7/uVUyA.qFbXaN76SP3d6wvGZbFV9nNfbw//30C', 'dF4cPWFYDBoX1oTI.webp', 1, 1, '2026-12-14 08:35:56', '2026-12-15 17:03:54', '2026-12-15 07:48:13', '2026-12-15 13:17:05', 1, 1, '{"followAfterReply":false,"followAfterCreate":false,"flarum-subscriptions.notify_for_all_posts":false,"duskSky":"night","notify_discussionRenamed_alert":true,"notify_postMentioned_alert":true,"notify_postMentioned_email":false,"notify_userMentioned_alert":true,"notify_userMentioned_email":false,"notify_groupMentioned_alert":true,"notify_groupMentioned_email":false,"notify_userSuspended_alert":true,"notify_userSuspended_email":true,"notify_userUnsuspended_alert":true,"notify_userUnsuspended_email":true,"notify_newPost_alert":true,"notify_newPost_email":true,"notify_messageReceived_email":true,"notify_discussionLocked_alert":true,"notify_postLiked_alert":false,"discloseOnline":true,"indexProfile":true,"locale":null,"colorScheme":"auto","hapticFeedback":true}', '2026-12-15 14:56:17', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 0, 0, NULL),
 	(3, 'Hossein', 'mahdi98276@gmail.com', 1, '$2y$12$L1sGSb8MVsQA0T7Uxjujzeax1awt5xPF8RQSn7.2ETesOy7ttOAEm', NULL, 0, 0, '2026-12-14 16:09:31', '2026-12-14 16:15:35', NULL, '2026-12-14 16:17:17', 0, 0, NULL, NULL, '2038-01-01 00:00:00', 'الکی', 'توف تو روت', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 0, 0, NULL),
 	(4, 'Hasan', 'mohamadhasanabolgazi@gmail.com', 1, '$2y$12$S8pVhtavpQ.KZUMamFp8U.IwpfEktS3HzQtwAJQ2NZ3x0i6a7Pa5W', NULL, 0, 0, '2026-12-15 14:52:46', '2026-12-15 15:30:41', NULL, NULL, 0, 0, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 0, 0, NULL);
 
