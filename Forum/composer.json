@@ -44,7 +44,9 @@
         "flarum/sticky": "*",
         "flarum/subscriptions": "*",
         "flarum/suspend": "*",
-        "flarum/tags": "*"
+        "flarum/tags": "*",
+        "linkrobins/badge-labels": "^2.3",
+        "ramon/point-system": "2.0.6"
     },
     "config": {
         "preferred-install": "dist",
