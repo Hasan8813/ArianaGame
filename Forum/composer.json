@@ -21,6 +21,8 @@
         "docs": "https://docs.flarum.org/"
     },
     "require": {
+        "ernestdefoe/duskline": "^1.0",
+        "ernestdefoe/tag-covers": "^1.2",
         "flarum-lang/persian": "^2.0",
         "flarum/approval": "*",
         "flarum/audit": "*",
@@ -31,7 +33,6 @@
         "flarum/extension-manager": "*",
         "flarum/flags": "*",
         "flarum/gdpr": "*",
-        "flarum/lang-english": "*",
         "flarum/likes": "*",
         "flarum/lock": "*",
         "flarum/markdown": "*",
@@ -43,8 +44,7 @@
         "flarum/sticky": "*",
         "flarum/subscriptions": "*",
         "flarum/suspend": "*",
-        "flarum/tags": "*",
-        "fof/badges": "^2.0"
+        "flarum/tags": "*"
     },
     "config": {
         "preferred-install": "dist",
