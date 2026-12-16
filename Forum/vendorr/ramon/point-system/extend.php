@@ -100,6 +100,8 @@ return [
         ->delete('/point-system/cover-decoration/{id}', 'pointSystem.coverDeco.delete', Controller\DeleteCoverDecorationController::class)
         ->post('/point-system/award', 'pointSystem.award', Controller\ManualAwardController::class)
         ->post('/point-system/grant', 'pointSystem.grant', Controller\GrantItemController::class)
+        ->post('/point-system/revoke', 'pointSystem.revoke', Controller\RevokeItemController::class)
+        ->get('/point-system/inventory', 'pointSystem.inventory', Controller\ListUserInventoryController::class)
         // ── Trades ──────────────────────────────────────────────────────
         ->get('/point-system/trades', 'pointSystem.trades.list', Controller\ListTradesController::class)
         ->post('/point-system/trades', 'pointSystem.trades.open', Controller\OpenTradeController::class)
@@ -156,7 +158,7 @@ return [
         ->default('point-system.points_per_like_given', 1)
         ->default('point-system.points_per_registration', 50)
         ->default('point-system.daily_login_bonus', 5)
-        ->default('point-system.currency_name', 'امتیاز')
+        ->default('point-system.currency_name', 'Points')
         ->default('point-system.currency_icon', 'fas fa-coins')
         ->default('point-system.show_in_post_header', true)
         ->default('point-system.show_in_user_profile', true)

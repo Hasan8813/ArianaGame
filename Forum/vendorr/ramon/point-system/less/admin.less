@@ -1061,9 +1061,16 @@
   }
 }
 
-
-/* Persian currency label readability */
-.PointSystemAdmin-decoCard-meta small,
-.PointSystemAdmin-card-body .helpText {
-  color: var(--muted-color, #6b7280) !important;
+/* Currency values use the same warm yellow accent in administration. */
+.PointSystemAdmin .helpText,
+.PointSystemAdmin .PointSystem-currency,
+.PointSystemAdmin-decoCard-meta small {
+  --point-system-currency-color: #ffd54f;
 }
+.PointSystemAdmin-decoCard-meta small { color: #ffd54f; }
+
+
+/* Ensure currency labels and numeric values stay readable in the admin UI. */
+.PointSystemAdmin .PointSystem-currency, .PointSystemAdmin .PointSystem-currency *,
+.PointSystemAdmin .PointSystemPoints, .PointSystemAdmin .PointSystemPoints *,
+.PointSystemAdmin-decoCard-meta small { color: #FFD54F !important; }

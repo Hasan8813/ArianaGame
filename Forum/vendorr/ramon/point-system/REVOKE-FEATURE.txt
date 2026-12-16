@@ -1,0 +1,15 @@
+Point System custom changes
+- Adds POST /api/point-system/revoke, protected by pointSystem.manage on the server.
+- Admin UI adds Revoke buttons to all five decoration management panels.
+- Supports mode=one and mode=all.
+- Clears the equipped slot only when the user's last copy is removed.
+- Does not change user points/balance.
+- Visible currency suffixes changed from pts to امتیاز in source; styles use yellow #FFD54F.
+
+After replacing the extension files, rebuild frontend assets from the extension directory:
+  cd js
+  npm ci
+  npm run build
+Then clear Flarum cache:
+  php flarum cache:clear
+Back up database and extension directory before deployment.

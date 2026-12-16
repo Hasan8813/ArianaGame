@@ -5,6 +5,7 @@ import Button from 'flarum/common/components/Button';
 import LoadingIndicator from 'flarum/common/components/LoadingIndicator';
 import AvailabilityInputs from './AvailabilityInputs';
 import GrantItemModal from './GrantItemModal';
+import RevokeItemModal from './RevokeItemModal';
 
 const EMPTY_AVAILABILITY = () => ({
   maxClaims: null as number | null,
@@ -216,6 +217,8 @@ export default class NameDecorationsPanel extends Component {
           <Button className="Button Button--danger" onclick={() => this.remove(deco)}>
             <i className="fas fa-trash" />
           </Button>
+          <Button className="Button Button--danger" onclick={() => app.modal.show(RevokeItemModal, { itemType: 'name_decoration', itemId: deco.id(), itemLabel: name, onRevoked: () => this.load() })}><i className="fas fa-undo" /> پس‌گرفتن</Button>
+
         </div>
       </div>
     );

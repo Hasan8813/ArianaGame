@@ -228,6 +228,7 @@ ramon-point-system:
       manual: "اعطا / کسر امتیاز"
       submissions: "درخواست‌های در انتظار بررسی"
       all_trades: "همه معاملات"
+      inventory: "موجودی کاربران"
     cover:
       title: "کاورهای پروفایل"
       help: "بنرهای پروفایل قابل خرید از فروشگاه. از فرمت‌های ثابت و متحرک PNG، JPG، GIF، WebP و APNG پشتیبانی می‌شود."

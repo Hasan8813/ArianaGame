@@ -5,6 +5,7 @@ import Button from 'flarum/common/components/Button';
 import LoadingIndicator from 'flarum/common/components/LoadingIndicator';
 import AvailabilityInputs from './AvailabilityInputs';
 import GrantItemModal from './GrantItemModal';
+import RevokeItemModal from './RevokeItemModal';
 
 const SOURCE_FILE = 'file';
 const SOURCE_URL = 'url';
@@ -179,7 +180,7 @@ export default class CoverDecorationsPanel extends Component {
         <div className="PointSystemAdmin-coverCard-preview">{url && <img src={url} alt={name} />}</div>
         <div className="PointSystemAdmin-coverCard-meta">
           <strong>{name}</strong>
-          <small>{price} امتیاز</small>
+          <small>{price} pts</small>
           {!listed && <span className="PointSystemAdmin-tag">{app.translator.trans('ramon-point-system.admin.availability.unlisted_tag')}</span>}
           {maxClaims != null && (
             <span className="PointSystemAdmin-tag">
@@ -206,6 +207,9 @@ export default class CoverDecorationsPanel extends Component {
             }
           >
             <i className="fas fa-gift" /> {app.translator.trans('ramon-point-system.admin.grant.action_button')}
+          </Button>
+          <Button className="Button Button--danger" onclick={() => app.modal.show(RevokeItemModal, { itemType: 'cover_decoration', itemId: deco.id(), itemLabel: name, onRevoked: () => this.load() })}>
+            <i className="fas fa-undo" /> پس‌گرفتن
           </Button>
           <Button className="Button Button--danger" onclick={() => this.remove(id)}>
             <i className="fas fa-trash" />
