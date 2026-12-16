@@ -1,7 +1,0 @@
-.phpunit.result.cache
-phpunit.xml
-reports
-sandbox
-vendor
-composer.lock
-.python-version
