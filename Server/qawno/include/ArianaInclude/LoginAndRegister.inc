@@ -414,6 +414,12 @@ public OnPlayerRegistered(playerid, Token){
     StopAudioStreamForPlayer(playerid);
     TogglePlayerSpectating(playerid, false);
     SetPlayerPID(playerid, cache_insert_id());
+    SetPlayerPshownameTD(playerid, 1);
+    SetPlayerPshowgoldTD(playerid, 1);
+    SetPlayerPshowlevelxpTD(playerid, 1);
+    SetPlayerPshowtimeTD(playerid, 1);
+    SetPlayerPshowsafezone(playerid, 0);
+    UpdateAllTD(playerid, Token);
     SpawnPlayer(playerid);
     SetFixCamera(playerid, Token);
     SetPlayerPmoney(playerid, 500);
@@ -430,13 +436,7 @@ public OnPlayerRegistered(playerid, Token){
 	CheckPremium(playerid, Token);
     ResetPlayerMoney(playerid);
     GivePlayerMoney(playerid, GetPlayerPmoney(playerid));
-    UpdateAllTD(playerid, Token);
     SetPlayerStartTimePlay(playerid, GetTickCount());
-    SetPlayerPshownameTD(playerid, 1);
-    SetPlayerPshowgoldTD(playerid, 1);
-    SetPlayerPshowlevelxpTD(playerid, 1);
-    SetPlayerPshowtimeTD(playerid, 1);
-    SetPlayerPshowsafezone(playerid, 0);
     return 1;
 }forward TimerPasswordForLogin(playerid, Token);
 public TimerPasswordForLogin(playerid, Token){

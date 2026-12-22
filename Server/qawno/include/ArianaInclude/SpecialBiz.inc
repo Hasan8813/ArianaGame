@@ -477,3 +477,16 @@ SetDialogList(DIALOGID_BUYARMOUR){
     BizFlagUpdate(BI);
     return ResetShowingDialog(playerid);
 }
+
+stock UpdatePlayerAllBizName(playerid){//Harja ke esme bazikon taghir bokone bayad estefade beshe
+    new BizNum = CheckPlayerNumberOfBiz(playerid);
+    if(BizNum == 0) return 0;
+    GetNameP(playerid)
+    for(new i; i < BizNum; i++){
+        new BI = GetPlayerBizIndexID(playerid, i+1);
+        if(BI == -1) return 0;
+        format(BizOwnerName[BI], 25, "%s", Name);
+        UpdateBizLabel(BI);
+        BizFlagUpdate(BI);
+    }return 1;
+}
