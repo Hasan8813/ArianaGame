@@ -5,4 +5,4 @@ VS Code
 https://code.visualstudio.com/download
 
 Xampp
-https://www.apachefriends.org/download_success.html
+https://sourceforge.net/projects/xampp/files/latest/download
