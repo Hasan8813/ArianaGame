@@ -56,7 +56,7 @@ new Iterator:PlayerInSafeZone<MAX_PLAYERS>;
 #define 								SendEmailLink 								"http://127.0.0.1/Email/send1.php"
 #define 								SendEmailLink2 								"http://127.0.0.1/Email/send2.php"
 
-#define 								MUSIC_WELCOME 								"http://3.146.65.77/ArianaGame.mp3"
+#define 								MUSIC_WELCOME 								"http://100.77.242.121/ArianaGame.mp3"
 
 //Timer baraye login ke age tu in time password ro nazane kick mishe
 #define 								TimeForLogin 								45000
