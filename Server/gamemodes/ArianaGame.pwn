@@ -46,6 +46,7 @@
 #include 								<ArianaInclude/WeaponLic.inc>//Systeme teste lic weapon
 #include 								<ArianaInclude/SystemeExam.inc>//Systeme exam
 #include 								<ArianaInclude/SpecialBiz.inc>//Systeme biz ha
+#include 								<ArianaInclude/House.inc>//Systeme house ha
 #include 								<ArianaInclude/ResetTimePlayMon.inc>//Reset kardane time mahane bazikonan
 // 									**************************************** 							//
 
