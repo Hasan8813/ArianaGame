@@ -553,29 +553,13 @@ CMD:goto(playerid, params[]){
 	SendClientMessage(gid, -1, "%s goto kard roooottttttt", Name);
 	return 1;
 }
-/*
-#define SETTING_AUTOLOGIN (1 << 0)
-#define SETTING_SHOWSAFEZONE (1 << 1)
-#define SETTING_SHOWNAMETD (1 << 2)
-new PlayerSettings[MAX_PLAYERS];
-
-CMD:ch(playerid){
-	SendClientMessage(playerid, -1, "A: %s{FFFFFF}, B: %s{FFFFFF}, C: %s{FFFFFF}, %d", (PlayerSettings[playerid] & SETTING_AUTOLOGIN) ? "{00FF00}On" : "{FF0000}Off", (PlayerSettings[playerid] & SETTING_SHOWSAFEZONE) ? "{00FF00}On" : "{FF0000}Off", (PlayerSettings[playerid] & SETTING_SHOWNAMETD) ? "{00FF00}On" : "{FF0000}Off", PlayerSettings[playerid]);
-	return 1;
-}
-CMD:a(playerid){
-	PlayerSettings[playerid] ^= SETTING_AUTOLOGIN;
-	return 1;
-}CMD:b(playerid){
-	PlayerSettings[playerid] ^= SETTING_SHOWSAFEZONE;
-	return 1;
-}CMD:c(playerid){
-	PlayerSettings[playerid] ^= SETTING_SHOWNAMETD;
-	return 1;
-}*/
 CMD:armour(playerid, params[]){
 	new dda;
 	if(sscanf(params, "d", dda)) return 1;
 	SetPlayerArmour(playerid, dda);
+	return 1;
+}
+CMD:test(playerid){
+	SendClientMessage(playerid, -1, "Hello World");
 	return 1;
 }

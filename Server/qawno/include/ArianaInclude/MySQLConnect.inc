@@ -107,7 +107,7 @@ stock MySQLConnectAndLogAndCreateTable(){
     		Code VARCHAR(6) NOT NULL,\
     		CreatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\
     		ExpireAt TIMESTAMP NOT NULL\
-		);")
+		);");
 		mysql_tquery(sql, "CREATE TABLE IF NOT EXISTS Temporary_Ban (\
     		id INT AUTO_INCREMENT PRIMARY KEY,\
     		PlayerName VARCHAR(24) NOT NULL,\

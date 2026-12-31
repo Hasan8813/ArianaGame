@@ -1,0 +1,8 @@
+[12:51:48] INSERT IGNORE INTO server_settings (name, value) VALUES ('MonthSettings', 202612)
+[12:51:48] INSERT IGNORE INTO server_settings (name, value) VALUES ('MonthBizDone', 0)
+[12:51:48] SELECT value FROM server_settings WHERE name = 'MonthSettings'
+[12:51:48] SELECT bid, x, y, z, a, tx, ty, tz, ta, intid, mapicon, type, bname, stanprice, reqlevel, owner_pid, owner_name, bizfsprice, bizfund, bizprods, bizprodsmax FROM biz ORDER by bid
+[13:52:40] INSERT IGNORE INTO server_settings (name, value) VALUES ('MonthSettings', 202612)
+[13:52:40] INSERT IGNORE INTO server_settings (name, value) VALUES ('MonthBizDone', 0)
+[13:52:40] SELECT value FROM server_settings WHERE name = 'MonthSettings'
+[13:52:40] SELECT bid, x, y, z, a, tx, ty, tz, ta, intid, mapicon, type, bname, stanprice, reqlevel, owner_pid, owner_name, bizfsprice, bizfund, bizprods, bizprodsmax FROM biz ORDER by bid
