@@ -7,8 +7,6 @@ new BizID[MAX_BIZ], BizType[MAX_BIZ], BizName[MAX_BIZ][41], Text3D:BizLabel[MAX_
 
 new Iterator:Bizs<MAX_BIZ>;
 
-#define BIZ_TYPE_GUNSHOP 1
-
 stock BizFlagUpdate(Biz){
     if(Iter_Contains(Bizs, Biz)) return 1;
     Iter_Add(Bizs, Biz);

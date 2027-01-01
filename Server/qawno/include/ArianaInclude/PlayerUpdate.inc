@@ -38,7 +38,6 @@ public UpdatePlayerData(){
             pWanted = %d, pJobId = %d, pSaveSeq = %d WHERE pid = %d AND pSaveSeq < %d -- PID:%d:%d", GetPlayerPmoney(PL), GetPlayerPbank(PL), GetPlayerPgold(PL), GetPlayerPlevel(PL), GetPlayerPXP(PL), GetPlayerPmonthtimeplay(PL), GetPlayerPtimeplay(PL), GetPlayerPtimeplaymin(PL), GetPlayerPlanguage(PL), GetPlayerPshownameTD(PL), GetPlayerPshowgoldTD(PL), GetPlayerPshowlevelxpTD(PL), GetPlayerPshowtimeTD(PL), GetPlayerPshowsafezone(PL), GetPlayerPsex(PL), GetPlayerPAutoLogin(PL), GetPlayerPdrivlic(PL), GetPlayerPflylic(PL), GetPlayerPsailinglic(PL), GetPlayerPweaponlic(PL), GetPlayerPwanted(PL), GetPlayerPjob(PL), SaveSeq[PL], GetPlayerPID(PL), SaveSeq[PL], PL, TK);
         mysql_pquery(sql, query, "UpdateDataCallback", "iii", PL, VersionUpdate[PL], TK);
         Querys++;
-        SendClientMessage(PL, -1, "Updated!");
     }return 1;
 }forward UpdateDataCallback(playerid, Version, Token); 
 public UpdateDataCallback(playerid, Version, Token){

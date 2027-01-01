@@ -225,6 +225,14 @@ stock CheckWepLicForAddToList(playerid){
 
 
 #define                                 MAX_BIZ                            500
+#define                                 MAX_HOUSE                                500
+
+
+
+//                                      Place Type                                 //
+#define TYPE_HOUSE 0
+#define BIZ_TYPE_GUNSHOP 1
+//*********************************************************************************//
 
 
 

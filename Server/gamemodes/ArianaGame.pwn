@@ -82,6 +82,7 @@ public OnGameModeInit(){
 	StartTimerUpdateData();
 	LoadAllZoneArea();//Sakhte zone(Mantaghe ha) mesle area69 ke vaghti beri tush ekhtar migiri
 	LoadAllBiz();//Load kardane hameye special biz ha
+    LoadAllHouse();//Load kardane hameye khune ha
 	LoadWeaponLicSystem();//Load Systeme weapon lic
 	SetTimer("RefreshDataBase", 60000, true);//Recresh data base mesle time premium ha
 	//StartRefreshGoldPrice();//Start gheymat gozari bar asase gheymate lahzeyiye tala
@@ -557,9 +558,5 @@ CMD:armour(playerid, params[]){
 	new dda;
 	if(sscanf(params, "d", dda)) return 1;
 	SetPlayerArmour(playerid, dda);
-	return 1;
-}
-CMD:test(playerid){
-	SendClientMessage(playerid, -1, "Hello World");
 	return 1;
 }

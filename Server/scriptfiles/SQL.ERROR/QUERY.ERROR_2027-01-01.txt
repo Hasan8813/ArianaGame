@@ -1,0 +1,17 @@
+[11:24:36] RefreshPremiumTimes: UPDATE users SET pPer = 0 WHERE pPer <= NOW()
+[11:25:35] BizUpdated: UPDATE biz SET bname = 'LV GUNSHOP', owner_name = 'Mohamad', bizfsprice = 0, bizfund = 390, bizprods = 497 WHERE bid = 2
+[11:25:35] UpdateData: UPDATE users SET pMoney = 46332473, pBank = 0, pGold = 0, pLevel = 10, pXP = 2, pMonthTimePlay = 0, pTimeplay = 20, pTimeplaymin = 2920, pLang = 1, pShowNameTD = 1, pShowGoldTD = 1, pShowLevelXpTD = 1, pShowTimeTD = 1, pShowSafeZone[11:25:36] RefreshPremiumTimes: UPDATE users SET pPer = 0 WHERE pPer <= NOW()
+[11:25:36] UpdateDataDisconnect: UPDATE users SET pMoney = 46332473, pBank = 0, pGold = 0, pLevel = 10, pXP = 2, pMonthTimePlay = 0, pTimeplay = 20, pTimeplaymin = 3093, pLang = 1, pShowNameTD = 1, pShowGoldTD = 1, pShowLevelXpTD = 1, pShowTimeTD = 1, pSh[11:25:45] BizUpdated: UPDATE biz SET bname = 'LV GUNSHOP', owner_name = 'Mohamad', bizfsprice = 0, bizfund = 390, bizprods = 497 WHERE bid = 2
+[11:25:55] BizUpdated: UPDATE biz SET bname = 'LV GUNSHOP', owner_name = 'Mohamad', bizfsprice = 0, bizfund = 390, bizprods = 497 WHERE bid = 2
+[11:26:01] TempBan: SELECT Reason, ExpireAt FROM Temporary_Ban WHERE PlayerName = 'Mohamad' AND gpci = 'ED40ED0E8089CC44C08EE9580F4C8C44EE8EE990' LIMIT 1 -- PID:0:2
+[11:26:05] BizUpdated: UPDATE biz SET bname = 'LV GUNSHOP', owner_name = 'Mohamad', bizfsprice = 0, bizfund = 390, bizprods = 497 WHERE bid = 2
+[11:26:15] BizUpdated: UPDATE biz SET bname = 'LV GUNSHOP', owner_name = 'Mohamad', bizfsprice = 0, bizfund = 390, bizprods = 497 WHERE bid = 2
+[11:26:25] BizUpdated: UPDATE biz SET bname = 'LV GUNSHOP', owner_name = 'Mohamad', bizfsprice = 0, bizfund = 390, bizprods = 497 WHERE bid = 2
+[11:26:31] TempBan: SELECT Reason, ExpireAt FROM Temporary_Ban WHERE PlayerName = 'Mohamad' AND gpci = 'ED40ED0E8089CC44C08EE9580F4C8C44EE8EE990' LIMIT 1 -- PID:0:3
+[11:26:35] BizUpdated: UPDATE biz SET bname = 'LV GUNSHOP', owner_name = 'Mohamad', bizfsprice = 0, bizfund = 390, bizprods = 497 WHERE bid = 2
+[11:26:36] RefreshPremiumTimes: UPDATE users SET pPer = 0 WHERE pPer <= NOW()
+[11:28:09] RefreshPremiumTimes: UPDATE users SET pPer = 0 WHERE pPer <= NOW()
+[11:29:09] RefreshPremiumTimes: UPDATE users SET pPer = 0 WHERE pPer <= NOW()
+[11:30:09] RefreshPremiumTimes: UPDATE users SET pPer = 0 WHERE pPer <= NOW()
+[11:31:09] RefreshPremiumTimes: UPDATE users SET pPer = 0 WHERE pPer <= NOW()
+[11:32:09] RefreshPremiumTimes: UPDATE users SET pPer = 0 WHERE pPer <= NOW()

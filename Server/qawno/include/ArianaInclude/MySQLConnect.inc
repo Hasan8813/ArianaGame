@@ -72,6 +72,24 @@ stock MySQLConnectAndLogAndCreateTable(){
 			bizprods INT DEFAULT 0,\
 			bizprodsmax INT DEFAULT 0\
         )");
+		mysql_tquery(sql, "CREATE TABLE IF NOT EXISTS house (\
+            hid INT AUTO_INCREMENT PRIMARY KEY,\
+            x FLOAT NOT NULL,\
+            y FLOAT NOT NULL,\
+			z FLOAT NOT NULL,\
+			a FLOAT NOT NULL,\
+			tx FLOAT NOT NULL,\
+			ty FLOAT NOT NULL,\
+			tz FLOAT NOT NULL,\
+			ta FLOAT NOT NULL,\
+			intid INT NOT NULL,\
+			stanprice INT NOT NULL,\
+			reqlevel INT NOT NULL,\
+			owner_pid INT DEFAULT -1,\
+			owner_name VARCHAR(25) NOT NULL DEFAULT 'None',\
+			housefsprice INT DEFAULT 0,\
+			housefund INT DEFAULT 0\
+        )");
         mysql_tquery(sql, "CREATE TABLE IF NOT EXISTS MoneyLog (\
     		id INT AUTO_INCREMENT PRIMARY KEY,\
 			Money INT DEFAULT 0,\
