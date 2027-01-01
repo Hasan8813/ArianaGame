@@ -214,6 +214,17 @@ CMD:sellbiz(playerid, params[]){
     SetBizForSellPrice(BI, NewPrice);
     return 1;
 }
+CMD:sellbiztostate(playerid){
+    new Tok = GetPlayerToken(playerid);
+    if(CheckPlayerNumberOfBiz(playerid) == 0) return SendPM(playerid, PMError, "Shoma hich businessi nadarid", "You have no business", Tok);
+    new bid = FindPlaceForEnter(playerid);
+    if(bid == -1 || BizForThisPlace[bid] == -1) return SendPmBizNotExist(playerid, Tok);
+    new BI = BizForThisPlace[bid];
+    if(BI == -1) return SendPmBizNotExist(playerid, Tok);
+    new PID = GetPlayerPID(playerid);
+    if(PID != BizOwnerPID[BI]) return SendPM(playerid, PMError, "Shoma maleke in business nistid", "You are not the owner of this business", Tok);
+    return 1;
+}
 CMD:namebiz(playerid, params[]){
     new Tok = GetPlayerToken(playerid);
     if(CheckPlayerNumberOfBiz(playerid) == 0) return SendPM(playerid, PMError, "Shoma hich businessi nadarid", "You have no business", Tok);

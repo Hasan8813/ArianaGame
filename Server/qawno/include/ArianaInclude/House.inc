@@ -9,15 +9,15 @@ new Iterator:Houses<MAX_HOUSE>;
 
 stock LoadAllHouse(){
     mysql_tquery(sql, "SELECT hid, x, y, z, a, tx, ty, tz, ta, intid, stanprice, reqlevel, owner_pid, owner_name, housefsprice, housefund FROM house ORDER by hid", "LoadedAllHouse");
-	SetTimer("UpdateAllHouseToDataBase", 10000, true);
+	//SetTimer("UpdateAllHouseToDataBase", 10000, true);
 	return 1;
 }
 stock UpdateHouseLabel(BID, bool:create = false){
     new StrLabel[400], PriceB[40];
-    if(HouseOwnerPID[BID] == -1) FormatNumber(HouseStandardPrice[BID], PriceB), format(StrLabel, sizeof(StrLabel), "Business ID %d\n{608B7E}Business Price: {F3F3F3}$%s\n{608B7E}Required Level: {F3F3F3}%d\n{608B7E}Use the {F3F3F3}/buybiz {608B7E}command to purchase this business\n{F3F3F3}Use /Enter to enter", HouseID[BID], PriceB, HouseReqLevel[BID]);
-    else if(HouseOwnerPID[BID] > 0 && HouseForSellPrice[BID] > 0) FormatNumber(HouseForSellPrice[BID], PriceB), format(StrLabel, sizeof(StrLabel), "Business ID %d\nThe owner of this business: {F3F3F3}%s\n{608B7E}Business Price: {1A7936}$%s\n{608B7E}Required Level: {F3F3F3}%d\n{608B7E}Use the {F3F3F3}/buybiz {608B7E}command to purchase this business\n{F3F3F3}Use /Enter to enter", HouseID[BID], HouseOwnerName[BID], PriceB, HouseReqLevel[BID]);
-    else format(StrLabel, sizeof(StrLabel), "Business ID %d\nThe owner of this business: {F3F3F3}%s\n{F3F3F3}Use /Enter to enter", HouseID[BID], HouseOwnerName[BID]);
-    if(create) HouseLabel[BID] =  CreateDynamic3DTextLabel(StrLabel, 0x608B7EFF, PlaceX[PlaceForThisHouse[BID]], PlaceY[PlaceForThisHouse[BID]], PlaceZ[PlaceForThisHouse[BID]], 8.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, 0, 0, -1, 150.0);
+    if(HouseOwnerPID[BID] == -1) FormatNumber(HouseStandardPrice[BID], PriceB), format(StrLabel, sizeof(StrLabel), "House ID %d\nThis house is for sale\nHouse Price: {1A7936}$%s\n{608B7E}Required Level: {F3F3F3}%d\n{608B7E}Use the {F3F3F3}/buyhouse {608B7E}command to purchase this house", HouseID[BID], PriceB, HouseReqLevel[BID]);
+    else if(HouseOwnerPID[BID] > 0 && HouseForSellPrice[BID] > 0) FormatNumber(HouseForSellPrice[BID], PriceB), format(StrLabel, sizeof(StrLabel), "House ID %d\nThis house is for sale\nThe owner of this house: {F3F3F3}%s\n{608B7E}House Price: {1A7936}$%s\n{608B7E}Required Level: {F3F3F3}%d\n{608B7E}Use the {F3F3F3}/buyhouse {608B7E}command to purchase this house", HouseID[BID], HouseOwnerName[BID], PriceB, HouseReqLevel[BID]);
+    else format(StrLabel, sizeof(StrLabel), "House ID %d\nThe owner of this house: {F3F3F3}%s\n{608B7E}Level: {F3F3F3}%d", HouseID[BID], HouseOwnerName[BID], HouseReqLevel[BID]);
+    if(create) HouseLabel[BID] =  CreateDynamic3DTextLabel(StrLabel, 0x608B7EFF, PlaceX[PlaceForThisHouse[BID]], PlaceY[PlaceForThisHouse[BID]], PlaceZ[PlaceForThisHouse[BID]], 5.0, INVALID_PLAYER_ID, INVALID_VEHICLE_ID, true, 0, 0, -1, 150.0);
     else UpdateDynamic3DTextLabelText(HouseLabel[BID], 0x608B7EFF, StrLabel);
     return 1;
 }
